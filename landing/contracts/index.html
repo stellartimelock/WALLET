@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Soroban smart contracts | Stellar TimeLock</title>
-  <meta name="description" content="The Soroban smart contracts behind Stellar TimeLock: contract IDs on Stellar mainnet and testnet, and public source for Flexible Vesting and HTLC time locks." />
+  <meta name="description" content="The Soroban smart contracts behind Stellar TimeLock on Stellar, with their IDs on the public network, and public source for Flexible Vesting and HTLC time locks." />
   <link rel="canonical" href="https://stellartimelock.com/contracts/" />
   <meta name="theme-color" content="#05070d" />
   <link rel="icon" type="image/png" href="../assets/logo.png" />
@@ -34,7 +34,7 @@
       <a href="../#security">Security</a>
       <a href="../#faq">FAQ</a>
       <a href="./">Contracts</a>
-      <a href="../#v2">v2</a>
+      <a href="../#v2">V2</a>
       <a href="https://files.stellartimelock.com">FILES+</a>
       <a href="https://flipsend.stellartimelock.com">FlipSend</a>
       <a href="../music/">Music</a>
@@ -69,8 +69,7 @@
   <h1>Soroban smart contracts</h1>
   <p class="legal-lede">
     Stellar TimeLock's time locks, vaults and vesting are enforced by Soroban
-    smart contracts on the Stellar network. These are the contracts the wallet
-    uses, with their IDs on each network.
+    smart contracts on Stellar, with their IDs on the public network.
   </p>
 
   <h2>Public source</h2>
@@ -84,7 +83,7 @@
     <li><strong>Flexible Vesting</strong>: daily vesting with skip today, double today
       (at most twice a week, taken from tomorrow or from the end) and an optional wait
       before a double. No early withdrawal, no admin, no upgrade.
-      Testnet only for now: <a class="contract-id" href="https://stellar.expert/explorer/testnet/contract/CA7F6IZ57GRNPJZO235Z6PG4EHXN7YV72FA6TLF4WKR2RM4QO5BKF6CM" target="_blank" rel="noopener noreferrer">CA7F6IZ57GRNPJZO235Z6PG4EHXN7YV72FA6TLF4WKR2RM4QO5BKF6CM</a></li>
+      Coming soon to the app.</li>
     <li><strong>HTLC</strong>: hash time-locked XLM. The recipient claims with the
       secret before the deadline; the sender gets a refund after it. No admin.
       Mainnet: <a class="contract-id" href="https://stellar.expert/explorer/public/contract/CDPWT5VY4YFBUKUTZ7LKQNQ3FVJE5VSKJJD4LFBLUY4VSYYSHKAUTRCH" target="_blank" rel="noopener noreferrer">CDPWT5VY4YFBUKUTZ7LKQNQ3FVJE5VSKJJD4LFBLUY4VSYYSHKAUTRCH</a></li>
@@ -97,15 +96,13 @@
   </p>
   <ul>
     <li><strong>XLM Vault</strong>, mainnet: <a class="contract-id" href="https://stellar.expert/explorer/public/contract/CCWDMIPD4ZTTIV5LR53PD325MS6VRGF3WJEJRKNCIKK3G7H6AXJ3UE4F" target="_blank" rel="noopener noreferrer">CCWDMIPD4ZTTIV5LR53PD325MS6VRGF3WJEJRKNCIKK3G7H6AXJ3UE4F</a></li>
-    <li><strong>XLM Vault</strong>, testnet: <a class="contract-id" href="https://stellar.expert/explorer/testnet/contract/CBIXRLC5GQ6O5UUJFVRIWZD77P5LUVJG3XGGUVS4EWHAJ6LXQZNKH35Z" target="_blank" rel="noopener noreferrer">CBIXRLC5GQ6O5UUJFVRIWZD77P5LUVJG3XGGUVS4EWHAJ6LXQZNKH35Z</a></li>
     <li><strong>Advanced Vaults (cooling-off, vesting, dead man's switch)</strong>, mainnet: <a class="contract-id" href="https://stellar.expert/explorer/public/contract/CAPXQVGAD2TZNEDKZZDX3YKUBHQ2UI2XDI5AND6Z35D2YY2NZ7AJV6LM" target="_blank" rel="noopener noreferrer">CAPXQVGAD2TZNEDKZZDX3YKUBHQ2UI2XDI5AND6Z35D2YY2NZ7AJV6LM</a></li>
-    <li><strong>Advanced Vaults</strong>, testnet: <a class="contract-id" href="https://stellar.expert/explorer/testnet/contract/CAHAQAN6KYAQCJ34W6CVZJGMWRXKCZFHM32F37E4EFEIIC4636TD74BV" target="_blank" rel="noopener noreferrer">CAHAQAN6KYAQCJ34W6CVZJGMWRXKCZFHM32F37E4EFEIIC4636TD74BV</a></li>
   </ul>
 
   <h2>Coming soon</h2>
   <p>
-    Flexible Vesting is coming to the app, and v2 adds XRP and Solana.
-    See <a href="../#v2">what's coming in v2</a>.
+    Flexible Vesting is coming to the app. StellarTimeLock V2 adds XRP and SOL wallets.
+    See <a href="../#v2">StellarTimeLock V2</a>.
   </p>
 
   <h2>Security</h2>

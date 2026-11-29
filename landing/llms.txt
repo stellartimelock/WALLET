@@ -1,17 +1,15 @@
 # Stellar TimeLock
 
-> Non-custodial Android wallet for time-locking XLM (Stellar Lumens) and other Stellar assets with Soroban smart contracts: time-lock vaults, cooling-off withdrawals and vesting schedules.
+> Non-custodial Android wallet for time-locking XLM (Stellar Lumens) and other Stellar assets with Soroban smart contracts: time-lock vaults, cooling-off withdrawals and vesting schedules. StellarTimeLock V2 also adds XRP and SOL wallets.
 
 No third-party audit is claimed. Nothing on this site is financial advice.
 
 ## Contracts
 
-- xlm_vault, testnet: CBIXRLC5GQ6O5UUJFVRIWZD77P5LUVJG3XGGUVS4EWHAJ6LXQZNKH35Z
 - xlm_vault, mainnet: CCWDMIPD4ZTTIV5LR53PD325MS6VRGF3WJEJRKNCIKK3G7H6AXJ3UE4F
-- multi_asset_vault_v2, testnet: CAHAQAN6KYAQCJ34W6CVZJGMWRXKCZFHM32F37E4EFEIIC4636TD74BV
 - multi_asset_vault_v2, mainnet: CAPXQVGAD2TZNEDKZZDX3YKUBHQ2UI2XDI5AND6Z35D2YY2NZ7AJV6LM
 - htlc, mainnet: CDPWT5VY4YFBUKUTZ7LKQNQ3FVJE5VSKJJD4LFBLUY4VSYYSHKAUTRCH
-- flexible_vesting, testnet only: CA7F6IZ57GRNPJZO235Z6PG4EHXN7YV72FA6TLF4WKR2RM4QO5BKF6CM
+- Flexible Vesting is coming soon to the app.
 
 Source for htlc and flexible_vesting (GPL-3.0): https://github.com/stellartimelock/stellartimelock-contracts
 Contract list: https://stellartimelock.com/contracts/
@@ -21,11 +19,17 @@ Contract list: https://stellartimelock.com/contracts/
 - [Security and legal reference](https://github.com/stellartimelock/WALLET)
 - [Google Play](https://play.google.com/store/apps/details?id=com.stellartimelock)
 
-## Coming soon (v2)
+## StellarTimeLock V2
 
-- Flexible Vesting: skip today, double today, optional wait before a double
-- XRP Ledger and Solana in the same wallet, including XRP escrow locks and SOL stake lockups
-- USDC moves between Stellar and Solana with Circle CCTP V2
+StellarTimeLock V2 is a separate app that installs beside the current StellarTimeLock app from Google Play. It keeps the existing Stellar wallet and vaults, and adds XRP and SOL.
+
+- Add XRP and SOL wallets by creating a new wallet, importing an existing one, or using an existing address. Multiple wallets per chain.
+- XRP: balance, send, receive and history. Time locks use native XRP Ledger escrow. Trustlines for issued tokens.
+- SOL: balance, send, receive and history for SOL and SPL tokens. Lock SOL with a native stake lockup.
+- Swap XLM to SCOP on the Stellar DEX. Swaps are signed on your device.
+- Vaults: standard time-locks, vesting, multi-sig, multi-asset (beta), and HTLC. The operator keeps the shared Stellar contracts alive. There is no user upkeep fee for those contracts.
+- Move USDC between Stellar and Solana with Circle CCTP V2, signed on your device.
+- Flexible Vesting is still coming soon.
 
 ## Optional
 
