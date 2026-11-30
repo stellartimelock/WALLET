@@ -193,8 +193,17 @@ a:hover { color: #4ecdc4; }
 }
 .hero-logo {
   width: 96px; height: 96px;
-  margin-bottom: 24px;
+  margin-bottom: 16px;
   filter: drop-shadow(0 0 40px var(--teal-glow));
+}
+.hero-kicker {
+  display: block;
+  color: var(--teal);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+  margin: 0 0 16px;
 }
 .title {
   font-size: clamp(36px, 6vw, 56px);

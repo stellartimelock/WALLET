@@ -30,7 +30,8 @@ TODO: create a Web3Forms access key for isaacdschuster@gmail.com at https://web3
 
 ## Store listing
 
-- Google Play: `https://play.google.com/store/apps/details?id=com.stellartimelock`
+- Google Play (V2): `https://play.google.com/store/apps/details?id=com.stellartimelock.v2`
+- Google Play (original app): `https://play.google.com/store/apps/details?id=com.stellartimelock`
 - Canonical / Open Graph URLs if the public domain changes
 
 ## Branding
