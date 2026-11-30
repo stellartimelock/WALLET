@@ -1,6 +1,6 @@
 # Stellar TimeLock
 
-> Non-custodial Android wallet for time-locking XLM (Stellar Lumens) and other Stellar assets with Soroban smart contracts: time-lock vaults, cooling-off withdrawals and vesting schedules. StellarTimeLock V2 also adds XRP and SOL wallets.
+> StellarTimeLock V2 is a non-custodial Android wallet for time-locking XLM, XRP and Solana. Time-lock vaults, cooling-off withdrawals and vesting schedules. The original StellarTimeLock app remains available for Stellar assets.
 
 No third-party audit is claimed. Nothing on this site is financial advice.
 
@@ -17,11 +17,12 @@ Contract list: https://stellartimelock.com/contracts/
 ## Downloads and reference
 
 - [Security and legal reference](https://github.com/stellartimelock/WALLET)
-- [Google Play](https://play.google.com/store/apps/details?id=com.stellartimelock)
+- [Google Play — StellarTimeLock V2](https://play.google.com/store/apps/details?id=com.stellartimelock.v2)
+- [Google Play — original StellarTimeLock](https://play.google.com/store/apps/details?id=com.stellartimelock)
 
 ## StellarTimeLock V2
 
-StellarTimeLock V2 is a separate app that installs beside the current StellarTimeLock app from Google Play. It keeps the existing Stellar wallet and vaults, and adds XRP and SOL.
+StellarTimeLock V2 is on Google Play. It is a separate app that installs beside the original StellarTimeLock app, keeps the existing Stellar wallet and vaults, and adds XRP and SOL.
 
 - Add XRP and SOL wallets by creating a new wallet, importing an existing one, or using an existing address. Multiple wallets per chain.
 - XRP: balance, send, receive and history. Time locks use native XRP Ledger escrow. Trustlines for issued tokens.
