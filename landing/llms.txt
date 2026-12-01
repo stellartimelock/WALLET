@@ -17,12 +17,11 @@ Contract list: https://stellartimelock.com/contracts/
 ## Downloads and reference
 
 - [Security and legal reference](https://github.com/stellartimelock/WALLET)
-- [Google Play — StellarTimeLock V2](https://play.google.com/store/apps/details?id=com.stellartimelock.v2)
 - [Google Play — original StellarTimeLock](https://play.google.com/store/apps/details?id=com.stellartimelock)
 
 ## StellarTimeLock V2
 
-StellarTimeLock V2 is on Google Play. It is a separate app that installs beside the original StellarTimeLock app, keeps the existing Stellar wallet and vaults, and adds XRP and SOL.
+StellarTimeLock V2 is coming soon to Google Play. It is a separate app that installs beside the original StellarTimeLock app, keeps the existing Stellar wallet and vaults, and adds XRP and SOL.
 
 - Add XRP and SOL wallets by creating a new wallet, importing an existing one, or using an existing address. Multiple wallets per chain.
 - XRP: balance, send, receive and history. Time locks use native XRP Ledger escrow. Trustlines for issued tokens.

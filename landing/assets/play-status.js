@@ -5,6 +5,7 @@
 (function () {
   var PLAY_LIVE = {
     "com.stellartimelock": true,              // StellarTimeLock wallet
+    "com.stellartimelock.v2": false,          // StellarTimeLock V2
     "com.stellartimelock.music": false,       // Music
     "com.stellartimelock.video": false,       // Video
     "app.stellar.write": false,               // Write
