@@ -12,7 +12,7 @@ The App uses third-party open source software including but not limited to:
 - React Native and Expo framework
 - Various cryptographic libraries for encryption and key derivation
 
-Source code excerpts for security review are available within the App under **Settings → Audit Our Security Code**. Related security modules/excerpts and documentation may be published in this repository under Apache 2.0 where indicated. The full Android app backend and complete vault contract source remain proprietary by design. On-chain contract IDs are visible on Stellar explorers.
+Source code excerpts for security review are available within the App under **Settings → Audit Our Security Code**. Related security modules/excerpts and documentation may be published in this repository under Apache 2.0 where indicated. The Android app and its backend are not open source. Published Soroban contract source (HTLC and Flexible Vesting, GPL-3.0) is at https://github.com/stellartimelock/stellartimelock-contracts; the XLM Vault, Advanced Vaults, Multi-Asset Vault and dual-approval vault source is not published yet because the original source could not be recovered. On-chain contract IDs are visible on Stellar explorers.
 
 ## Intellectual Property
 

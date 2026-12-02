@@ -2,7 +2,7 @@
 
 Non-custodial time-lock vault wallet for Android, built on Stellar/Soroban.
 
-This repository is the **public security and legal reference** for the Stellar TimeLock Android app. It does **not** contain the full application source code or complete vault contract source. Backend and full contract implementations remain proprietary by design. What is published here supports verification that the app is non-custodial, transparent about on-chain interactions (contract IDs), and clear about privacy, terms, and disclosures — including security modules/excerpts and documentation.
+This repository is the **public security and legal reference** for the Stellar TimeLock Android app. It does **not** contain the application source code; the wallet app and its backend are not open source. Published Soroban contract source (HTLC and Flexible Vesting, GPL-3.0) is in [stellartimelock-contracts](https://github.com/stellartimelock/stellartimelock-contracts). The XLM Vault, Advanced Vaults, Multi-Asset Vault and dual-approval vault source is not published yet because the original source could not be recovered. What is published here supports verification that the app is non-custodial, transparent about on-chain interactions (contract IDs), and clear about privacy, terms, and disclosures — including security modules/excerpts and documentation.
 
 ## Key Features
 
@@ -30,12 +30,17 @@ This repository is the **public security and legal reference** for the Stellar T
 | XLM Vault | `CCWDMIPD4ZTTIV5LR53PD325MS6VRGF3WJEJRKNCIKK3G7H6AXJ3UE4F` |
 | Advanced Vaults (Cooling-Off, Vesting, Dead Man's Switch) | `CAPXQVGAD2TZNEDKZZDX3YKUBHQ2UI2XDI5AND6Z35D2YY2NZ7AJV6LM` |
 | Multi-Asset Vault | `CBKOYL6BHVCHB4DJFVNHLGJKLCIFVRRRDVN2NRWX6TKRHQJQZQHPCACV` |
+| Multi-Sig (Dual Approval) Vault | Per-vault instances from WASM `703fc35c4823b3becf7ae010e2951da1e4a259d5ec46dd2b85edc7b0151b71c5` |
+| HTLC | `CDPWT5VY4YFBUKUTZ7LKQNQ3FVJE5VSKJJD4LFBLUY4VSYYSHKAUTRCH` |
+| Flexible Vesting (app screen coming soon) | `CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I` |
 
 Verify on [Stellar Expert](https://stellar.expert/explorer/public):
 
 - [XLM Vault](https://stellar.expert/explorer/public/contract/CCWDMIPD4ZTTIV5LR53PD325MS6VRGF3WJEJRKNCIKK3G7H6AXJ3UE4F)
 - [Advanced Vaults](https://stellar.expert/explorer/public/contract/CAPXQVGAD2TZNEDKZZDX3YKUBHQ2UI2XDI5AND6Z35D2YY2NZ7AJV6LM)
 - [Multi-Asset Vault](https://stellar.expert/explorer/public/contract/CBKOYL6BHVCHB4DJFVNHLGJKLCIFVRRRDVN2NRWX6TKRHQJQZQHPCACV)
+- [HTLC](https://stellar.expert/explorer/public/contract/CDPWT5VY4YFBUKUTZ7LKQNQ3FVJE5VSKJJD4LFBLUY4VSYYSHKAUTRCH)
+- [Flexible Vesting](https://stellar.expert/explorer/public/contract/CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I)
 
 ## Network
 
@@ -57,7 +62,7 @@ There is:
 
 All wallet data stays on-device. Encryption uses AES-256-CBC with HMAC-SHA256 (seed-derived / device-protected key material via Android Keystore / SecureStore). Optional biometric unlock is available where supported. Private keys and seed phrases never leave the device.
 
-Source code excerpts for independent review are available in the app under **Settings → Audit Our Security Code**, and related modules/docs are referenced in this repository. Full app backend and complete vault contract source are not published here.
+Source code excerpts for independent review are available in the app under **Settings → Audit Our Security Code**, and related modules/docs are referenced in this repository. The wallet app and its backend are not open source. Published contract source is in [stellartimelock-contracts](https://github.com/stellartimelock/stellartimelock-contracts).
 
 See [SECURITY.md](./SECURITY.md) for vulnerability reporting and the security model.
 
@@ -71,7 +76,7 @@ See [SECURITY.md](./SECURITY.md) for vulnerability reporting and the security mo
 
 ## License
 
-Published security modules/excerpts and documentation in this repository are licensed under the [Apache License 2.0](./LICENSE) where indicated. The Stellar TimeLock Android app backend and complete vault contract source remain proprietary.
+Published security modules/excerpts and documentation in this repository are licensed under the [Apache License 2.0](./LICENSE) where indicated. The Stellar TimeLock Android app and its backend are not open source. Published contract source in [stellartimelock-contracts](https://github.com/stellartimelock/stellartimelock-contracts) is GPL-3.0.
 
 Copyright © StellarTimeLock, LLC.
 
