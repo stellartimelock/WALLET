@@ -15,6 +15,7 @@ No third-party audit is claimed. Nothing on this site is financial advice.
 
 Source for htlc and flexible_vesting (GPL-3.0): https://github.com/stellartimelock/stellartimelock-contracts
 Source for xlm_vault, multi_asset_vault_v2, multi_asset_vault and dual_approval_vault is not published yet; the original source could not be recovered.
+XRP and SOL time locks use native protocol features (XRPL escrows and Solana stake lockups) with no custom smart contracts.
 Contract list: https://stellartimelock.com/contracts/
 
 ## Downloads and reference
