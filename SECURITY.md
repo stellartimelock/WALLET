@@ -40,7 +40,7 @@ Source code excerpts for security review are available **in the app** under:
 
 That screen includes excerpts covering encryption, key storage, secure wipe, key generation/import, and biometric unlock, plus a reference list of RPC endpoints, contract IDs, transaction types, and Soroban method names the wallet uses.
 
-This public repository documents contract IDs, network endpoints, legal/security posture, and related security modules/excerpts. It does **not** ship the full application source tree or complete vault contract source — those remain proprietary by design. On-chain contract addresses are verifiable on public Stellar explorers.
+This public repository documents contract IDs, network endpoints, legal/security posture, and related security modules/excerpts. It does **not** ship the application source tree; the wallet app and its backend are not open source. Published Soroban contract source (HTLC and Flexible Vesting) is in [stellartimelock-contracts](https://github.com/stellartimelock/stellartimelock-contracts); the XLM Vault, Advanced Vaults, Multi-Asset Vault and dual-approval vault source is not published yet because the original source could not be recovered. On-chain contract addresses are verifiable on public Stellar explorers.
 
 ## On-Chain Verification
 
