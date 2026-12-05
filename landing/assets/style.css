@@ -912,6 +912,27 @@ a:hover { color: #4ecdc4; }
 .legal strong {
   color: var(--text);
 }
+.legal .pq-label {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+.legal .pq-label-live {
+  color: var(--teal);
+  background: rgba(20, 184, 166, 0.14);
+  border: 1px solid rgba(20, 184, 166, 0.4);
+}
+.legal .pq-label-soon {
+  color: #c9a227;
+  background: rgba(201, 162, 39, 0.14);
+  border: 1px solid rgba(201, 162, 39, 0.4);
+}
 
 @media (max-width: 640px) {
   .legal { padding: 32px 20px 64px; }
