@@ -1,4 +1,95 @@
+# Search crawlers and AI crawlers may index this site.
+# https://stellartimelock.com
+
 User-agent: *
+Allow: /
+Disallow: /tally/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /tally/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /tally/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /tally/
+
+User-agent: Applebot
+Allow: /
+Disallow: /tally/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /tally/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /tally/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /tally/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /tally/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /tally/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /tally/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /tally/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /tally/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /tally/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /tally/
+
+User-agent: CCBot
+Allow: /
+Disallow: /tally/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /tally/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /tally/
+
+User-agent: Bytespider
+Allow: /
+Disallow: /tally/
+
+User-agent: meta-externalagent
+Allow: /
+Disallow: /tally/
+
+User-agent: FacebookBot
+Allow: /
+Disallow: /tally/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /tally/
+
+User-agent: Diffbot
 Allow: /
 Disallow: /tally/
 
