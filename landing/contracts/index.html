@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Soroban smart contracts | Stellar TimeLock</title>
-  <meta name="description" content="The Soroban smart contracts behind Stellar TimeLock on Stellar, with their IDs on the public network, and public source for Flexible Vesting and HTLC time locks." />
+  <meta name="description" content="The Soroban smart contracts behind Stellar TimeLock on Stellar, with their mainnet IDs, and public source for the HTLC and Flexible Vesting contracts." />
   <link rel="canonical" href="https://stellartimelock.com/contracts/" />
   <meta name="theme-color" content="#05070d" />
   <link rel="icon" type="image/png" href="../assets/logo.png" />
@@ -32,6 +32,7 @@
     <nav class="nav-links" aria-label="Primary">
       <a href="../#features">Features</a>
       <a href="../#security">Security</a>
+      <a href="../post-quantum/">Post-quantum</a>
       <a href="../#faq">FAQ</a>
       <a href="./">Contracts</a>
       <a href="../#v2">V2</a>
@@ -72,36 +73,58 @@
     smart contracts on Stellar, with their IDs on the public network.
   </p>
 
-  <h2>Public source</h2>
+  <h2>Mainnet contracts</h2>
   <p>
-    The source for the Flexible Vesting and HTLC contracts is public at
-    <a href="https://github.com/stellartimelock/stellartimelock-contracts" target="_blank" rel="noopener noreferrer">github.com/stellartimelock/stellartimelock-contracts</a>,
-    licensed under GPL-3.0. You can read it, build it and run the tests yourself.
-    The wallet app itself is not open source.
+    Every Stellar TimeLock contract live on Stellar mainnet. Each link opens the
+    contract on Stellar Expert.
   </p>
   <ul>
-    <li><strong>Flexible Vesting</strong>: daily vesting with skip today, double today
-      (at most twice a week, taken from tomorrow or from the end) and an optional wait
-      before a double. No early withdrawal, no admin, no upgrade.
-      Coming soon to the app.</li>
+    <li><strong>XLM Vault</strong>: standard XLM time locks.
+      <a class="contract-id" href="https://stellar.expert/explorer/public/contract/CCWDMIPD4ZTTIV5LR53PD325MS6VRGF3WJEJRKNCIKK3G7H6AXJ3UE4F" target="_blank" rel="noopener noreferrer">CCWDMIPD4ZTTIV5LR53PD325MS6VRGF3WJEJRKNCIKK3G7H6AXJ3UE4F</a></li>
+    <li><strong>Advanced Vaults</strong> (cooling-off, vesting, dead man's switch):
+      <a class="contract-id" href="https://stellar.expert/explorer/public/contract/CAPXQVGAD2TZNEDKZZDX3YKUBHQ2UI2XDI5AND6Z35D2YY2NZ7AJV6LM" target="_blank" rel="noopener noreferrer">CAPXQVGAD2TZNEDKZZDX3YKUBHQ2UI2XDI5AND6Z35D2YY2NZ7AJV6LM</a></li>
+    <li><strong>Multi-Asset Vault</strong> (beta): time locks for Stellar assets beyond XLM.
+      <a class="contract-id" href="https://stellar.expert/explorer/public/contract/CBKOYL6BHVCHB4DJFVNHLGJKLCIFVRRRDVN2NRWX6TKRHQJQZQHPCACV" target="_blank" rel="noopener noreferrer">CBKOYL6BHVCHB4DJFVNHLGJKLCIFVRRRDVN2NRWX6TKRHQJQZQHPCACV</a></li>
+    <li><strong>Multi-sig (dual approval) vault</strong>: a fresh contract per vault,
+      deployed from WASM <code class="contract-id">703fc35c4823b3becf7ae010e2951da1e4a259d5ec46dd2b85edc7b0151b71c5</code></li>
     <li><strong>HTLC</strong>: hash time-locked XLM. The recipient claims with the
       secret before the deadline; the sender gets a refund after it. No admin.
-      Mainnet: <a class="contract-id" href="https://stellar.expert/explorer/public/contract/CDPWT5VY4YFBUKUTZ7LKQNQ3FVJE5VSKJJD4LFBLUY4VSYYSHKAUTRCH" target="_blank" rel="noopener noreferrer">CDPWT5VY4YFBUKUTZ7LKQNQ3FVJE5VSKJJD4LFBLUY4VSYYSHKAUTRCH</a></li>
+      <a class="contract-id" href="https://stellar.expert/explorer/public/contract/CDPWT5VY4YFBUKUTZ7LKQNQ3FVJE5VSKJJD4LFBLUY4VSYYSHKAUTRCH" target="_blank" rel="noopener noreferrer">CDPWT5VY4YFBUKUTZ7LKQNQ3FVJE5VSKJJD4LFBLUY4VSYYSHKAUTRCH</a></li>
+    <li><strong>Flexible Vesting</strong>: daily vesting with skip today, double today
+      (at most twice a week, taken from tomorrow or from the end) and an optional wait
+      before a double. No early withdrawal, no admin, no upgrade. Deployed on mainnet;
+      the app screen for it is coming soon.
+      <a class="contract-id" href="https://stellar.expert/explorer/public/contract/CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I" target="_blank" rel="noopener noreferrer">CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I</a></li>
   </ul>
 
-  <h2>Other deployed contracts</h2>
+  <h2>Public source</h2>
   <p>
-    The source for these contracts is not published. Their deployed code can be
-    checked on-chain through a Stellar explorer.
+    The HTLC and Flexible Vesting source is public at
+    <a href="https://github.com/stellartimelock/stellartimelock-contracts" target="_blank" rel="noopener noreferrer">github.com/stellartimelock/stellartimelock-contracts</a>,
+    licensed under GPL-3.0. You can read it, build it and run the tests yourself.
+    The HTLC source there is a little newer than the deployed HTLC contract: the
+    10 XLM minimum for new locks was added in Oct 2026 and isn't in the live one.
   </p>
-  <ul>
-    <li><strong>XLM Vault</strong>, mainnet: <a class="contract-id" href="https://stellar.expert/explorer/public/contract/CCWDMIPD4ZTTIV5LR53PD325MS6VRGF3WJEJRKNCIKK3G7H6AXJ3UE4F" target="_blank" rel="noopener noreferrer">CCWDMIPD4ZTTIV5LR53PD325MS6VRGF3WJEJRKNCIKK3G7H6AXJ3UE4F</a></li>
-    <li><strong>Advanced Vaults (cooling-off, vesting, dead man's switch)</strong>, mainnet: <a class="contract-id" href="https://stellar.expert/explorer/public/contract/CAPXQVGAD2TZNEDKZZDX3YKUBHQ2UI2XDI5AND6Z35D2YY2NZ7AJV6LM" target="_blank" rel="noopener noreferrer">CAPXQVGAD2TZNEDKZZDX3YKUBHQ2UI2XDI5AND6Z35D2YY2NZ7AJV6LM</a></li>
-  </ul>
+  <p>
+    All of our contracts are meant to be open source. The source for XLM Vault,
+    Advanced Vaults, Multi-Asset Vault and the multi-sig vault isn't published yet
+    because the original source couldn't be recovered. It will be added to the same
+    repository if it is. Until then, their deployed code can be checked on-chain
+    through a Stellar explorer, and the WASM hashes are listed in the repository.
+  </p>
+  <p>The wallet app itself is not open source.</p>
+
+  <h2>XRP and SOL</h2>
+  <p>
+    XRP and SOL time locks in StellarTimeLock V2 use native protocol features,
+    with no custom smart contracts. XRP locks use XRP Ledger escrows.
+    SOL locks use Solana's built-in stake lockups.
+  </p>
 
   <h2>Coming soon</h2>
   <p>
-    Flexible Vesting is coming to the app. StellarTimeLock V2 adds XRP and SOL wallets.
+    The Flexible Vesting screen is coming to the app. StellarTimeLock V2, with XRP and SOL wallets, is
+    <a href="https://play.google.com/store/apps/details?id=com.stellartimelock.v2" rel="noopener">available on Google Play</a>.
     See <a href="../#v2">StellarTimeLock V2</a>.
   </p>
 

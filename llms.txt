@@ -4,7 +4,7 @@
 
 Stellar TimeLock lets users lock XLM and other Stellar assets in Soroban smart contracts until a chosen unlock time. Features include standard time-locks, cooling-off periods, vesting schedules, dead man's switch vaults, multi-sig, HTLC, multi-asset support, and optional swap.
 
-This GitHub repository is a **public security and legal reference**. The vault contract source is not published. It documents contract addresses, network endpoints, privacy/terms/disclosures, security modules/excerpts, and how to verify the app's non-custodial design.
+This GitHub repository is a **public security and legal reference**. The wallet app is not open source. HTLC and Flexible Vesting contract source is published at https://github.com/stellartimelock/stellartimelock-contracts; the XLM Vault, Advanced Vaults, Multi-Asset Vault and dual-approval vault source is not published yet because the original source could not be recovered. It documents contract addresses, network endpoints, privacy/terms/disclosures, security modules/excerpts, and how to verify the app's non-custodial design.
 
 ## Site
 
@@ -26,6 +26,9 @@ This GitHub repository is a **public security and legal reference**. The vault c
 - XLM Vault: CCWDMIPD4ZTTIV5LR53PD325MS6VRGF3WJEJRKNCIKK3G7H6AXJ3UE4F
 - Advanced Vaults: CAPXQVGAD2TZNEDKZZDX3YKUBHQ2UI2XDI5AND6Z35D2YY2NZ7AJV6LM
 - Multi-Asset Vault: CBKOYL6BHVCHB4DJFVNHLGJKLCIFVRRRDVN2NRWX6TKRHQJQZQHPCACV
+- Multi-Sig (Dual Approval) Vault: per-vault instances from WASM 703fc35c4823b3becf7ae010e2951da1e4a259d5ec46dd2b85edc7b0151b71c5
+- HTLC: CDPWT5VY4YFBUKUTZ7LKQNQ3FVJE5VSKJJD4LFBLUY4VSYYSHKAUTRCH
+- Flexible Vesting (app screen coming soon): CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I
 
 ## Network
 

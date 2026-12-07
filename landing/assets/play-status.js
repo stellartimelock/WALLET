@@ -4,7 +4,8 @@
  * and stays a non-clickable "Coming soon to Google Play" badge when false. */
 (function () {
   var PLAY_LIVE = {
-    "com.stellartimelock": true,              // StellarTimeLock wallet
+    "com.stellartimelock.v2": true,           // StellarTimeLock V2 — available on Google Play
+    "com.stellartimelock": false,             // original package; site links use the V2 listing
     "com.stellartimelock.music": false,       // Music
     "com.stellartimelock.video": false,       // Video
     "app.stellar.write": false,               // Write

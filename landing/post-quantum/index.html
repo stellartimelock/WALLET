@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Post-quantum roadmap | Stellar TimeLock</title>
+  <meta name="description" content="The stellartimelock.com connection already uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare against harvest-now-decrypt-later. A random-secret HTLC upgrade and hybrid X25519 + ML-KEM-768 Key Manager pairing are coming later. HTLC locks are live and are not a post-quantum control. StellarTimeLock V2 is available on Google Play." />
+  <meta name="keywords" content="post-quantum cryptography, PQC, quantum-resistant, ML-KEM, FIPS 203, hybrid key exchange, harvest now decrypt later, X25519MLKEM768, Stellar time lock, crypto vesting, XRP escrow, Solana stake lock, StellarTimeLock" />
+  <meta name="author" content="StellarTimeLock, LLC" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#05070d" />
+  <meta property="og:title" content="Post-quantum roadmap | Stellar TimeLock" />
+  <meta property="og:description" content="Live post-quantum item: the stellartimelock.com connection uses hybrid key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare. A random-secret HTLC upgrade and hybrid X25519 + ML-KEM-768 Key Manager pairing are coming later. This is not quantum-proof." />
+  <meta property="og:image" content="https://stellartimelock.com/assets/logo.png" />
+  <meta property="og:image:alt" content="Stellar TimeLock logo" />
+  <meta property="og:url" content="https://stellartimelock.com/post-quantum/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Stellar TimeLock" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@stellartimelock" />
+  <meta name="twitter:title" content="Post-quantum roadmap | Stellar TimeLock" />
+  <meta name="twitter:description" content="Live post-quantum item: the stellartimelock.com connection uses hybrid key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare. A random-secret HTLC upgrade and hybrid X25519 + ML-KEM-768 Key Manager pairing are coming later. This is not quantum-proof." />
+  <meta name="twitter:image" content="https://stellartimelock.com/assets/logo.png" />
+  <link rel="canonical" href="https://stellartimelock.com/post-quantum/" />
+  <link rel="icon" type="image/png" href="../assets/logo.png" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script>document.documentElement.classList.add("nav-js");</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://stellartimelock.com/#organization",
+        "name": "StellarTimeLock, LLC",
+        "url": "https://stellartimelock.com",
+        "email": "StellarTimeLock@gmail.com",
+        "logo": "https://stellartimelock.com/assets/logo.png",
+        "description": "StellarTimeLock, LLC publishes StellarTimeLock V2, a non-custodial time-lock wallet available on Google Play. The connection to stellartimelock.com uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://stellartimelock.com/#app",
+        "name": "StellarTimeLock V2",
+        "operatingSystem": "Android",
+        "applicationCategory": "FinanceApplication",
+        "url": "https://stellartimelock.com",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.stellartimelock.v2",
+        "isAccessibleForFree": true,
+        "description": "StellarTimeLock is a non-custodial Android wallet for Stellar time lock, crypto vesting, XRP escrow and Solana stake lock, available on Google Play. The connection to stellartimelock.com uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare against harvest-now-decrypt-later. HTLC locks are live. A random-secret HTLC upgrade and hybrid X25519 + ML-KEM-768 Key Manager pairing are coming later.",
+        "publisher": { "@id": "https://stellartimelock.com/#organization" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://stellartimelock.com/post-quantum/#webpage",
+        "url": "https://stellartimelock.com/post-quantum/",
+        "name": "Post-quantum roadmap",
+        "description": "The only live post-quantum item is the stellartimelock.com connection, which uses hybrid key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare. HTLC locks are live and are not a post-quantum control. A random-secret HTLC upgrade and hybrid X25519 + ML-KEM-768 Key Manager pairing are coming later. On-chain ed25519 signatures are set by each blockchain. This is not quantum-proof.",
+        "keywords": "post-quantum cryptography, PQC, quantum-resistant, ML-KEM, FIPS 203, hybrid key exchange, harvest now decrypt later, Stellar time lock, crypto vesting, XRP escrow, Solana stake lock",
+        "isPartOf": { "@id": "https://stellartimelock.com/#organization" },
+        "about": { "@id": "https://stellartimelock.com/#app" },
+        "publisher": { "@id": "https://stellartimelock.com/#organization" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-brand-bar">
+    <a class="brand" href="../" aria-label="Stellar TimeLock home">
+      <img src="../assets/logo.png" alt="" class="brand-logo" />
+      <span class="brand-name">Stellar TimeLock</span>
+    </a>
+    <button
+      type="button"
+      class="nav-toggle"
+      aria-expanded="false"
+      aria-controls="primary-nav"
+      aria-label="Open menu"
+    >
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="nav-links-bar" id="primary-nav">
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../#features">Features</a>
+      <a href="../#security">Security</a>
+      <a href="./" aria-current="page">Post-quantum</a>
+      <a href="../#faq">FAQ</a>
+      <a href="../contracts/">Contracts</a>
+      <a href="../#v2">V2</a>
+      <a href="https://files.stellartimelock.com">FILES+</a>
+      <a href="https://flipsend.stellartimelock.com">FlipSend</a>
+      <a href="../music/">Music</a>
+      <a href="../video/">Video</a>
+      <a href="../write/">Write</a>
+      <a
+        href="https://github.com/stellartimelock/WALLET"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-link-github"
+      >
+        <svg
+          class="nav-link-github-icon"
+          viewBox="0 0 24 24"
+          width="14"
+          height="14"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path
+            fill="currentColor"
+            d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.7.08-.7 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.72 1.27 3.38.97.11-.75.41-1.27.75-1.56-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"
+          />
+        </svg>
+        GitHub
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main class="legal">
+  <h1>Post-quantum roadmap</h1>
+  <p class="legal-lede">
+    One post-quantum control is live on this website. The rest of this list is later work.
+    StellarTimeLock is not quantum-proof.
+  </p>
+
+  <h2>Already live</h2>
+  <ul>
+    <li>
+      <span class="pq-label pq-label-live">Already live</span>
+      <strong>Website connection.</strong>
+      The connection to stellartimelock.com uses hybrid post-quantum key exchange
+      X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare. That protects
+      visits to this website against harvest-now-decrypt-later. This is the only
+      post-quantum item that is live.
+    </li>
+  </ul>
+
+  <h2>Live, and not post-quantum</h2>
+  <ul>
+    <li>
+      <span class="pq-label pq-label-live">Live</span>
+      <strong>HTLC locks.</strong>
+      HTLC locks are live today. They are a current part of the wallet. They are
+      not a post-quantum control.
+    </li>
+  </ul>
+
+  <h2>Coming</h2>
+  <ul>
+    <li>
+      <span class="pq-label pq-label-soon">Coming</span>
+      <strong>Random-secret HTLC upgrade.</strong>
+      HTLC locks will switch to a random 32-byte secret. That upgrade will be a
+      post-quantum hardening of the lock. It is not in the app yet.
+    </li>
+    <li>
+      <span class="pq-label pq-label-soon">Coming</span>
+      <strong>Key Manager pairing.</strong>
+      Device pairing will upgrade to hybrid X25519 + ML-KEM-768. Pairing created
+      before that upgrade will still open.
+    </li>
+    <li>
+      <span class="pq-label pq-label-soon">Coming</span>
+      <strong>Later lock work.</strong>
+      SOL locks use native Solana stake lockups. A Solana timed-lock program is not deployed. New XRP token locks are later work.
+    </li>
+  </ul>
+
+  <h2>What this does not cover</h2>
+  <p>
+    On-chain signatures (ed25519 on Stellar, XRP, and Solana) are set by each
+    blockchain, not by StellarTimeLock. StellarTimeLock will adopt post-quantum
+    signatures as those networks add them.
+  </p>
+
+  <p><a href="../">← Back to home</a></p>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <nav class="footer-legal-links" aria-label="Site">
+      <a class="footer-link-btn" href="../">Home</a>
+      <a class="footer-link-btn" href="../privacy/">Privacy Policy</a>
+      <a class="footer-link-btn" href="../terms/">Terms of Use</a>
+      <a class="footer-link-btn" href="../disclosures/">Disclosures</a>
+    </nav>
+    <p class="footer-copyright">&copy; 2026 StellarTimeLock, LLC.</p>
+  </div>
+</footer>
+<script src="../assets/nav.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" crossorigin="anonymous" data-cf-beacon='{"token":"6adff42a8edf4c448d2fe3847d949074"}'></script>
+</body>
+</html>
