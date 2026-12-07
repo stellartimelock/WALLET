@@ -1,6 +1,6 @@
 # Stellar TimeLock
 
-> StellarTimeLock V2 is a non-custodial Android wallet for time-locking XLM, XRP and Solana, coming soon to Google Play. Time-lock vaults, cooling-off withdrawals and vesting schedules.
+> StellarTimeLock V2 is a non-custodial Android wallet for time-locking XLM, XRP and Solana, available on Google Play. Time-lock vaults, cooling-off withdrawals and vesting schedules.
 
 No third-party audit is claimed. Nothing on this site is financial advice.
 
@@ -21,11 +21,11 @@ Contract list: https://stellartimelock.com/contracts/
 ## Downloads and reference
 
 - [Security and legal reference](https://github.com/stellartimelock/WALLET)
-- StellarTimeLock is coming soon to Google Play. There is no live Play listing to install yet.
+- [StellarTimeLock V2 on Google Play](https://play.google.com/store/apps/details?id=com.stellartimelock.v2)
 
 ## StellarTimeLock V2
 
-StellarTimeLock V2 is coming soon to Google Play. It will be a separate app beside StellarTimeLock, keep the existing Stellar wallet and vaults, and add XRP and SOL.
+StellarTimeLock V2 is available on Google Play. It is a separate app beside StellarTimeLock, keeps the existing Stellar wallet and vaults, and adds XRP and SOL.
 
 - Add XRP and SOL wallets by creating a new wallet, importing an existing one, or using an existing address. Multiple wallets per chain.
 - XRP: balance, send, receive and history. Time locks use native XRP Ledger escrow. Trustlines for issued tokens.
@@ -43,7 +43,7 @@ The only post-quantum item that is live is the website connection. HTLC locks ar
 - HTLC locks: live today. This is a current part of the wallet, not a post-quantum control.
 - Coming: HTLC locks will switch to a random 32-byte secret. That random-secret upgrade will be a post-quantum hardening of the lock.
 - Coming: Key Manager device pairing will upgrade to hybrid X25519 + ML-KEM-768. Pairing created before that upgrade will still open.
-- Coming in V2: new XRP token locks and a Solana timed-lock program.
+- SOL locks use native Solana stake lockups. A Solana timed-lock program is not deployed. New XRP token locks are later work.
 - Limit: on-chain signatures (ed25519 on Stellar, XRP, and Solana) are set by each blockchain, not by StellarTimeLock. StellarTimeLock will adopt post-quantum signatures as those networks add them.
 
 - [Post-quantum roadmap](https://stellartimelock.com/post-quantum/)

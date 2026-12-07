@@ -21,7 +21,7 @@ This repository is the **public security and legal reference** for the Stellar T
 
 ## Google Play
 
-[Stellar TimeLock on Google Play](https://play.google.com/store/apps/details?id=com.stellartimelock)
+[StellarTimeLock V2 on Google Play](https://play.google.com/store/apps/details?id=com.stellartimelock.v2)
 
 ## Mainnet Contract Addresses
 

@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Post-quantum roadmap | Stellar TimeLock</title>
-  <meta name="description" content="The stellartimelock.com connection already uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare against harvest-now-decrypt-later. A random-secret HTLC upgrade and hybrid X25519 + ML-KEM-768 Key Manager pairing are coming later. HTLC locks are live and are not a post-quantum control. StellarTimeLock is coming soon to Google Play." />
+  <meta name="description" content="The stellartimelock.com connection already uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare against harvest-now-decrypt-later. A random-secret HTLC upgrade and hybrid X25519 + ML-KEM-768 Key Manager pairing are coming later. HTLC locks are live and are not a post-quantum control. StellarTimeLock V2 is available on Google Play." />
   <meta name="keywords" content="post-quantum cryptography, PQC, quantum-resistant, ML-KEM, FIPS 203, hybrid key exchange, harvest now decrypt later, X25519MLKEM768, Stellar time lock, crypto vesting, XRP escrow, Solana stake lock, StellarTimeLock" />
   <meta name="author" content="StellarTimeLock, LLC" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -36,17 +36,18 @@
         "url": "https://stellartimelock.com",
         "email": "StellarTimeLock@gmail.com",
         "logo": "https://stellartimelock.com/assets/logo.png",
-        "description": "StellarTimeLock, LLC publishes StellarTimeLock, a non-custodial time-lock wallet coming soon to Google Play. The connection to stellartimelock.com uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare."
+        "description": "StellarTimeLock, LLC publishes StellarTimeLock V2, a non-custodial time-lock wallet available on Google Play. The connection to stellartimelock.com uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare."
       },
       {
         "@type": "SoftwareApplication",
         "@id": "https://stellartimelock.com/#app",
-        "name": "StellarTimeLock",
+        "name": "StellarTimeLock V2",
         "operatingSystem": "Android",
         "applicationCategory": "FinanceApplication",
         "url": "https://stellartimelock.com",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.stellartimelock.v2",
         "isAccessibleForFree": true,
-        "description": "StellarTimeLock is a non-custodial Android wallet for Stellar time lock, crypto vesting, XRP escrow and Solana stake lock, coming soon to Google Play. The connection to stellartimelock.com uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare against harvest-now-decrypt-later. HTLC locks are live. A random-secret HTLC upgrade and hybrid X25519 + ML-KEM-768 Key Manager pairing are coming later.",
+        "description": "StellarTimeLock is a non-custodial Android wallet for Stellar time lock, crypto vesting, XRP escrow and Solana stake lock, available on Google Play. The connection to stellartimelock.com uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare against harvest-now-decrypt-later. HTLC locks are live. A random-secret HTLC upgrade and hybrid X25519 + ML-KEM-768 Key Manager pairing are coming later.",
         "publisher": { "@id": "https://stellartimelock.com/#organization" }
       },
       {
@@ -164,8 +165,8 @@
     </li>
     <li>
       <span class="pq-label pq-label-soon">Coming</span>
-      <strong>V2 locks.</strong>
-      V2 will add new XRP token locks and a Solana timed-lock program.
+      <strong>Later lock work.</strong>
+      SOL locks use native Solana stake lockups. A Solana timed-lock program is not deployed. New XRP token locks are later work.
     </li>
   </ul>
 
