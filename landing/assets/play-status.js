@@ -8,7 +8,7 @@
     "com.stellartimelock": false,             // original package; site links use the V2 listing
     "com.stellartimelock.music": false,       // Music
     "com.stellartimelock.video": false,       // Video
-    "app.stellar.write": false,               // Write
+    "com.stellartimelock.write": false,       // Write
     "app.stellar.sourceify": false,           // Sourceify
     "com.stellartimelock.stellarvault": false // Fortress
   };
