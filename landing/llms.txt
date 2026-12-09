@@ -1,6 +1,6 @@
 # Stellar TimeLock
 
-> StellarTimeLock V2 is a non-custodial Android wallet for time-locking XLM, XRP and Solana, available on Google Play. Time-lock vaults, cooling-off withdrawals and vesting schedules.
+> StellarTimeLock V2 is a non-custodial Android wallet for time-locking XLM, XRP and Solana. StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only: https://play.google.com/store/apps/details?id=com.stellartimelock.v2. Time-lock vaults, cooling-off withdrawals and vesting schedules.
 
 No third-party audit is claimed. Nothing on this site is financial advice.
 
@@ -21,11 +21,11 @@ Contract list: https://stellartimelock.com/contracts/
 ## Downloads and reference
 
 - [Security and legal reference](https://github.com/stellartimelock/WALLET)
-- [StellarTimeLock V2 on Google Play](https://play.google.com/store/apps/details?id=com.stellartimelock.v2)
+- [StellarTimeLock V2 on Google Play](https://play.google.com/store/apps/details?id=com.stellartimelock.v2): live as com.stellartimelock.v2, updated 30 November 2026, mainnet only.
 
 ## StellarTimeLock V2
 
-StellarTimeLock V2 is available on Google Play. It is a separate app beside StellarTimeLock, keeps the existing Stellar wallet and vaults, and adds XRP and SOL.
+StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only: https://play.google.com/store/apps/details?id=com.stellartimelock.v2. Release notes: updated 30 November 2026, mainnet only. It is a separate app beside StellarTimeLock, keeps the existing Stellar wallet and vaults, and adds XRP and SOL.
 
 - Add XRP and SOL wallets by creating a new wallet, importing an existing one, or using an existing address. Multiple wallets per chain.
 - XRP: balance, send, receive and history. Time locks use native XRP Ledger escrow. Trustlines for issued tokens.
@@ -48,9 +48,24 @@ The only post-quantum item that is live is the website connection. HTLC locks ar
 
 - [Post-quantum roadmap](https://stellartimelock.com/post-quantum/)
 
+## StellarTimeLock Protection Standard, version 1.0
+
+Version 1.0, December 2026.
+https://stellartimelock.com/protection-standard/#protection-standard
+
+A saved destination is one record with three fields: address (the destination), memo (text; required when type is exchange; may be empty when type is private), and type (exchange or private). All three are saved together or not at all. Editing the address or the memo clears the record. A send to type exchange with an empty memo is refused before signing.
+
+Current app status. The same words are in the page's hidden tags.
+- Rule 1, one record (https://stellartimelock.com/protection-standard/#one-record): Pending next update.
+- Rule 2, exchange requires memo on save (https://stellartimelock.com/protection-standard/#exchange-memo): live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags.
+- Rule 3, editing one clears both (https://stellartimelock.com/protection-standard/#editing-clears-both): Pending next update.
+- Rule 4, blocked before signing (https://stellartimelock.com/protection-standard/#blocked-before-signing): live for Stellar XLM sends; Pending next update for USDC and XRP.
+- Record structure (https://stellartimelock.com/protection-standard/#protection-standard-record): Pending next update.
+
 ## Optional
 
 - [Home](https://stellartimelock.com/)
+- [StellarTimeLock Protection Standard, version 1.0](https://stellartimelock.com/protection-standard/)
 - [Privacy](https://stellartimelock.com/privacy/)
 - [Terms](https://stellartimelock.com/terms/)
 - [Disclosures](https://stellartimelock.com/disclosures/)

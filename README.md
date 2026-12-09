@@ -21,6 +21,8 @@ This repository is the **public security and legal reference** for the Stellar T
 
 ## Google Play
 
+StellarTimeLock V2 is live on Google Play as `com.stellartimelock.v2`, updated 30 November 2026, mainnet only.
+
 [StellarTimeLock V2 on Google Play](https://play.google.com/store/apps/details?id=com.stellartimelock.v2)
 
 ## Mainnet Contract Addresses

@@ -30,7 +30,7 @@ TODO: create a Web3Forms access key for isaacdschuster@gmail.com at https://web3
 
 ## Store listing
 
-- Google Play (V2): `https://play.google.com/store/apps/details?id=com.stellartimelock.v2`
+- Google Play (V2): StellarTimeLock V2 is live as `com.stellartimelock.v2`, updated 30 November 2026, mainnet only. `https://play.google.com/store/apps/details?id=com.stellartimelock.v2`
 - Canonical / Open Graph URLs if the public domain changes
 
 ## Branding
