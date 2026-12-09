@@ -2,8 +2,6 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="stellar-timelock-v2" content="StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only. https://play.google.com/store/apps/details?id=com.stellartimelock.v2" />
-  <meta name="protection-standard-status" content="StellarTimeLock Protection Standard, version 1.0. Rule 1 (one record): Pending next update. Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags. Rule 3 (editing one clears both): Pending next update. Rule 4 (blocked before signing): live for Stellar XLM sends; Pending next update for USDC and XRP. Record structure: Pending next update." />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Post-quantum roadmap | Stellar TimeLock</title>
   <meta name="description" content="The stellartimelock.com connection already uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare against harvest-now-decrypt-later. A random-secret HTLC upgrade and hybrid X25519 + ML-KEM-768 Key Manager pairing are coming later. HTLC locks are live and are not a post-quantum control. StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only." />
@@ -63,7 +61,13 @@
         "name": "Post-quantum roadmap",
         "description": "The only live post-quantum item is the stellartimelock.com connection, which uses hybrid key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare. HTLC locks are live and are not a post-quantum control. A random-secret HTLC upgrade and hybrid X25519 + ML-KEM-768 Key Manager pairing are coming later. On-chain ed25519 signatures are set by each blockchain. This is not quantum-proof.",
         "keywords": "post-quantum cryptography, PQC, quantum-resistant, ML-KEM, FIPS 203, hybrid key exchange, harvest now decrypt later, Stellar time lock, crypto vesting, XRP escrow, Solana stake lock",
-        "isPartOf": { "@id": "https://stellartimelock.com/#organization" },
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://stellartimelock.com/#website",
+          "name": "Stellar TimeLock",
+          "url": "https://stellartimelock.com/",
+          "publisher": { "@id": "https://stellartimelock.com/#organization" }
+        },
         "about": { "@id": "https://stellartimelock.com/#app" },
         "publisher": { "@id": "https://stellartimelock.com/#organization" }
       }
@@ -72,8 +76,6 @@
   </script>
 </head>
 <body>
-<p hidden>StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only. https://play.google.com/store/apps/details?id=com.stellartimelock.v2</p>
-<p hidden>StellarTimeLock Protection Standard, version 1.0. Rule 1 (one record): Pending next update. Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags. Rule 3 (editing one clears both): Pending next update. Rule 4 (blocked before signing): live for Stellar XLM sends; Pending next update for USDC and XRP. Record structure: Pending next update.</p>
 <header class="site-header">
   <div class="nav-brand-bar">
     <a class="brand" href="../" aria-label="Stellar TimeLock home">

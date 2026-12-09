@@ -5,6 +5,9 @@ User-agent: *
 Allow: /
 
 # Product landing (GitHub Pages from landing/)
+# Protection Standard, version 1.0: https://stellartimelock.com/protection-standard/
+# LLM summary: https://stellartimelock.com/llms.txt
+# LLM full text: https://stellartimelock.com/llms-full.txt
 Sitemap: https://stellartimelock.com/sitemap.xml
 
 # Prefer the product site for human-facing marketing content

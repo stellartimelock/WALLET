@@ -1,0 +1,132 @@
+# Stellar TimeLock
+
+> StellarTimeLock V2 is a non-custodial Android wallet for time-locking XLM, XRP and Solana. StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only: https://play.google.com/store/apps/details?id=com.stellartimelock.v2. Time-lock vaults, cooling-off withdrawals and vesting schedules.
+
+This is the expanded text for https://stellartimelock.com/llms.txt.
+No third-party audit is claimed. Nothing on this site is financial advice.
+
+## StellarTimeLock V2
+
+StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only: https://play.google.com/store/apps/details?id=com.stellartimelock.v2. Release notes: updated 30 November 2026, mainnet only. It is a separate app beside StellarTimeLock, keeps the existing Stellar wallet and vaults, and adds XRP and SOL.
+
+- Add XRP and SOL wallets by creating a new wallet, importing an existing one, or using an existing address. Multiple wallets per chain.
+- XRP: balance, send, receive and history. Time locks use native XRP Ledger escrow. Trustlines for issued tokens.
+- SOL: balance, send, receive and history for SOL and SPL tokens. Lock SOL with a native stake lockup.
+- Swap XLM to SCOP on the Stellar DEX. Swaps are signed on your device.
+- Vaults: standard time-locks, vesting, multi-sig, multi-asset (beta), and HTLC. The operator keeps the shared Stellar contracts alive. There is no user upkeep fee for those contracts.
+- Move USDC between Stellar and Solana with Circle CCTP V2, signed on your device.
+- Flexible Vesting is still coming soon.
+
+## StellarTimeLock Protection Standard, version 1.0
+
+Version 1.0, December 2026.
+https://stellartimelock.com/protection-standard/
+
+Most crypto losses are not exploits. They are ordinary mistakes made in a hurry: a memo field left blank on an exchange deposit, an address edited after it was saved, a send that could not be undone.
+
+A memo is a short note that travels with a payment. An exchange reads that note to decide which customer the coins belong to. A private wallet is an address a person controls directly. A private wallet has no use for a memo. An exchange does.
+
+This is the standard we build to, published so other wallets can copy it rather than reinvent it.
+
+Current app status. A rule marked Pending next update is not live. Do not describe a pending rule as live.
+
+### Rule 1. A saved address is one record
+
+https://stellartimelock.com/protection-standard/#one-record
+Status: Pending next update.
+
+The address, its memo and whether it is a private wallet or an exchange are stored together, not as separate fields.
+
+Saving writes one record. The address is not stored on its own. The memo is not stored on its own. The choice of private wallet or exchange is not stored on its own. If the record cannot be saved whole, nothing is saved.
+
+### Rule 2. Exchange addresses require a memo
+
+https://stellartimelock.com/protection-standard/#exchange-memo
+Status: live for Stellar (XLM/USDC) addresses. Pending next update for XRP destination tags.
+
+Saving an address marked as an exchange with an empty memo is refused, and the reason is stated plainly.
+
+The save stops. The screen says the memo is empty and that an exchange address needs one. The record is not saved.
+
+### Rule 3. Editing one clears both
+
+https://stellartimelock.com/protection-standard/#editing-clears-both
+Status: Pending next update.
+
+Change the address or the memo and the record clears, so both have to be entered again. A saved destination can never end up pointing somewhere new while carrying the memo for the old one.
+
+Change the address, and the record is cleared. Change the memo, and the record is cleared. The address and the memo both have to be entered again, and the private-or-exchange choice has to be made again. A saved destination cannot keep the old memo on a new address, or a new memo on the old address.
+
+### Rule 4. Blocked before signing, not after
+
+https://stellartimelock.com/protection-standard/#blocked-before-signing
+Status: live for Stellar XLM sends. Pending next update for USDC and XRP.
+
+A send to an exchange address with no memo never reaches the signing step. A send to a private wallet with no memo goes through, because a private wallet has no use for one.
+
+The exchange send stops before you are asked to sign. You do not approve it. A send to a private wallet with no memo is allowed and does reach signing.
+
+The rule exists because a missing memo is unrecoverable. The coins arrive at an exchange that cannot credit them, and nobody can send them back.
+
+### The saved-destination record
+
+https://stellartimelock.com/protection-standard/#protection-standard-record
+Status: Pending next update.
+
+One saved destination is one record. It has exactly three fields, and all three are required. This is the record other wallets can copy. The record structure is Pending next update.
+
+```json
+{
+  "address": "destination address",
+  "memo": "deposit note",
+  "type": "exchange"
+}
+```
+
+- address: the destination the coins are sent to. Always required. Saved only with memo and type.
+- memo: text. The note that travels with the payment. An exchange uses it to tell which customer the coins belong to. Required when type is exchange. May be empty when type is private.
+- type: either exchange or private. Nothing else. Always required. Saved only with address and memo.
+
+All three are saved together or not at all. If one required field is missing, the record is not saved. An empty memo on type exchange counts as missing.
+
+Editing the address or the memo clears the record. The address, the memo, and the type have to be entered again.
+
+A send to type exchange with an empty memo is refused before signing. That send never reaches the signing step.
+
+StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only: https://play.google.com/store/apps/details?id=com.stellartimelock.v2
+
+## Contracts
+
+- xlm_vault, mainnet: CCWDMIPD4ZTTIV5LR53PD325MS6VRGF3WJEJRKNCIKK3G7H6AXJ3UE4F
+- multi_asset_vault_v2, mainnet: CAPXQVGAD2TZNEDKZZDX3YKUBHQ2UI2XDI5AND6Z35D2YY2NZ7AJV6LM
+- multi_asset_vault (beta), mainnet: CBKOYL6BHVCHB4DJFVNHLGJKLCIFVRRRDVN2NRWX6TKRHQJQZQHPCACV
+- dual_approval_vault (multi-sig), mainnet: per-vault instances from WASM 703fc35c4823b3becf7ae010e2951da1e4a259d5ec46dd2b85edc7b0151b71c5
+- htlc, mainnet: CDPWT5VY4YFBUKUTZ7LKQNQ3FVJE5VSKJJD4LFBLUY4VSYYSHKAUTRCH
+- flexible_vesting, mainnet: CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I (app screen coming soon)
+
+Source for htlc and flexible_vesting (GPL-3.0): https://github.com/stellartimelock/stellartimelock-contracts
+Source for xlm_vault, multi_asset_vault_v2, multi_asset_vault and dual_approval_vault is not published yet; the original source could not be recovered.
+XRP and SOL time locks use native protocol features (XRPL escrows and Solana stake lockups) with no custom smart contracts.
+Contract list: https://stellartimelock.com/contracts/
+
+## Post-quantum roadmap
+
+The only post-quantum item that is live is the website connection. HTLC locks are live, and they are not a post-quantum control. Later post-quantum work is not in the app yet. StellarTimeLock is not quantum-proof.
+
+- Already live: the connection to https://stellartimelock.com uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare. That protects visits to this website against harvest-now-decrypt-later.
+- HTLC locks: live today. This is a current part of the wallet, not a post-quantum control.
+- Coming: HTLC locks will switch to a random 32-byte secret. That random-secret upgrade will be a post-quantum hardening of the lock.
+- Coming: Key Manager device pairing will upgrade to hybrid X25519 + ML-KEM-768. Pairing created before that upgrade will still open.
+- SOL locks use native Solana stake lockups. A Solana timed-lock program is not deployed. New XRP token locks are later work.
+- Limit: on-chain signatures (ed25519 on Stellar, XRP, and Solana) are set by each blockchain, not by StellarTimeLock. StellarTimeLock will adopt post-quantum signatures as those networks add them.
+
+https://stellartimelock.com/post-quantum/
+
+## Pages
+
+- Home: https://stellartimelock.com/
+- Protection Standard, version 1.0: https://stellartimelock.com/protection-standard/
+- Privacy: https://stellartimelock.com/privacy/
+- Terms: https://stellartimelock.com/terms/
+- Disclosures: https://stellartimelock.com/disclosures/
+- Contact: StellarTimeLock@gmail.com

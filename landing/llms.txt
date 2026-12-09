@@ -64,6 +64,7 @@ Current app status. The same words are in the page's hidden tags.
 
 ## Optional
 
+- [Full text for agents](https://stellartimelock.com/llms-full.txt)
 - [Home](https://stellartimelock.com/)
 - [StellarTimeLock Protection Standard, version 1.0](https://stellartimelock.com/protection-standard/)
 - [Privacy](https://stellartimelock.com/privacy/)

@@ -25,6 +25,18 @@ StellarTimeLock V2 is live on Google Play as `com.stellartimelock.v2`, updated 3
 
 [StellarTimeLock V2 on Google Play](https://play.google.com/store/apps/details?id=com.stellartimelock.v2)
 
+## Protection Standard
+
+StellarTimeLock Protection Standard, version 1.0 (December 2026): [stellartimelock.com/protection-standard](https://stellartimelock.com/protection-standard/)
+
+A saved destination is one record with three fields: address, memo, and type (`exchange` or `private`). All three are saved together or not at all. Editing the address or the memo clears the record. A send to type exchange with an empty memo is refused before signing.
+
+- Rule 1 (one record): Pending next update. https://stellartimelock.com/protection-standard/#one-record
+- Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags. https://stellartimelock.com/protection-standard/#exchange-memo
+- Rule 3 (editing one clears both): Pending next update. https://stellartimelock.com/protection-standard/#editing-clears-both
+- Rule 4 (blocked before signing): live for Stellar XLM sends; Pending next update for USDC and XRP. https://stellartimelock.com/protection-standard/#blocked-before-signing
+- Record structure: Pending next update. https://stellartimelock.com/protection-standard/#protection-standard-record
+
 ## Mainnet Contract Addresses
 
 | Contract | Address |

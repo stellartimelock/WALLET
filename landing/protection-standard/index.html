@@ -15,14 +15,19 @@
   <meta property="og:image" content="https://stellartimelock.com/assets/logo.png" />
   <meta property="og:image:alt" content="Stellar TimeLock logo" />
   <meta property="og:url" content="https://stellartimelock.com/protection-standard/" />
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Stellar TimeLock" />
+  <meta property="article:author" content="StellarTimeLock, LLC" />
+  <meta property="article:section" content="Protection Standard" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@stellartimelock" />
   <meta name="twitter:title" content="StellarTimeLock Protection Standard, version 1.0" />
   <meta name="twitter:description" content="Version 1.0, December 2026. Rule 1 (one record): Pending next update. Rule 2: live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags. Rule 3: Pending next update. Rule 4: live for Stellar XLM sends; Pending next update for USDC and XRP. Record structure: Pending next update. StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only." />
   <meta name="twitter:image" content="https://stellartimelock.com/assets/logo.png" />
   <link rel="canonical" href="https://stellartimelock.com/protection-standard/" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://stellartimelock.com/sitemap.xml" />
+  <link rel="alternate" type="text/plain" href="https://stellartimelock.com/llms.txt" title="LLM site summary" />
+  <link rel="alternate" type="text/plain" href="https://stellartimelock.com/llms-full.txt" title="LLM full text" />
   <link rel="icon" type="image/png" href="../assets/logo.png" />
   <link rel="stylesheet" href="../assets/style.css" />
   <script>document.documentElement.classList.add("nav-js");</script>
@@ -56,14 +61,67 @@
         "publisher": { "@id": "https://stellartimelock.com/#organization" }
       },
       {
+        "@type": "TechArticle",
+        "@id": "https://stellartimelock.com/protection-standard/#article",
+        "headline": "StellarTimeLock Protection Standard, version 1.0",
+        "name": "StellarTimeLock Protection Standard, version 1.0",
+        "version": "1.0",
+        "inLanguage": "en",
+        "datePublished": "2026-12",
+        "url": "https://stellartimelock.com/protection-standard/",
+        "image": "https://stellartimelock.com/assets/logo.png",
+        "description": "StellarTimeLock Protection Standard, version 1.0 (December 2026). Rule 1 (one record): Pending next update. Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags. Rule 3 (editing one clears both): Pending next update. Rule 4 (blocked before signing): live for Stellar XLM sends; Pending next update for USDC and XRP. Record structure: Pending next update. StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only.",
+        "author": { "@id": "https://stellartimelock.com/#organization" },
+        "publisher": { "@id": "https://stellartimelock.com/#organization" },
+        "about": { "@id": "https://stellartimelock.com/#app" },
+        "mainEntityOfPage": { "@id": "https://stellartimelock.com/protection-standard/#webpage" },
+        "hasPart": [
+          {
+            "@type": "WebPageElement",
+            "name": "1. A saved address is one record",
+            "url": "https://stellartimelock.com/protection-standard/#one-record",
+            "description": "Pending next update. The address, its memo and whether it is a private wallet or an exchange are stored together, not as separate fields. Saving writes one record. If the record cannot be saved whole, nothing is saved."
+          },
+          {
+            "@type": "WebPageElement",
+            "name": "2. Exchange addresses require a memo",
+            "url": "https://stellartimelock.com/protection-standard/#exchange-memo",
+            "description": "live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags. Saving an address marked as an exchange with an empty memo is refused, and the reason is stated plainly."
+          },
+          {
+            "@type": "WebPageElement",
+            "name": "3. Editing one clears both",
+            "url": "https://stellartimelock.com/protection-standard/#editing-clears-both",
+            "description": "Pending next update. Change the address or the memo and the record clears, so both have to be entered again. A saved destination can never end up pointing somewhere new while carrying the memo for the old one."
+          },
+          {
+            "@type": "WebPageElement",
+            "name": "4. Blocked before signing, not after",
+            "url": "https://stellartimelock.com/protection-standard/#blocked-before-signing",
+            "description": "live for Stellar XLM sends; Pending next update for USDC and XRP. A send to an exchange address with no memo never reaches the signing step. A send to a private wallet with no memo goes through, because a private wallet has no use for one."
+          },
+          {
+            "@type": "WebPageElement",
+            "name": "The saved-destination record",
+            "url": "https://stellartimelock.com/protection-standard/#protection-standard-record",
+            "description": "Pending next update. One saved destination is one record with exactly three fields: address (the destination, always required), memo (text; required when type is exchange; may be empty when type is private), and type (exchange or private). All three are saved together or not at all. Editing the address or the memo clears the record. A send to type exchange with an empty memo is refused before signing."
+          }
+        ]
+      },
+      {
         "@type": "WebPage",
         "@id": "https://stellartimelock.com/protection-standard/#webpage",
         "url": "https://stellartimelock.com/protection-standard/",
         "name": "StellarTimeLock Protection Standard, version 1.0",
-        "version": "1.0",
-        "datePublished": "2026-12",
-        "description": "StellarTimeLock Protection Standard, version 1.0, December 2026. Rule 1 (one record): Pending next update. Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags. Rule 3 (editing one clears both): Pending next update. Rule 4 (blocked before signing): live for Stellar XLM sends; Pending next update for USDC and XRP. Record structure: Pending next update.",
-        "isPartOf": { "@id": "https://stellartimelock.com/#organization" },
+        "description": "StellarTimeLock Protection Standard, version 1.0 (December 2026). Rule 1 (one record): Pending next update. Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags. Rule 3 (editing one clears both): Pending next update. Rule 4 (blocked before signing): live for Stellar XLM sends; Pending next update for USDC and XRP. Record structure: Pending next update. StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only.",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://stellartimelock.com/#website",
+          "name": "Stellar TimeLock",
+          "url": "https://stellartimelock.com/",
+          "publisher": { "@id": "https://stellartimelock.com/#organization" }
+        },
+        "mainEntity": { "@id": "https://stellartimelock.com/protection-standard/#article" },
         "about": { "@id": "https://stellartimelock.com/#app" },
         "publisher": { "@id": "https://stellartimelock.com/#organization" }
       }

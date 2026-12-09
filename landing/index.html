@@ -27,6 +27,9 @@
   <meta name="twitter:image" content="https://stellartimelock.com/assets/logo.png" />
 
   <link rel="canonical" href="https://stellartimelock.com/" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://stellartimelock.com/sitemap.xml" />
+  <link rel="alternate" type="text/plain" href="https://stellartimelock.com/llms.txt" title="LLM site summary" />
+  <link rel="alternate" type="text/plain" href="https://stellartimelock.com/llms-full.txt" title="LLM full text" />
   <link rel="icon" type="image/png" href="assets/logo.png" />
   <link rel="stylesheet" href="assets/style.css" />
   <script>document.documentElement.classList.add("nav-js");</script>
@@ -51,8 +54,25 @@
         "name": "StellarTimeLock",
         "description": "StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only. StellarTimeLock is a non-custodial Android wallet for Stellar time lock, crypto vesting, XRP escrow and Solana stake lock. The connection to stellartimelock.com uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare against harvest-now-decrypt-later. A random-secret HTLC upgrade and hybrid X25519 + ML-KEM-768 Key Manager pairing are coming later.",
         "keywords": "post-quantum cryptography, PQC, quantum-resistant, ML-KEM, FIPS 203, hybrid key exchange, harvest now decrypt later, Stellar time lock, crypto vesting, XRP escrow, Solana stake lock",
-        "isPartOf": { "@id": "https://stellartimelock.com/#organization" },
-        "about": { "@id": "https://stellartimelock.com/#app" }
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://stellartimelock.com/#website",
+          "name": "Stellar TimeLock",
+          "url": "https://stellartimelock.com/",
+          "publisher": { "@id": "https://stellartimelock.com/#organization" }
+        },
+        "about": { "@id": "https://stellartimelock.com/#app" },
+        "significantLink": "https://stellartimelock.com/protection-standard/",
+        "mentions": {
+          "@type": "TechArticle",
+          "@id": "https://stellartimelock.com/protection-standard/#article",
+          "url": "https://stellartimelock.com/protection-standard/",
+          "name": "StellarTimeLock Protection Standard, version 1.0",
+          "headline": "StellarTimeLock Protection Standard, version 1.0",
+          "version": "1.0",
+          "datePublished": "2026-12",
+          "description": "StellarTimeLock Protection Standard, version 1.0 (December 2026). Rule 1 (one record): Pending next update. Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags. Rule 3 (editing one clears both): Pending next update. Rule 4 (blocked before signing): live for Stellar XLM sends; Pending next update for USDC and XRP. Record structure: Pending next update. A saved destination is one record with address, memo, and type (exchange or private). StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only."
+        }
       },
       {
         "@type": "SoftwareApplication",

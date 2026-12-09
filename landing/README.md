@@ -31,6 +31,7 @@ TODO: create a Web3Forms access key for isaacdschuster@gmail.com at https://web3
 ## Store listing
 
 - Google Play (V2): StellarTimeLock V2 is live as `com.stellartimelock.v2`, updated 30 November 2026, mainnet only. `https://play.google.com/store/apps/details?id=com.stellartimelock.v2`
+- Protection Standard, version 1.0 (December 2026): `https://stellartimelock.com/protection-standard/`. Rule 1 (one record): Pending next update. Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags. Rule 3 (editing one clears both): Pending next update. Rule 4 (blocked before signing): live for Stellar XLM sends; Pending next update for USDC and XRP. Record structure: Pending next update.
 - Canonical / Open Graph URLs if the public domain changes
 
 ## Branding

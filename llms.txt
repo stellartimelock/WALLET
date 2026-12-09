@@ -12,11 +12,13 @@ This GitHub repository is a **public security and legal reference**. The wallet 
 - Site llms.txt: https://stellartimelock.com/llms.txt
 - StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only: https://play.google.com/store/apps/details?id=com.stellartimelock.v2
 - StellarTimeLock Protection Standard, version 1.0 (December 2026): https://stellartimelock.com/protection-standard/
-  - Rule 1 (one record): Pending next update.
-  - Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags.
-  - Rule 3 (editing one clears both): Pending next update.
-  - Rule 4 (blocked before signing): live for Stellar XLM sends; Pending next update for USDC and XRP.
-  - Record structure: Pending next update.
+  A saved destination is one record with three fields: address (the destination), memo (text; required when type is exchange; may be empty when type is private), and type (exchange or private). All three are saved together or not at all. Editing the address or the memo clears the record. A send to type exchange with an empty memo is refused before signing.
+  - Rule 1, one record (https://stellartimelock.com/protection-standard/#one-record): Pending next update.
+  - Rule 2, exchange requires memo on save (https://stellartimelock.com/protection-standard/#exchange-memo): live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags.
+  - Rule 3, editing one clears both (https://stellartimelock.com/protection-standard/#editing-clears-both): Pending next update.
+  - Rule 4, blocked before signing (https://stellartimelock.com/protection-standard/#blocked-before-signing): live for Stellar XLM sends; Pending next update for USDC and XRP.
+  - Record structure (https://stellartimelock.com/protection-standard/#protection-standard-record): Pending next update.
+- Full text for agents: https://stellartimelock.com/llms-full.txt
 - Contact: StellarTimeLock@gmail.com
 
 ## Key docs in this repo
