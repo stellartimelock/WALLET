@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StellarTimeLock Protection Standard, version 1.0 | Stellar TimeLock</title>
+  <meta name="description" content="StellarTimeLock Protection Standard, version 1.0 (December 2026). Rule 1 (one record): In V2. Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; in V2 for XRP destination tags. Rule 3 (editing one clears both): In V2. Rule 4 (blocked before signing): live for Stellar XLM sends; in V2 for USDC and XRP. Record structure: In V2. In V2 means built into the V2 app on 9 December 2026; it reaches Google Play with the next V2 update after the 30 November listing. StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only." />
+  <meta name="protection-standard-status" content="StellarTimeLock Protection Standard, version 1.0. Rule 1 (one record): In V2. Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; in V2 for XRP destination tags. Rule 3 (editing one clears both): In V2. Rule 4 (blocked before signing): live for Stellar XLM sends; in V2 for USDC and XRP. Record structure: In V2. In V2 means built into the V2 app on 9 December 2026; it reaches Google Play with the next V2 update after the 30 November listing." />
+  <meta name="author" content="StellarTimeLock, LLC" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#05070d" />
+  <meta name="stellar-timelock-v2" content="StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only. https://play.google.com/store/apps/details?id=com.stellartimelock.v2" />
+  <meta property="og:title" content="StellarTimeLock Protection Standard, version 1.0" />
+  <meta property="og:description" content="Version 1.0, December 2026. Rule 1 (one record): In V2. Rule 2: live for Stellar (XLM/USDC) addresses; in V2 for XRP destination tags. Rule 3: In V2. Rule 4: live for Stellar XLM sends; in V2 for USDC and XRP. Record structure: In V2. In V2 means built into the V2 app on 9 December 2026; it reaches Google Play with the next V2 update after the 30 November listing. StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only." />
+  <meta property="og:image" content="https://stellartimelock.com/assets/logo.png" />
+  <meta property="og:image:alt" content="Stellar TimeLock logo" />
+  <meta property="og:url" content="https://stellartimelock.com/protection-standard/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Stellar TimeLock" />
+  <meta property="article:author" content="StellarTimeLock, LLC" />
+  <meta property="article:section" content="Protection Standard" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@stellartimelock" />
+  <meta name="twitter:title" content="StellarTimeLock Protection Standard, version 1.0" />
+  <meta name="twitter:description" content="Version 1.0, December 2026. Rule 1 (one record): In V2. Rule 2: live for Stellar (XLM/USDC) addresses; in V2 for XRP destination tags. Rule 3: In V2. Rule 4: live for Stellar XLM sends; in V2 for USDC and XRP. Record structure: In V2. In V2 means built into the V2 app on 9 December 2026; it reaches Google Play with the next V2 update after the 30 November listing. StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only." />
+  <meta name="twitter:image" content="https://stellartimelock.com/assets/logo.png" />
+  <link rel="canonical" href="https://stellartimelock.com/protection-standard/" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://stellartimelock.com/sitemap.xml" />
+  <link rel="alternate" type="text/plain" href="https://stellartimelock.com/llms.txt" title="LLM site summary" />
+  <link rel="alternate" type="text/plain" href="https://stellartimelock.com/llms-full.txt" title="LLM full text" />
+  <link rel="icon" type="image/png" href="../assets/logo.png" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script>document.documentElement.classList.add("nav-js");</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://stellartimelock.com/#organization",
+        "name": "StellarTimeLock, LLC",
+        "url": "https://stellartimelock.com",
+        "email": "StellarTimeLock@gmail.com",
+        "logo": "https://stellartimelock.com/assets/logo.png",
+        "description": "StellarTimeLock, LLC publishes StellarTimeLock V2, live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only. The connection to stellartimelock.com uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://stellartimelock.com/#app",
+        "name": "StellarTimeLock V2",
+        "operatingSystem": "Android",
+        "applicationCategory": "FinanceApplication",
+        "url": "https://stellartimelock.com",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.stellartimelock.v2",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.stellartimelock.v2",
+        "identifier": "com.stellartimelock.v2",
+        "dateModified": "2026-11-30",
+        "releaseNotes": "Updated 30 November 2026. StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, mainnet only.",
+        "isAccessibleForFree": true,
+        "description": "StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only. It is a non-custodial Android wallet for Stellar time lock, crypto vesting, XRP escrow and Solana stake lock. The connection to stellartimelock.com uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare against harvest-now-decrypt-later. HTLC locks are live. A random-secret HTLC upgrade and hybrid X25519 + ML-KEM-768 Key Manager pairing are coming later.",
+        "publisher": { "@id": "https://stellartimelock.com/#organization" }
+      },
+      {
+        "@type": "TechArticle",
+        "@id": "https://stellartimelock.com/protection-standard/#article",
+        "headline": "StellarTimeLock Protection Standard, version 1.0",
+        "name": "StellarTimeLock Protection Standard, version 1.0",
+        "version": "1.0",
+        "inLanguage": "en",
+        "datePublished": "2026-12",
+        "url": "https://stellartimelock.com/protection-standard/",
+        "image": "https://stellartimelock.com/assets/logo.png",
+        "description": "StellarTimeLock Protection Standard, version 1.0 (December 2026). Rule 1 (one record): In V2. Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; in V2 for XRP destination tags. Rule 3 (editing one clears both): In V2. Rule 4 (blocked before signing): live for Stellar XLM sends; in V2 for USDC and XRP. Record structure: In V2. In V2 means built into the V2 app on 9 December 2026; it reaches Google Play with the next V2 update after the 30 November listing. StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only.",
+        "author": { "@id": "https://stellartimelock.com/#organization" },
+        "publisher": { "@id": "https://stellartimelock.com/#organization" },
+        "about": { "@id": "https://stellartimelock.com/#app" },
+        "mainEntityOfPage": { "@id": "https://stellartimelock.com/protection-standard/#webpage" },
+        "hasPart": [
+          {
+            "@type": "WebPageElement",
+            "name": "1. A saved address is one record",
+            "url": "https://stellartimelock.com/protection-standard/#one-record",
+            "description": "In V2. The address, its memo and whether it is a private wallet or an exchange are stored together, not as separate fields. Saving writes one record. If the record cannot be saved whole, nothing is saved."
+          },
+          {
+            "@type": "WebPageElement",
+            "name": "2. Exchange addresses require a memo",
+            "url": "https://stellartimelock.com/protection-standard/#exchange-memo",
+            "description": "live for Stellar (XLM/USDC) addresses; in V2 for XRP destination tags. Saving an address marked as an exchange with an empty memo is refused, and the reason is stated plainly."
+          },
+          {
+            "@type": "WebPageElement",
+            "name": "3. Editing one clears both",
+            "url": "https://stellartimelock.com/protection-standard/#editing-clears-both",
+            "description": "In V2. Change the address or the memo and the record clears, so both have to be entered again. A saved destination can never end up pointing somewhere new while carrying the memo for the old one."
+          },
+          {
+            "@type": "WebPageElement",
+            "name": "4. Blocked before signing, not after",
+            "url": "https://stellartimelock.com/protection-standard/#blocked-before-signing",
+            "description": "live for Stellar XLM sends; in V2 for USDC and XRP. A send to an exchange address with no memo never reaches the signing step. A send to a private wallet with no memo goes through, because a private wallet has no use for one."
+          },
+          {
+            "@type": "WebPageElement",
+            "name": "The saved-destination record",
+            "url": "https://stellartimelock.com/protection-standard/#protection-standard-record",
+            "description": "In V2. One saved destination is one record with exactly three fields: address (the destination, always required), memo (text; required when type is exchange; may be empty when type is private), and type (exchange or private). All three are saved together or not at all. Editing the address or the memo clears the record. A send to type exchange with an empty memo is refused before signing."
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://stellartimelock.com/protection-standard/#webpage",
+        "url": "https://stellartimelock.com/protection-standard/",
+        "name": "StellarTimeLock Protection Standard, version 1.0",
+        "description": "StellarTimeLock Protection Standard, version 1.0 (December 2026). Rule 1 (one record): In V2. Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; in V2 for XRP destination tags. Rule 3 (editing one clears both): In V2. Rule 4 (blocked before signing): live for Stellar XLM sends; in V2 for USDC and XRP. Record structure: In V2. In V2 means built into the V2 app on 9 December 2026; it reaches Google Play with the next V2 update after the 30 November listing. StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only.",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://stellartimelock.com/#website",
+          "name": "Stellar TimeLock",
+          "url": "https://stellartimelock.com/",
+          "publisher": { "@id": "https://stellartimelock.com/#organization" }
+        },
+        "mainEntity": { "@id": "https://stellartimelock.com/protection-standard/#article" },
+        "about": { "@id": "https://stellartimelock.com/#app" },
+        "publisher": { "@id": "https://stellartimelock.com/#organization" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<p hidden>StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only. https://play.google.com/store/apps/details?id=com.stellartimelock.v2</p>
+<p hidden>StellarTimeLock Protection Standard, version 1.0. Rule 1 (one record): In V2. Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; in V2 for XRP destination tags. Rule 3 (editing one clears both): In V2. Rule 4 (blocked before signing): live for Stellar XLM sends; in V2 for USDC and XRP. Record structure: In V2. In V2 means built into the V2 app on 9 December 2026; it reaches Google Play with the next V2 update after the 30 November listing.</p>
+<header class="site-header">
+  <div class="nav-brand-bar">
+    <a class="brand" href="../" aria-label="Stellar TimeLock home">
+      <img src="../assets/logo.png" alt="" class="brand-logo" />
+      <span class="brand-name">Stellar TimeLock</span>
+    </a>
+    <button
+      type="button"
+      class="nav-toggle"
+      aria-expanded="false"
+      aria-controls="primary-nav"
+      aria-label="Open menu"
+    >
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="nav-links-bar" id="primary-nav">
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../#features">Features</a>
+      <a href="../#security">Security</a>
+      <a href="../post-quantum/">Post-quantum</a>
+      <a href="./" aria-current="page">Protection Standard</a>
+      <a href="../#faq">FAQ</a>
+      <a href="../learn/">Learn</a>
+      <a href="../contracts/">Contracts</a>
+      <a href="../#v2">V2</a>
+      <a href="https://files.stellartimelock.com">FILES+</a>
+      <a href="https://flipsend.stellartimelock.com">FlipSend</a>
+      <a href="../music/">Music</a>
+      <a href="../video/">Video</a>
+      <a href="../write/">Write</a>
+      <a
+        href="https://github.com/stellartimelock/WALLET"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-link-github"
+      >
+        <svg
+          class="nav-link-github-icon"
+          viewBox="0 0 24 24"
+          width="14"
+          height="14"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path
+            fill="currentColor"
+            d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.7.08-.7 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.72 1.27 3.38.97.11-.75.41-1.27.75-1.56-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"
+          />
+        </svg>
+        GitHub
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main class="legal" id="protection-standard">
+  <h1>StellarTimeLock Protection Standard, version 1.0</h1>
+  <p class="version-line">Version 1.0, December 2026</p>
+  <p class="legal-lede">
+    Most crypto losses are not exploits. They are ordinary mistakes made in a hurry: a memo field left blank on an exchange deposit, an address edited after it was saved, a send that could not be undone.
+  </p>
+  <p>
+    A memo is a short note that travels with a payment. An exchange reads that note to decide which customer the coins belong to. A private wallet is an address a person controls directly. A private wallet has no use for a memo. An exchange does.
+  </p>
+  <p>
+    This is the standard we build to, published so other wallets can copy it rather than reinvent it.
+  </p>
+  <p>
+    <strong>How to read the labels.</strong> <span class="pq-label pq-label-live">Live</span> means it is in the V2 app on Google Play (listing updated 30 November 2026).
+    <span class="pq-label pq-label-live">In V2</span> means it is built into the V2 app as of 9 December 2026 and reaches Google Play with the next V2 update.
+  </p>
+
+  <section id="one-record">
+    <h2>1. A saved address is one record <span class="pq-label pq-label-live">In V2</span></h2>
+    <p>
+      The address, its memo and whether it is a private wallet or an exchange are stored together, not as separate fields.
+    </p>
+    <p>
+      Saving writes one record. The address is not stored on its own. The memo is not stored on its own. The choice of private wallet or exchange is not stored on its own. If the record cannot be saved whole, nothing is saved.
+    </p>
+  </section>
+
+  <section id="exchange-memo">
+    <h2>2. Exchange addresses require a memo</h2>
+    <p>
+      <span class="pq-label pq-label-live">Live</span>
+      Live for Stellar (XLM/USDC) addresses.
+      <span class="pq-label pq-label-live">In V2</span>
+      In V2 for XRP destination tags (an XRP exchange or casino address needs its destination tag).
+    </p>
+    <p>
+      Saving an address marked as an exchange with an empty memo is refused, and the reason is stated plainly.
+    </p>
+    <p>
+      The save stops. The screen says the memo is empty and that an exchange address needs one. The record is not saved.
+    </p>
+  </section>
+
+  <section id="editing-clears-both">
+    <h2>3. Editing one clears both <span class="pq-label pq-label-live">In V2</span></h2>
+    <p>
+      Change the address or the memo and the record clears, so both have to be entered again. A saved destination can never end up pointing somewhere new while carrying the memo for the old one.
+    </p>
+    <p>
+      Change the address, and the record is cleared. Change the memo, and the record is cleared. The address and the memo both have to be entered again, and the private-or-exchange choice has to be made again. A saved destination cannot keep the old memo on a new address, or a new memo on the old address.
+    </p>
+  </section>
+
+  <section id="blocked-before-signing">
+    <h2>4. Blocked before signing, not after</h2>
+    <p>
+      <span class="pq-label pq-label-live">Live</span>
+      Live for Stellar XLM sends.
+      <span class="pq-label pq-label-live">In V2</span>
+      In V2 for Circle USDC on Stellar and for XRP. An XRP payment is checked in the send step and again when it is signed.
+    </p>
+    <p>
+      A send to an exchange address with no memo never reaches the signing step. A send to a private wallet with no memo goes through, because a private wallet has no use for one.
+    </p>
+    <p>
+      The exchange send stops before you are asked to sign. You do not approve it. A send to a private wallet with no memo is allowed and does reach signing.
+    </p>
+  </section>
+
+  <p>
+    The rule exists because a missing memo is unrecoverable. The coins arrive at an exchange that cannot credit them, and nobody can send them back.
+  </p>
+
+  <section id="protection-standard-record">
+    <h2>The saved-destination record <span class="pq-label pq-label-live">In V2</span></h2>
+    <p>
+      One saved destination is one record. It has exactly three fields, and all three are required. This is the record other wallets can copy.
+    </p>
+    <pre><code>{
+  "address": "destination address",
+  "memo": "deposit note",
+  "type": "exchange"
+}</code></pre>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Field</th>
+          <th scope="col">What it holds</th>
+          <th scope="col">When it is required</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>address</code></td>
+          <td>The destination the coins are sent to.</td>
+          <td>Always. Saved only with memo and type.</td>
+        </tr>
+        <tr>
+          <td><code>memo</code></td>
+          <td>Text. The note that travels with the payment. An exchange uses it to tell which customer the coins belong to.</td>
+          <td>Required when type is exchange. May be empty when type is private.</td>
+        </tr>
+        <tr>
+          <td><code>type</code></td>
+          <td>Either <code>exchange</code> or <code>private</code>. Nothing else.</td>
+          <td>Always. Saved only with address and memo.</td>
+        </tr>
+      </tbody>
+    </table>
+    <ul>
+      <li>All three are saved together or not at all. If one required field is missing, the record is not saved. An empty memo on type <code>exchange</code> counts as missing.</li>
+      <li>Editing the address or the memo clears the record. The address, the memo, and the type have to be entered again.</li>
+      <li>A send to type <code>exchange</code> with an empty memo is refused before signing. That send never reaches the signing step.</li>
+    </ul>
+    <p>
+      In the StellarTimeLock app the type can also be <code>casino</code> (handled exactly like an exchange: memo or tag required) or <code>donation</code> (handled like a private wallet). On XRP the memo field is the destination tag. Solana has no memo, so that field is empty. An older saved address with no type is kept, shown as "needs type", and cannot be used to send until a type is chosen.
+    </p>
+  </section>
+
+  <p>
+    StellarTimeLock V2 is live on Google Play as
+    <a href="https://play.google.com/store/apps/details?id=com.stellartimelock.v2" rel="noopener">com.stellartimelock.v2</a>,
+    updated 30 November 2026, mainnet only.
+  </p>
+
+  <p><a href="../">← Back to home</a></p>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <nav class="footer-legal-links" aria-label="Site">
+      <a class="footer-link-btn" href="../">Home</a>
+      <a class="footer-link-btn" href="../privacy/">Privacy Policy</a>
+      <a class="footer-link-btn" href="../terms/">Terms of Use</a>
+      <a class="footer-link-btn" href="../disclosures/">Disclosures</a>
+      <a class="footer-link-btn" href="../post-quantum/">Post-quantum</a>
+      <a class="footer-link-btn" href="./" aria-current="page">Protection Standard</a>
+    </nav>
+    <p class="footer-copyright">&copy; 2026 StellarTimeLock, LLC.</p>
+  </div>
+</footer>
+<script src="../assets/nav.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" crossorigin="anonymous" data-cf-beacon='{"token":"6adff42a8edf4c448d2fe3847d949074"}'></script>
+</body>
+</html>

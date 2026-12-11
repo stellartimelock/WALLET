@@ -93,4 +93,8 @@ User-agent: Diffbot
 Allow: /
 Disallow: /tally/
 
+# Protection Standard, version 1.0: https://stellartimelock.com/protection-standard/
+# LLM summary: https://stellartimelock.com/llms.txt
+# LLM full text: https://stellartimelock.com/llms-full.txt
+
 Sitemap: https://stellartimelock.com/sitemap.xml
