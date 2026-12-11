@@ -11,7 +11,7 @@ StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 
 
 - Add XRP and SOL wallets by creating a new wallet, importing an existing one, or using an existing address. Multiple wallets per chain.
 - XRP: balance, send, receive and history. Time locks use native XRP Ledger escrow. Trustlines for issued tokens.
-- SOL: balance, send, receive and history for SOL and SPL tokens. Lock SOL with a native stake lockup.
+- SOL: balance, send, receive and history for SOL and SPL tokens. In V2, the available Solana option is Jito pool staking: stake SOL into the Jito SPL Stake Pool and receive JitoSOL. Once you enter an epoch, you cannot unlock or withdraw mid-epoch, not after 15 minutes or any other partial window. Withdrawals happen with the next Solana epoch; the app shows it as “withdraw with the next epoch” with the next epoch’s date and time. You can check Solana epoch timing yourself at https://solanaclock.com. 1-SOL native Solana staking is coming in a future update. The custom Solana timed-lock program is already built and awaiting mainnet deployment, and it is coming in a future update.
 - Swap XLM to SCOP on the Stellar DEX. Swaps are signed on your device.
 - Vaults: standard time-locks, vesting, multi-sig, multi-asset (beta), and HTLC. The operator keeps the shared Stellar contracts alive. There is no user upkeep fee for those contracts.
 - Move USDC between Stellar and Solana with Circle CCTP V2, signed on your device.
@@ -106,7 +106,7 @@ StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 
 
 Source for htlc and flexible_vesting (GPL-3.0): https://github.com/stellartimelock/stellartimelock-contracts
 Source for xlm_vault, multi_asset_vault_v2, multi_asset_vault and dual_approval_vault is not published yet; the original source could not be recovered.
-XRP and SOL time locks use native protocol features (XRPL escrows and Solana stake lockups) with no custom smart contracts.
+XRP time locks use native protocol features (XRPL escrows) with no custom smart contracts. In V2, the available Solana option is Jito pool staking: stake SOL into the Jito SPL Stake Pool and receive JitoSOL. Once you enter an epoch, you cannot unlock or withdraw mid-epoch, not after 15 minutes or any other partial window. Withdrawals happen with the next Solana epoch; the app shows it as “withdraw with the next epoch” with the next epoch’s date and time. You can check Solana epoch timing yourself at https://solanaclock.com. 1-SOL native Solana staking is coming in a future update. The custom Solana timed-lock program is already built and awaiting mainnet deployment, and it is coming in a future update.
 Contract list: https://stellartimelock.com/contracts/
 
 ## Post-quantum roadmap
@@ -117,7 +117,7 @@ The website connection is post-quantum today. Three more items are built into th
 - In V2: new HTLC locks draw a random 32-byte secret on the device. The live HTLC contract is unchanged and older passphrase locks still claim.
 - In V2: Key Manager device pairing uses hybrid X25519 + ML-KEM-768 (FIPS 203) when both devices support it; older pairing still works. Fortress does not speak the hybrid version yet.
 - In V2: XRP token locks use the XRP Ledger Token Escrow (XLS-85) from the XRP / Token switch on the XRP lock screen.
-- Not deployed: the Solana timed-lock program. SOL locks use native Solana stake lockups until it is deployed on mainnet.
+- Future: 1-SOL native Solana staking is coming in a future update. The custom Solana timed-lock program is already built and awaiting mainnet deployment, and it is coming in a future update.
 - Limit: on-chain signatures (ed25519 on Stellar, XRP, and Solana) are set by each blockchain, not by StellarTimeLock. StellarTimeLock will adopt post-quantum signatures as those networks add them.
 
 https://stellartimelock.com/post-quantum/

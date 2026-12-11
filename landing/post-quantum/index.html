@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Post-quantum roadmap | Stellar TimeLock</title>
   <meta name="description" content="The stellartimelock.com connection already uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare against harvest-now-decrypt-later. In the V2 app (6 December 2026 build): HTLC locks draw a random 32-byte secret, and Key Manager pairing uses hybrid X25519 + ML-KEM-768 when both devices support it. HTLC locks are live and are not a post-quantum control. StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only." />
-  <meta name="keywords" content="post-quantum cryptography, PQC, quantum-resistant, ML-KEM, FIPS 203, hybrid key exchange, harvest now decrypt later, X25519MLKEM768, Stellar time lock, crypto vesting, XRP escrow, Solana stake lock, StellarTimeLock" />
+  <meta name="keywords" content="post-quantum cryptography, PQC, quantum-resistant, ML-KEM, FIPS 203, hybrid key exchange, harvest now decrypt later, X25519MLKEM768, Stellar time lock, crypto vesting, XRP escrow, StellarTimeLock" />
   <meta name="author" content="StellarTimeLock, LLC" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#05070d" />
@@ -51,7 +51,7 @@
         "dateModified": "2026-11-30",
         "releaseNotes": "Updated 30 November 2026. StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, mainnet only.",
         "isAccessibleForFree": true,
-        "description": "StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only. StellarTimeLock is a non-custodial Android wallet for Stellar time lock, crypto vesting, XRP escrow and Solana stake lock. The connection to stellartimelock.com uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare against harvest-now-decrypt-later. HTLC locks are live. In the V2 app (6 December 2026 build): HTLC locks draw a random 32-byte secret, and Key Manager pairing uses hybrid X25519 + ML-KEM-768 when both devices support it.",
+        "description": "StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only. StellarTimeLock is a non-custodial Android wallet for Stellar time lock, crypto vesting, and XRP escrow, with Jito pool staking for SOL. The connection to stellartimelock.com uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare against harvest-now-decrypt-later. HTLC locks are live. In the V2 app (6 December 2026 build): HTLC locks draw a random 32-byte secret, and Key Manager pairing uses hybrid X25519 + ML-KEM-768 when both devices support it.",
         "publisher": { "@id": "https://stellartimelock.com/#organization" }
       },
       {
@@ -60,7 +60,7 @@
         "url": "https://stellartimelock.com/post-quantum/",
         "name": "Post-quantum roadmap",
         "description": "The stellartimelock.com connection uses hybrid key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare. HTLC locks are live and are not a post-quantum control. In the V2 app (6 December 2026 build): HTLC locks draw a random 32-byte secret, and Key Manager pairing uses hybrid X25519 + ML-KEM-768 when both devices support it. On-chain ed25519 signatures are set by each blockchain. This is not quantum-proof.",
-        "keywords": "post-quantum cryptography, PQC, quantum-resistant, ML-KEM, FIPS 203, hybrid key exchange, harvest now decrypt later, Stellar time lock, crypto vesting, XRP escrow, Solana stake lock",
+        "keywords": "post-quantum cryptography, PQC, quantum-resistant, ML-KEM, FIPS 203, hybrid key exchange, harvest now decrypt later, Stellar time lock, crypto vesting, XRP escrow",
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://stellartimelock.com/#website",
@@ -183,10 +183,9 @@
   <ul>
     <li>
       <span class="pq-label pq-label-soon">Coming</span>
-      <strong>Solana timed-lock program.</strong>
-      SOL locks use native Solana stake lockups today. The Solana timed-lock program
-      for plain SOL and pool tokens is built but not deployed on mainnet, so the SOL
-      pool lock and timed SOL lock still show Coming soon in the app.
+      <strong>Solana timed-lock program and 1-SOL native staking.</strong>
+      1-SOL native Solana staking is coming in a future update. The custom Solana timed-lock program is already built and awaiting mainnet deployment, and it is coming in a future update.
+      In V2, the available Solana option is Jito pool staking: stake SOL into the Jito SPL Stake Pool and receive JitoSOL. Once you enter an epoch, you cannot unlock or withdraw mid-epoch, not after 15 minutes or any other partial window. Withdrawals happen with the next Solana epoch; the app shows it as “withdraw with the next epoch” with the next epoch’s date and time. You can check Solana epoch timing yourself at <a href="https://solanaclock.com" rel="noopener">solanaclock.com</a>.
     </li>
   </ul>
 
