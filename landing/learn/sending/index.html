@@ -3,21 +3,85 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Sending safely (Module 3) | Stellar TimeLock</title>
-  <meta name="description" content="Memos, XRP destination tags, double-checking addresses, and why crypto transactions are final." />
+  <title>Send Crypto Safely: Memos &amp; Destination Tags | StellarTimeLock</title>
+  <meta name="description" content="What a Stellar memo and an XRP destination tag are, how to double-check an address, and why crypto payments are final. Short pages and a quick quiz." />
   <meta name="author" content="StellarTimeLock, LLC" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#05070d" />
   <link rel="canonical" href="https://stellartimelock.com/learn/sending/" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Sending safely (Module 3)" />
-  <meta property="og:description" content="Memos, XRP destination tags, double-checking addresses, and why crypto transactions are final." />
+  <meta property="og:site_name" content="StellarTimeLock" />
+  <meta property="og:title" content="Send Crypto Safely: Memos &amp; Destination Tags" />
+  <meta property="og:description" content="What a Stellar memo and an XRP destination tag are, how to double-check an address, and why crypto payments are final. Short pages and a quick quiz." />
   <meta property="og:url" content="https://stellartimelock.com/learn/sending/" />
+  <meta property="og:image" content="https://stellartimelock.com/assets/og/learn-sending.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="StellarTimeLock Learn, Module 3: Sending safely" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Send Crypto Safely: Memos &amp; Destination Tags" />
+  <meta name="twitter:description" content="What a Stellar memo and an XRP destination tag are, how to double-check an address, and why crypto payments are final. Short pages and a quick quiz." />
+  <meta name="twitter:image" content="https://stellartimelock.com/assets/og/learn-sending.png" />
   <link rel="icon" href="../../assets/logo.png" />
   <link rel="stylesheet" href="../../assets/style.css" />
-  <script>document.documentElement.classList.add("nav-js");</script>
+  <link rel="stylesheet" href="../../learn/learn.css" />
+  <script>document.documentElement.classList.add("nav-js","lrn-js");</script>
+  <noscript><style>body.learn .nav-links-bar{display:block !important}</style></noscript>
+  <script type="application/ld+json">
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "LearningResource",
+     "@id": "https://stellartimelock.com/learn/sending/#lesson",
+     "name": "Sending safely",
+     "description": "What a Stellar memo and an XRP destination tag are, how to double-check an address, and why crypto payments are final. Short pages and a quick quiz.",
+     "url": "https://stellartimelock.com/learn/sending/",
+     "inLanguage": "en",
+     "educationalLevel": "Beginner",
+     "timeRequired": "PT3M",
+     "learningResourceType": "Lesson with quiz",
+     "teaches": "how to send crypto safely, Stellar memo explained, XRP destination tag explained, are crypto transactions reversible, crypto exchange deposit memo",
+     "isPartOf": {
+      "@type": "Course",
+      "name": "Crypto Learning Modules",
+      "url": "https://stellartimelock.com/learn/"
+     },
+     "provider": {
+      "@type": "Organization",
+      "name": "StellarTimeLock, LLC",
+      "url": "https://stellartimelock.com/"
+     },
+     "image": "https://stellartimelock.com/assets/og/learn-sending.png"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://stellartimelock.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Learn",
+       "item": "https://stellartimelock.com/learn/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Sending safely",
+       "item": "https://stellartimelock.com/learn/sending/"
+      }
+     ]
+    }
+   ]
+  }
+  </script>
 </head>
-<body>
+<body class="learn learn-readerview">
 <header class="site-header">
   <div class="nav-brand-bar">
     <a class="brand" href="../../" aria-label="Stellar TimeLock home">
@@ -31,7 +95,7 @@
       aria-controls="primary-nav"
       aria-label="Open menu"
     >
-      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="nav-toggle-icon" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
     </button>
   </div>
   <div class="nav-links-bar" id="primary-nav">
@@ -74,34 +138,38 @@
   </div>
 </header>
 
-<main class="legal" id="learn-sending">
-  <p class="version-line"><a href="../">Crypto Learning Modules</a> &middot; Module 3 of 6</p>
-  <h1>Sending safely</h1>
-  <p class="legal-lede">Memos, XRP destination tags, double-checking addresses, and why crypto transactions are final.</p>
-  <section>
-    <h2>Memos and destination tags</h2>
-    <p>Exchanges often use one shared address for many customers. The <strong>memo</strong> (on Stellar) or <strong>destination tag</strong> (on XRP) tells the exchange which customer the coins belong to. Leave it out and the coins can arrive with no way to credit them.</p><p>A private wallet does not need a memo. StellarTimeLock's <a href="../../protection-standard/">Protection Standard</a> saves the address, the memo and the type together, and refuses an exchange send with an empty memo or tag before you are asked to sign.</p>
-  </section>
-  <section>
-    <h2>Check the address</h2>
-    <ul><li>Copy and paste, never retype. Then compare the first and last several characters.</li><li>Watch for clipboard malware that swaps an address after you copy it.</li><li>For a new or large payment, send a small test amount first.</li><li>Make sure the network matches: XLM goes to a Stellar address, XRP to an XRP address.</li></ul>
-  </section>
-  <section>
-    <h2>Transactions are final</h2>
-    <p>Once a payment is on the ledger there is no chargeback and no undo button. Nobody, including the wallet maker, can reverse it. That is why the checks happen before signing.</p>
-  </section>
-  <div class="learn-takeaways">
-    <h2>Key takeaways</h2>
-    <ul><li>Exchange deposits usually need a memo or destination tag.</li><li>Paste, compare, and test with a small amount.</li><li>There is no undo after a payment confirms.</li></ul>
+<div class="lrn">
+<div class="reader" style="--accent:#60a5fa" data-slug="sending" data-num="3" data-title="Sending safely" data-icon="🚀" data-accent="#60a5fa" data-url="https://stellartimelock.com/learn/sending/" data-next-slug="timelocks" data-next-title="Timelocks and vaults" data-next-icon="⏳">
+  <aside class="rail" aria-label="All modules"><a class="btn block" href="../">&larr; All Modules</a><h3>Modules</h3>
+      <a class="rl" data-slug="basics" style="--accent:#14b8a6" href="../basics/"><span class="e" aria-hidden="true">🔗</span><span>Crypto and blockchain basics</span><span class="st">1</span></a>
+      <a class="rl" data-slug="wallets" style="--accent:#d4af37" href="../wallets/"><span class="e" aria-hidden="true">🔑</span><span>Wallets, keys and self-custody</span><span class="st">2</span></a>
+      <a class="rl cur" data-slug="sending" style="--accent:#60a5fa" href="../sending/" aria-current="page"><span class="e" aria-hidden="true">🚀</span><span>Sending safely</span><span class="st">3</span></a>
+      <a class="rl" data-slug="timelocks" style="--accent:#a78bfa" href="../timelocks/"><span class="e" aria-hidden="true">⏳</span><span>Timelocks and vaults</span><span class="st">4</span></a>
+      <a class="rl" data-slug="swaps" style="--accent:#34d399" href="../swaps/"><span class="e" aria-hidden="true">🔄</span><span>Swaps, stablecoins and reserves</span><span class="st">5</span></a>
+      <a class="rl" data-slug="safety" style="--accent:#fb7185" href="../safety/"><span class="e" aria-hidden="true">🛡️</span><span>Staying safe and post-quantum readiness</span><span class="st">6</span></a>
+  </aside>
+  <div class="stagewrap">
+    <div class="mbar" id="lrn-mbar" hidden></div>
+    <main class="stage" id="lrn-stage" tabindex="-1">
+      <header class="modhead"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> &rsaquo; <a href="../">Learn</a> &rsaquo; <span aria-current="page">Module 3</span></nav>
+        <p class="mnum-line">Module 3 of 6 &middot; 3 pages &middot; 3-Q quiz &middot; 3 min</p><h1>Sending safely</h1><p class="lrn-lede">Memos, XRP destination tags, double-checking addresses, and why crypto transactions are final.</p></header>
+<section class="lpage" id="page-1" data-page="1" aria-labelledby="page-1-title"><div class="card-title"><span class="em" aria-hidden="true">🏷️</span><h2 id="page-1-title">Memos and destination tags</h2></div><p class="lead">Exchanges often use one shared address for many customers. The <b>memo</b> (Stellar) or <b>destination tag</b> (XRP) tells the exchange which customer the coins belong to.</p><ul class="facts"><li><span>Leave it out and the coins can arrive with no way to credit them.</span></li><li><span>A private wallet does not need a memo.</span></li><li><span>The Protection Standard saves the address, memo and type together, and refuses an exchange send with an empty memo or tag before you are asked to sign.</span></li></ul><div class="take"><small>Key takeaway</small>Exchange deposits usually need a memo or destination tag.</div></section>
+<section class="lpage" id="page-2" data-page="2" aria-labelledby="page-2-title"><div class="card-title"><span class="em" aria-hidden="true">🔍</span><h2 id="page-2-title">Check the address</h2></div><p class="lead">Verify every address before you send.</p><ul class="facts"><li><span>Copy and paste, never retype. Then compare the first and last several characters.</span></li><li><span>Watch for clipboard malware that swaps an address after you copy it.</span></li><li><span>For a new or large payment, send a small test amount first.</span></li><li><span>Match the network: XLM goes to a Stellar address, XRP to an XRP address.</span></li></ul><div class="take"><small>Key takeaway</small>Paste, compare, and test with a small amount.</div></section>
+<section class="lpage" id="page-3" data-page="3" aria-labelledby="page-3-title"><div class="card-title"><span class="em" aria-hidden="true">🔒</span><h2 id="page-3-title">Transactions are final</h2></div><p class="lead">Once a payment is on the ledger there is no chargeback and no undo button.</p><ul class="facts"><li><span>Nobody, including the wallet maker, can reverse it.</span></li><li><span>That is why the checks happen <b>before</b> signing.</span></li></ul><div class="take"><small>Key takeaway</small>There is no undo after a payment confirms.</div></section>
+      <section class="qsec" id="quiz" aria-labelledby="quiz-title"><h2 id="quiz-title" class="qsec-title">Quick quiz: one question per page</h2><div class="qlist">
+<article class="qitem" data-page="1" data-answer="0"><span class="chip gold">From Page 1</span><h3 class="qtext">You are depositing XRP to an exchange and the tag field is empty. Send?</h3><ol class="qopts" type="A"><li>No. Copy the tag from the exchange first</li><li>Yes, it will sort itself out</li><li>Yes, but send twice</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer A: No. Copy the tag from the exchange first.</b> <span class="qwhy-text">Without the destination tag the exchange may not be able to credit you.</span></p></details></article>
+<article class="qitem" data-page="2" data-answer="1"><span class="chip gold">From Page 2</span><h3 class="qtext">First step for a large payment to a new address?</h3><ol class="qopts" type="A"><li>Retype the address from memory</li><li>Send a small test amount</li><li>Send it all, it is faster</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer B: Send a small test amount.</b> <span class="qwhy-text">A small test confirms the address works before the big amount goes.</span></p></details></article>
+<article class="qitem" data-page="3" data-answer="2"><span class="chip gold">From Page 3</span><h3 class="qtext">A payment to the wrong address confirmed. Can the wallet maker reverse it?</h3><ol class="qopts" type="A"><li>Yes, if you ask nicely</li><li>Only within 24 hours</li><li>No, nobody can</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer C: No, nobody can.</b> <span class="qwhy-text">There is no chargeback or undo on a ledger, for anyone.</span></p></details></article>
+</div><div class="qbody" id="lrn-qbody" hidden></div></section>
+      <section class="donesec stage done" id="done" hidden></section>
+      <nav class="modnav" aria-label="Modules"><a class="btn" href="../wallets/">&larr; Module 2: Wallets, keys and self-custody</a><a class="btn teal" href="../timelocks/">Module 4: Timelocks and vaults &rarr;</a></nav>
+      <p class="disc">General education, not financial advice.</p>
+    </main>
+    <div class="pager" id="lrn-pager" hidden></div>
   </div>
-  <details class="learn-check">
-    <summary>Quick check: You are depositing XRP to an exchange and the tag field is empty. Should you send?</summary>
-    <p>No. Copy the destination tag from the exchange deposit page first.</p>
-  </details>
-  <nav class="learn-pager" aria-label="Modules"><a class="cta cta-ghost" href="../wallets/">&larr; Module 2</a><a class="cta cta-primary" href="../timelocks/">Module 4 &rarr;</a></nav>
-  <p class="pricing-muted">General education, not financial advice.</p>
-</main>
-
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</div>
 <footer class="footer">
   <div class="footer-inner">
     <nav class="footer-legal-links" aria-label="Site">
@@ -117,6 +185,8 @@
   </div>
 </footer>
 <script src="../../assets/nav.js" defer></script>
+<script src="../../learn/learn.js" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" crossorigin="anonymous" data-cf-beacon='{"token":"6adff42a8edf4c448d2fe3847d949074"}'></script>
+
 </body>
 </html>

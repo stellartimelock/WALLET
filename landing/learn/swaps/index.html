@@ -3,21 +3,85 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Swaps, stablecoins and reserves (Module 5) | Stellar TimeLock</title>
-  <meta name="description" content="USDC versus native coins, Stellar account reserves, slippage and fees." />
+  <title>Stablecoins, Reserves &amp; Slippage Explained | StellarTimeLock</title>
+  <meta name="description" content="USDC vs native coins, why Stellar accounts need a minimum reserve, what slippage is, and how to read swap fees before you confirm. Plain English, with a quiz." />
   <meta name="author" content="StellarTimeLock, LLC" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#05070d" />
   <link rel="canonical" href="https://stellartimelock.com/learn/swaps/" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Swaps, stablecoins and reserves (Module 5)" />
-  <meta property="og:description" content="USDC versus native coins, Stellar account reserves, slippage and fees." />
+  <meta property="og:site_name" content="StellarTimeLock" />
+  <meta property="og:title" content="Stablecoins, Reserves &amp; Slippage Explained" />
+  <meta property="og:description" content="USDC vs native coins, why Stellar accounts need a minimum reserve, what slippage is, and how to read swap fees before you confirm. Plain English, with a quiz." />
   <meta property="og:url" content="https://stellartimelock.com/learn/swaps/" />
+  <meta property="og:image" content="https://stellartimelock.com/assets/og/learn-swaps.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="StellarTimeLock Learn, Module 5: Swaps, stablecoins and reserves" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Stablecoins, Reserves &amp; Slippage Explained" />
+  <meta name="twitter:description" content="USDC vs native coins, why Stellar accounts need a minimum reserve, what slippage is, and how to read swap fees before you confirm. Plain English, with a quiz." />
+  <meta name="twitter:image" content="https://stellartimelock.com/assets/og/learn-swaps.png" />
   <link rel="icon" href="../../assets/logo.png" />
   <link rel="stylesheet" href="../../assets/style.css" />
-  <script>document.documentElement.classList.add("nav-js");</script>
+  <link rel="stylesheet" href="../../learn/learn.css" />
+  <script>document.documentElement.classList.add("nav-js","lrn-js");</script>
+  <noscript><style>body.learn .nav-links-bar{display:block !important}</style></noscript>
+  <script type="application/ld+json">
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "LearningResource",
+     "@id": "https://stellartimelock.com/learn/swaps/#lesson",
+     "name": "Swaps, stablecoins and reserves",
+     "description": "USDC vs native coins, why Stellar accounts need a minimum reserve, what slippage is, and how to read swap fees before you confirm. Plain English, with a quiz.",
+     "url": "https://stellartimelock.com/learn/swaps/",
+     "inLanguage": "en",
+     "educationalLevel": "Beginner",
+     "timeRequired": "PT3M",
+     "learningResourceType": "Lesson with quiz",
+     "teaches": "what is a stablecoin, USDC explained, Stellar account reserve, Stellar trustline explained, what is slippage in crypto",
+     "isPartOf": {
+      "@type": "Course",
+      "name": "Crypto Learning Modules",
+      "url": "https://stellartimelock.com/learn/"
+     },
+     "provider": {
+      "@type": "Organization",
+      "name": "StellarTimeLock, LLC",
+      "url": "https://stellartimelock.com/"
+     },
+     "image": "https://stellartimelock.com/assets/og/learn-swaps.png"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://stellartimelock.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Learn",
+       "item": "https://stellartimelock.com/learn/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Swaps, stablecoins and reserves",
+       "item": "https://stellartimelock.com/learn/swaps/"
+      }
+     ]
+    }
+   ]
+  }
+  </script>
 </head>
-<body>
+<body class="learn learn-readerview">
 <header class="site-header">
   <div class="nav-brand-bar">
     <a class="brand" href="../../" aria-label="Stellar TimeLock home">
@@ -31,7 +95,7 @@
       aria-controls="primary-nav"
       aria-label="Open menu"
     >
-      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="nav-toggle-icon" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
     </button>
   </div>
   <div class="nav-links-bar" id="primary-nav">
@@ -74,34 +138,38 @@
   </div>
 </header>
 
-<main class="legal" id="learn-swaps">
-  <p class="version-line"><a href="../">Crypto Learning Modules</a> &middot; Module 5 of 6</p>
-  <h1>Swaps, stablecoins and reserves</h1>
-  <p class="legal-lede">USDC versus native coins, Stellar account reserves, slippage and fees.</p>
-  <section>
-    <h2>Stablecoins versus native coins</h2>
-    <p>XLM, XRP and SOL are <strong>native coins</strong>: their price moves with the market. <strong>USDC</strong> is a <strong>stablecoin</strong> issued by Circle that aims to stay at one US dollar. On Stellar, holding USDC needs a <strong>trustline</strong>, a small opt-in that says your account accepts that token from that issuer. Always check the issuer, since anyone can create a token called USDC.</p>
-  </section>
-  <section>
-    <h2>Account reserves</h2>
-    <p>Stellar keeps a small amount of XLM locked in every account so the ledger is not flooded with empty accounts. An account needs at least 1 XLM, plus 0.5 XLM for each trustline, offer or other entry it owns. That XLM is yours but cannot be spent while those entries exist. The XRP Ledger has a similar reserve (1 XRP base plus 0.2 XRP per owned object). Solana accounts need a small rent-exempt balance.</p>
-  </section>
-  <section>
-    <h2>Slippage and fees on swaps</h2>
-    <p>A swap trades one asset for another at the current market price. <strong>Slippage</strong> is the gap between the price you were quoted and the price you actually get, which grows with large trades or thin markets. Check the quote, the minimum you will receive, and every fee before you confirm. StellarTimeLock signs swaps on your device and shows the swap fee and the network fee up front.</p>
-  </section>
-  <div class="learn-takeaways">
-    <h2>Key takeaways</h2>
-    <ul><li>USDC aims to hold one dollar; native coins move with the market.</li><li>Reserves keep a little XLM or XRP locked per account and entry.</li><li>Read the quote and fees before confirming a swap.</li></ul>
+<div class="lrn">
+<div class="reader" style="--accent:#34d399" data-slug="swaps" data-num="5" data-title="Swaps, stablecoins and reserves" data-icon="🔄" data-accent="#34d399" data-url="https://stellartimelock.com/learn/swaps/" data-next-slug="safety" data-next-title="Staying safe and post-quantum readiness" data-next-icon="🛡️">
+  <aside class="rail" aria-label="All modules"><a class="btn block" href="../">&larr; All Modules</a><h3>Modules</h3>
+      <a class="rl" data-slug="basics" style="--accent:#14b8a6" href="../basics/"><span class="e" aria-hidden="true">🔗</span><span>Crypto and blockchain basics</span><span class="st">1</span></a>
+      <a class="rl" data-slug="wallets" style="--accent:#d4af37" href="../wallets/"><span class="e" aria-hidden="true">🔑</span><span>Wallets, keys and self-custody</span><span class="st">2</span></a>
+      <a class="rl" data-slug="sending" style="--accent:#60a5fa" href="../sending/"><span class="e" aria-hidden="true">🚀</span><span>Sending safely</span><span class="st">3</span></a>
+      <a class="rl" data-slug="timelocks" style="--accent:#a78bfa" href="../timelocks/"><span class="e" aria-hidden="true">⏳</span><span>Timelocks and vaults</span><span class="st">4</span></a>
+      <a class="rl cur" data-slug="swaps" style="--accent:#34d399" href="../swaps/" aria-current="page"><span class="e" aria-hidden="true">🔄</span><span>Swaps, stablecoins and reserves</span><span class="st">5</span></a>
+      <a class="rl" data-slug="safety" style="--accent:#fb7185" href="../safety/"><span class="e" aria-hidden="true">🛡️</span><span>Staying safe and post-quantum readiness</span><span class="st">6</span></a>
+  </aside>
+  <div class="stagewrap">
+    <div class="mbar" id="lrn-mbar" hidden></div>
+    <main class="stage" id="lrn-stage" tabindex="-1">
+      <header class="modhead"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> &rsaquo; <a href="../">Learn</a> &rsaquo; <span aria-current="page">Module 5</span></nav>
+        <p class="mnum-line">Module 5 of 6 &middot; 3 pages &middot; 3-Q quiz &middot; 3 min</p><h1>Swaps, stablecoins and reserves</h1><p class="lrn-lede">USDC versus native coins, Stellar account reserves, slippage and fees.</p></header>
+<section class="lpage" id="page-1" data-page="1" aria-labelledby="page-1-title"><div class="card-title"><span class="em" aria-hidden="true">💵</span><h2 id="page-1-title">Stablecoins vs. native coins</h2></div><p class="lead">XLM, XRP and SOL are <b>native coins</b>. <b>USDC</b> is a <b>stablecoin</b> issued by Circle.</p><table class="cmp"><thead><tr><th scope="col"></th><th scope="col">Native coins</th><th scope="col">USDC</th></tr></thead><tbody><tr><th scope="row">Price</th><td>Moves with the market</td><td>Aims for $1</td></tr><tr><th scope="row">Examples</th><td>XLM · XRP · SOL</td><td>USDC</td></tr></tbody></table><ul class="facts"><li><span>On Stellar, holding USDC needs a <b>trustline</b>: a small opt-in that your account accepts that token from that issuer.</span></li><li><span>Always check the issuer. Anyone can create a token called USDC.</span></li></ul><div class="take"><small>Key takeaway</small>USDC aims to hold one dollar; native coins move with the market.</div></section>
+<section class="lpage" id="page-2" data-page="2" aria-labelledby="page-2-title"><div class="card-title"><span class="em" aria-hidden="true">🧮</span><h2 id="page-2-title">Account reserves</h2></div><p class="lead">Stellar keeps a small amount of XLM locked in every account so the ledger is not flooded with empty accounts.</p><table class="cmp"><thead><tr><th scope="col">Network</th><th scope="col">Reserve</th></tr></thead><tbody><tr><th scope="row">Stellar</th><td>1 XLM + 0.5 XLM per entry</td></tr><tr><th scope="row">XRP Ledger</th><td>1 XRP + 0.2 XRP per object</td></tr><tr><th scope="row">Solana</th><td>Small rent-exempt balance</td></tr></tbody></table><ul class="facts"><li><span>That XLM is yours but cannot be spent while those entries exist.</span></li></ul><div class="take"><small>Key takeaway</small>Reserves keep a little XLM or XRP locked per account and entry.</div></section>
+<section class="lpage" id="page-3" data-page="3" aria-labelledby="page-3-title"><div class="card-title"><span class="em" aria-hidden="true">📉</span><h2 id="page-3-title">Slippage and fees</h2></div><p class="lead">A swap trades one asset for another at the current market price. <b>Slippage</b> is the gap between the price you were quoted and the price you get.</p><ul class="facts"><li><span>It grows with large trades or thin markets.</span></li><li><span>Check the quote, the minimum you will receive, and every fee before you confirm.</span></li><li><span>StellarTimeLock signs swaps on your device and shows the swap fee and network fee up front.</span></li></ul><div class="take"><small>Key takeaway</small>Read the quote and fees before confirming a swap.</div></section>
+      <section class="qsec" id="quiz" aria-labelledby="quiz-title"><h2 id="quiz-title" class="qsec-title">Quick quiz: one question per page</h2><div class="qlist">
+<article class="qitem" data-page="1" data-answer="1"><span class="chip gold">From Page 1</span><h3 class="qtext">Why check who issued a token called USDC?</h3><ol class="qopts" type="A"><li>Issuers set your fees</li><li>Anyone can create a token called USDC</li><li>Issuers hold your keys</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer B: Anyone can create a token called USDC.</b> <span class="qwhy-text">Names are free to copy. Only the real issuer's USDC aims to stay at one dollar.</span></p></details></article>
+<article class="qitem" data-page="2" data-answer="2"><span class="chip gold">From Page 2</span><h3 class="qtext">Why can't you send your last 1 XLM?</h3><ol class="qopts" type="A"><li>The network blocks round numbers</li><li>Fees take it all</li><li>It is the minimum account reserve</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer C: It is the minimum account reserve.</b> <span class="qwhy-text">It is the minimum reserve the Stellar network keeps locked.</span></p></details></article>
+<article class="qitem" data-page="3" data-answer="0"><span class="chip gold">From Page 3</span><h3 class="qtext">What is slippage?</h3><ol class="qopts" type="A"><li>The gap between the quoted and the actual price</li><li>A fee paid to the wallet</li><li>A coin that falls to zero</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer A: The gap between the quoted and the actual price.</b> <span class="qwhy-text">It grows with large trades or thin markets, so check the minimum you will receive.</span></p></details></article>
+</div><div class="qbody" id="lrn-qbody" hidden></div></section>
+      <section class="donesec stage done" id="done" hidden></section>
+      <nav class="modnav" aria-label="Modules"><a class="btn" href="../timelocks/">&larr; Module 4: Timelocks and vaults</a><a class="btn teal" href="../safety/">Module 6: Staying safe and post-quantum readiness &rarr;</a></nav>
+      <p class="disc">General education, not financial advice.</p>
+    </main>
+    <div class="pager" id="lrn-pager" hidden></div>
   </div>
-  <details class="learn-check">
-    <summary>Quick check: Why can't you send your last 1 XLM?</summary>
-    <p>It is the minimum account reserve the Stellar network keeps locked.</p>
-  </details>
-  <nav class="learn-pager" aria-label="Modules"><a class="cta cta-ghost" href="../timelocks/">&larr; Module 4</a><a class="cta cta-primary" href="../safety/">Module 6 &rarr;</a></nav>
-  <p class="pricing-muted">General education, not financial advice.</p>
-</main>
-
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</div>
 <footer class="footer">
   <div class="footer-inner">
     <nav class="footer-legal-links" aria-label="Site">
@@ -117,6 +185,8 @@
   </div>
 </footer>
 <script src="../../assets/nav.js" defer></script>
+<script src="../../learn/learn.js" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" crossorigin="anonymous" data-cf-beacon='{"token":"6adff42a8edf4c448d2fe3847d949074"}'></script>
+
 </body>
 </html>

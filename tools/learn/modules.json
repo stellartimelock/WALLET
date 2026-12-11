@@ -1,0 +1,745 @@
+{
+ "version": 1,
+ "site": "https://stellartimelock.com/learn/",
+ "modules": [
+  {
+   "id": "basics",
+   "num": 1,
+   "icon": "🔗",
+   "accent": "#14b8a6",
+   "title": "Crypto and blockchain basics",
+   "blurb": "What a blockchain ledger is, XLM, XRP and SOL at a glance, and what network fees pay for.",
+   "minutes": 3,
+   "pages": [
+    {
+     "title": "What a blockchain is",
+     "emoji": "📒",
+     "body": [
+      "A blockchain is a shared record book. Thousands of computers keep the same copy, and they agree on every new page before it is added."
+     ],
+     "facts": [
+      "That record book is called a **ledger**. Each page lists who sent what to whom.",
+      "Nobody can quietly change an old page, because everyone else still has the original.",
+      "Your **balance** is simply what the ledger says your address holds."
+     ],
+     "takeaway": "A ledger is a shared record that many computers agree on."
+    },
+    {
+     "title": "XLM, XRP and SOL at a glance",
+     "emoji": "🪙",
+     "body": [
+      "Each network has its own coin. Quick comparison:"
+     ],
+     "compare": {
+      "cols": [
+       "Coin",
+       "Network",
+       "Good to know"
+      ],
+      "rows": [
+       [
+        "XLM",
+        "Stellar",
+        "New ledger about every 5 s, tiny fees"
+       ],
+       [
+        "XRP",
+        "XRP Ledger",
+        "Settles in seconds, built-in escrow"
+       ],
+       [
+        "SOL",
+        "Solana",
+        "Very fast blocks, tiny fees"
+       ]
+      ]
+     },
+     "facts": [
+      "StellarTimeLock vaults on Stellar run on **Soroban** smart contracts.",
+      "XRP time locks use native escrow. On Solana, the V2 app offers **Jito pool staking**: you stake SOL into the Jito SPL Stake Pool and receive JitoSOL.",
+      "**1-SOL native staking** and a **custom Solana timed-lock program** (already built, awaiting mainnet deployment) are coming in a future update."
+     ],
+     "takeaway": "Each network has its own coin: XLM on Stellar, XRP on the XRP Ledger, SOL on Solana."
+    },
+    {
+     "title": "Network fees",
+     "emoji": "🧾",
+     "body": [
+      "Every transaction pays a small fee to the network, not to the wallet. It stops spam."
+     ],
+     "facts": [
+      "Stellar base fee: **100 stroops** (0.00001 XLM).",
+      "XRP and Solana fees are also fractions of a cent in normal conditions.",
+      "A smart contract call, like creating a vault, costs more because it stores data on chain. The app shows the expected fee before you confirm."
+     ],
+     "takeaway": "Network fees are small and go to the network, not the wallet."
+    }
+   ],
+   "quiz": [
+    {
+     "page": 1,
+     "q": "Who keeps a copy of the ledger?",
+     "options": [
+      "Many independent computers on the network",
+      "One company that runs the network",
+      "Only your wallet app"
+     ],
+     "answer": 0,
+     "why": "Many computers hold the same copy, so no single company can quietly rewrite it."
+    },
+    {
+     "page": 2,
+     "q": "Which coin lives on the XRP Ledger?",
+     "options": [
+      "XLM",
+      "XRP",
+      "SOL"
+     ],
+     "answer": 1,
+     "why": "XRP is the XRP Ledger's coin. XLM is Stellar's and SOL is Solana's."
+    },
+    {
+     "page": 3,
+     "q": "Who receives a network fee?",
+     "options": [
+      "The wallet company",
+      "The person you pay",
+      "The network"
+     ],
+     "answer": 2,
+     "why": "Fees go to the network to stop spam, not to the wallet."
+    }
+   ],
+   "slug": "basics",
+   "url": "https://stellartimelock.com/learn/basics/",
+   "seo": {
+    "ogImage": "https://stellartimelock.com/assets/og/learn-basics.png",
+    "title": "Crypto & Blockchain Basics for Beginners",
+    "description": "New to crypto? Learn what a blockchain ledger is, how XLM, XRP and SOL differ, and what network fees pay for, in 3 short pages and a quick quiz.",
+    "primary": "crypto basics for beginners",
+    "secondary": [
+     "what is a blockchain ledger",
+     "XLM vs XRP vs SOL",
+     "how Stellar XLM works",
+     "crypto network fees explained"
+    ]
+   }
+  },
+  {
+   "id": "wallets",
+   "num": 2,
+   "icon": "🔑",
+   "accent": "#d4af37",
+   "title": "Wallets, keys and self-custody",
+   "blurb": "Public address versus private key and seed phrase, why non-custodial matters, and how to back up safely.",
+   "minutes": 3,
+   "pages": [
+    {
+     "title": "Address vs. key",
+     "emoji": "🔑",
+     "body": [
+      "Your **public address** is like an account number. Share it freely so people can pay you."
+     ],
+     "facts": [
+      "Stellar addresses start with **G**. XRP addresses start with **r**.",
+      "Your **private key**, or the **seed phrase** (the list of words it comes from), signs payments.",
+      "Anyone who has it controls the coins. Never share it, type it into a website, or send it in a message.",
+      "Real support never needs your seed phrase or key."
+     ],
+     "takeaway": "The address is public; the key or seed phrase is secret."
+    },
+    {
+     "title": "What non-custodial means",
+     "emoji": "🏠",
+     "body": [
+      "With a **non-custodial** wallet like StellarTimeLock, the keys stay on your device and payments are signed there."
+     ],
+     "compare": {
+      "cols": [
+       "",
+       "Custodial app",
+       "Non-custodial"
+      ],
+      "rows": [
+       [
+        "Holds the keys",
+        "A company",
+        "You"
+       ],
+       [
+        "You hold",
+        "A login",
+        "The key"
+       ],
+       [
+        "Can be frozen or recovered for you",
+        "Yes",
+        "No"
+       ]
+      ]
+     },
+     "facts": [
+      "Nobody else can move, freeze, or recover your coins.",
+      "Lose the key with no backup and the coins are gone."
+     ],
+     "takeaway": "Non-custodial means only you control the coins."
+    },
+    {
+     "title": "Back it up safely",
+     "emoji": "📝",
+     "body": [
+      "A private, offline backup is the only way to recover."
+     ],
+     "facts": [
+      "Write the seed phrase on paper (or metal) and keep it private and dry. Consider a second copy elsewhere.",
+      "Do not screenshot it, email it, or keep it in a notes app that syncs to the cloud.",
+      "Use the wallet's encrypted backup if offered, and remember its password.",
+      "Test your backup by restoring it while amounts are small."
+     ],
+     "takeaway": "An offline, private backup is the only way to recover."
+    }
+   ],
+   "quiz": [
+    {
+     "page": 1,
+     "q": "\"Support\" asks for your seed phrase to fix your account. What do you do?",
+     "options": [
+      "Refuse. Real support never needs it",
+      "Send it, they are official",
+      "Send only half of it"
+     ],
+     "answer": 0,
+     "why": "Real support never needs it, and anyone with the phrase can take everything."
+    },
+    {
+     "page": 2,
+     "q": "You lose your key and have no backup. Who can recover your coins?",
+     "options": [
+      "Wallet support",
+      "Nobody",
+      "The blockchain network"
+     ],
+     "answer": 1,
+     "why": "Non-custodial means only you hold the key, so with no backup the coins are gone."
+    },
+    {
+     "page": 3,
+     "q": "Which is a safe place for your seed phrase?",
+     "options": [
+      "A screenshot in your photos",
+      "A cloud-synced notes app",
+      "Paper in a private, dry place"
+     ],
+     "answer": 2,
+     "why": "Offline paper (or metal) in a private place can't be hacked remotely."
+    }
+   ],
+   "slug": "wallets",
+   "url": "https://stellartimelock.com/learn/wallets/",
+   "seo": {
+    "ogImage": "https://stellartimelock.com/assets/og/learn-wallets.png",
+    "title": "Crypto Wallet Basics & Seed Phrases Explained",
+    "description": "Public address vs private key, what a seed phrase does, why non-custodial matters, and how to back up your wallet safely. Plain English, with a quiz.",
+    "primary": "crypto wallet basics",
+    "secondary": [
+     "seed phrase explained",
+     "public address vs private key",
+     "what is a non-custodial wallet",
+     "how to back up a seed phrase"
+    ]
+   }
+  },
+  {
+   "id": "sending",
+   "num": 3,
+   "icon": "🚀",
+   "accent": "#60a5fa",
+   "title": "Sending safely",
+   "blurb": "Memos, XRP destination tags, double-checking addresses, and why crypto transactions are final.",
+   "minutes": 3,
+   "pages": [
+    {
+     "title": "Memos and destination tags",
+     "emoji": "🏷️",
+     "body": [
+      "Exchanges often use one shared address for many customers. The **memo** (Stellar) or **destination tag** (XRP) tells the exchange which customer the coins belong to."
+     ],
+     "facts": [
+      "Leave it out and the coins can arrive with no way to credit them.",
+      "A private wallet does not need a memo.",
+      "The Protection Standard saves the address, memo and type together, and refuses an exchange send with an empty memo or tag before you are asked to sign."
+     ],
+     "takeaway": "Exchange deposits usually need a memo or destination tag."
+    },
+    {
+     "title": "Check the address",
+     "emoji": "🔍",
+     "body": [
+      "Verify every address before you send."
+     ],
+     "facts": [
+      "Copy and paste, never retype. Then compare the first and last several characters.",
+      "Watch for clipboard malware that swaps an address after you copy it.",
+      "For a new or large payment, send a small test amount first.",
+      "Match the network: XLM goes to a Stellar address, XRP to an XRP address."
+     ],
+     "takeaway": "Paste, compare, and test with a small amount."
+    },
+    {
+     "title": "Transactions are final",
+     "emoji": "🔒",
+     "body": [
+      "Once a payment is on the ledger there is no chargeback and no undo button."
+     ],
+     "facts": [
+      "Nobody, including the wallet maker, can reverse it.",
+      "That is why the checks happen **before** signing."
+     ],
+     "takeaway": "There is no undo after a payment confirms."
+    }
+   ],
+   "quiz": [
+    {
+     "page": 1,
+     "q": "You are depositing XRP to an exchange and the tag field is empty. Send?",
+     "options": [
+      "No. Copy the tag from the exchange first",
+      "Yes, it will sort itself out",
+      "Yes, but send twice"
+     ],
+     "answer": 0,
+     "why": "Without the destination tag the exchange may not be able to credit you."
+    },
+    {
+     "page": 2,
+     "q": "First step for a large payment to a new address?",
+     "options": [
+      "Retype the address from memory",
+      "Send a small test amount",
+      "Send it all, it is faster"
+     ],
+     "answer": 1,
+     "why": "A small test confirms the address works before the big amount goes."
+    },
+    {
+     "page": 3,
+     "q": "A payment to the wrong address confirmed. Can the wallet maker reverse it?",
+     "options": [
+      "Yes, if you ask nicely",
+      "Only within 24 hours",
+      "No, nobody can"
+     ],
+     "answer": 2,
+     "why": "There is no chargeback or undo on a ledger, for anyone."
+    }
+   ],
+   "slug": "sending",
+   "url": "https://stellartimelock.com/learn/sending/",
+   "seo": {
+    "ogImage": "https://stellartimelock.com/assets/og/learn-sending.png",
+    "title": "Send Crypto Safely: Memos & Destination Tags",
+    "description": "What a Stellar memo and an XRP destination tag are, how to double-check an address, and why crypto payments are final. Short pages and a quick quiz.",
+    "primary": "how to send crypto safely",
+    "secondary": [
+     "Stellar memo explained",
+     "XRP destination tag explained",
+     "are crypto transactions reversible",
+     "crypto exchange deposit memo"
+    ]
+   }
+  },
+  {
+   "id": "timelocks",
+   "num": 4,
+   "icon": "⏳",
+   "accent": "#a78bfa",
+   "title": "Timelocks and vaults",
+   "blurb": "How on-chain time locks work, standard vaults, Flexible Vesting, Dead Man's Switch, Multi-Sig and HTLCs in plain English.",
+   "minutes": 4,
+   "pages": [
+    {
+     "title": "How an on-chain time lock works",
+     "emoji": "⏳",
+     "body": [
+      "A time lock puts coins where the network itself refuses to release them before a set time. It is not a promise from a company; the ledger enforces the rule."
+     ],
+     "compare": {
+      "cols": [
+       "Chain",
+       "StellarTimeLock uses"
+      ],
+      "rows": [
+       [
+        "Stellar",
+        "Soroban smart contracts"
+       ],
+       [
+        "XRP",
+        "Native escrow"
+       ],
+       [
+        "Solana",
+        "Jito pool staking (V2)"
+       ]
+      ]
+     },
+     "facts": [
+      "Useful for saving, cooling off before big decisions, or paying someone over time.",
+      "A time lock really is locked: you cannot cut it short.",
+      "**Solana, Jito pool staking:** once you enter an epoch, you cannot unlock or withdraw mid-epoch, not after 15 minutes or any partial window. You withdraw with the next epoch; the app shows its date and time. Check timing yourself at [solanaclock.com](https://solanaclock.com).",
+      "**1-SOL native staking** and the **custom Solana timed-lock program** (already built, awaiting mainnet deployment) are coming in a future update."
+     ],
+     "takeaway": "The network enforces the unlock time, not a company."
+    },
+    {
+     "title": "Vaults to save and vest",
+     "emoji": "🏦",
+     "body": [
+      "Pick the vault that matches your goal. These three release funds on a schedule:"
+     ],
+     "facts": [
+      "**Standard vault:** lock XLM until a date and time, then withdraw.",
+      "**Vesting:** release a deposit bit by bit over a schedule.",
+      "**Flexible Vesting:** daily vesting where you can skip today (that share moves to the end) or double today, at most twice a week. Still no early withdrawal."
+     ],
+     "takeaway": "Standard locks until a date. Vesting releases a bit at a time."
+    },
+    {
+     "title": "Vaults to protect and share",
+     "emoji": "🛡️",
+     "body": [
+      "These three handle inheritance, shared control, and swaps:"
+     ],
+     "facts": [
+      "**Dead Man's Switch:** if the owner does not check in before a deadline, a chosen beneficiary can claim the funds.",
+      "**Multi-Sig:** a withdrawal needs approval from two people.",
+      "**HTLC (hash time-locked contract):** the recipient claims with a secret before a deadline; after it, the sender gets a refund."
+     ],
+     "takeaway": "Match the vault to the goal: save, vest, inherit, share control, or swap with a secret."
+    },
+    {
+     "title": "Before you lock",
+     "emoji": "⚠️",
+     "body": [
+      "Locked means locked. Start small, and only lock what you are sure you will not need before the unlock time."
+     ],
+     "facts": [
+      "A standard vault releases only at or after its unlock time. Nobody can cut it short.",
+      "HTLC and Flexible Vesting contract source is public on GitHub (GPL-3.0). Other contract source is not published yet.",
+      "The wallet app itself is not open source, and the contracts have not had a third-party audit.",
+      "See the Contracts page for addresses you can check on a Stellar explorer."
+     ],
+     "takeaway": "Locked means locked. Start small."
+    }
+   ],
+   "quiz": [
+    {
+     "page": 1,
+     "q": "Who enforces a time lock's unlock time?",
+     "options": [
+      "The network itself",
+      "The company",
+      "Customer support"
+     ],
+     "answer": 0,
+     "why": "The ledger refuses to release coins early. It is a network rule, not a company promise."
+    },
+    {
+     "page": 2,
+     "q": "What does Flexible Vesting let you do?",
+     "options": [
+      "Withdraw early any time",
+      "Skip or double today's share, at most twice a week",
+      "Change the unlock date daily"
+     ],
+     "answer": 1,
+     "why": "You can skip (share moves to the end) or double today, but there is still no early withdrawal."
+    },
+    {
+     "page": 3,
+     "q": "Which vault lets a chosen beneficiary claim if the owner stops checking in?",
+     "options": [
+      "Multi-Sig",
+      "HTLC",
+      "Dead Man's Switch"
+     ],
+     "answer": 2,
+     "why": "A Dead Man's Switch releases to the beneficiary after a missed check-in deadline."
+    },
+    {
+     "page": 4,
+     "q": "Can you withdraw a standard vault early if you change your mind?",
+     "options": [
+      "No. Only at or after the unlock time",
+      "Yes, with a fee",
+      "Yes, if support approves"
+     ],
+     "answer": 0,
+     "why": "It releases only at or after the unlock time. Nobody can cut it short."
+    }
+   ],
+   "slug": "timelocks",
+   "url": "https://stellartimelock.com/learn/timelocks/",
+   "seo": {
+    "ogImage": "https://stellartimelock.com/assets/og/learn-timelocks.png",
+    "title": "Crypto Time-Lock Vaults Explained",
+    "description": "How on-chain time locks work, plus standard vaults, vesting, Dead Man's Switch, Multi-Sig and HTLCs in plain English. 4 short pages and a quick quiz.",
+    "primary": "crypto time-lock vaults",
+    "secondary": [
+     "what is a timelock in crypto",
+     "crypto vesting explained",
+     "dead man's switch crypto",
+     "HTLC explained",
+     "multi-sig explained"
+    ]
+   }
+  },
+  {
+   "id": "swaps",
+   "num": 5,
+   "icon": "🔄",
+   "accent": "#34d399",
+   "title": "Swaps, stablecoins and reserves",
+   "blurb": "USDC versus native coins, Stellar account reserves, slippage and fees.",
+   "minutes": 3,
+   "pages": [
+    {
+     "title": "Stablecoins vs. native coins",
+     "emoji": "💵",
+     "body": [
+      "XLM, XRP and SOL are **native coins**. **USDC** is a **stablecoin** issued by Circle."
+     ],
+     "compare": {
+      "cols": [
+       "",
+       "Native coins",
+       "USDC"
+      ],
+      "rows": [
+       [
+        "Price",
+        "Moves with the market",
+        "Aims for $1"
+       ],
+       [
+        "Examples",
+        "XLM · XRP · SOL",
+        "USDC"
+       ]
+      ]
+     },
+     "facts": [
+      "On Stellar, holding USDC needs a **trustline**: a small opt-in that your account accepts that token from that issuer.",
+      "Always check the issuer. Anyone can create a token called USDC."
+     ],
+     "takeaway": "USDC aims to hold one dollar; native coins move with the market."
+    },
+    {
+     "title": "Account reserves",
+     "emoji": "🧮",
+     "body": [
+      "Stellar keeps a small amount of XLM locked in every account so the ledger is not flooded with empty accounts."
+     ],
+     "compare": {
+      "cols": [
+       "Network",
+       "Reserve"
+      ],
+      "rows": [
+       [
+        "Stellar",
+        "1 XLM + 0.5 XLM per entry"
+       ],
+       [
+        "XRP Ledger",
+        "1 XRP + 0.2 XRP per object"
+       ],
+       [
+        "Solana",
+        "Small rent-exempt balance"
+       ]
+      ]
+     },
+     "facts": [
+      "That XLM is yours but cannot be spent while those entries exist."
+     ],
+     "takeaway": "Reserves keep a little XLM or XRP locked per account and entry."
+    },
+    {
+     "title": "Slippage and fees",
+     "emoji": "📉",
+     "body": [
+      "A swap trades one asset for another at the current market price. **Slippage** is the gap between the price you were quoted and the price you get."
+     ],
+     "facts": [
+      "It grows with large trades or thin markets.",
+      "Check the quote, the minimum you will receive, and every fee before you confirm.",
+      "StellarTimeLock signs swaps on your device and shows the swap fee and network fee up front."
+     ],
+     "takeaway": "Read the quote and fees before confirming a swap."
+    }
+   ],
+   "quiz": [
+    {
+     "page": 1,
+     "q": "Why check who issued a token called USDC?",
+     "options": [
+      "Issuers set your fees",
+      "Anyone can create a token called USDC",
+      "Issuers hold your keys"
+     ],
+     "answer": 1,
+     "why": "Names are free to copy. Only the real issuer's USDC aims to stay at one dollar."
+    },
+    {
+     "page": 2,
+     "q": "Why can't you send your last 1 XLM?",
+     "options": [
+      "The network blocks round numbers",
+      "Fees take it all",
+      "It is the minimum account reserve"
+     ],
+     "answer": 2,
+     "why": "It is the minimum reserve the Stellar network keeps locked."
+    },
+    {
+     "page": 3,
+     "q": "What is slippage?",
+     "options": [
+      "The gap between the quoted and the actual price",
+      "A fee paid to the wallet",
+      "A coin that falls to zero"
+     ],
+     "answer": 0,
+     "why": "It grows with large trades or thin markets, so check the minimum you will receive."
+    }
+   ],
+   "slug": "swaps",
+   "url": "https://stellartimelock.com/learn/swaps/",
+   "seo": {
+    "ogImage": "https://stellartimelock.com/assets/og/learn-swaps.png",
+    "title": "Stablecoins, Reserves & Slippage Explained",
+    "description": "USDC vs native coins, why Stellar accounts need a minimum reserve, what slippage is, and how to read swap fees before you confirm. Plain English, with a quiz.",
+    "primary": "what is a stablecoin",
+    "secondary": [
+     "USDC explained",
+     "Stellar account reserve",
+     "Stellar trustline explained",
+     "what is slippage in crypto"
+    ]
+   }
+  },
+  {
+   "id": "safety",
+   "num": 6,
+   "icon": "🛡️",
+   "accent": "#fb7185",
+   "title": "Staying safe and post-quantum readiness",
+   "blurb": "Common crypto scams, phishing, fake support, key hygiene, and what post-quantum readiness means.",
+   "minutes": 3,
+   "pages": [
+    {
+     "title": "Common scams",
+     "emoji": "🚨",
+     "body": [
+      "Scammers lean on trust and urgency. Watch for these five:"
+     ],
+     "facts": [
+      "**Fake support:** replies or DMs offering help, then asking for your seed phrase.",
+      "**Phishing:** look-alike sites or apps asking you to connect or type your key. Type addresses yourself and install only from the official store listing.",
+      "**Giveaways and doubling:** \"send 100, get 200 back\" is always a scam.",
+      "**Romance and investment pitches:** a new friend steering you to a trading site.",
+      "**Fake tokens and airdrops:** unknown tokens that lead to a site that drains your wallet."
+     ],
+     "takeaway": "Nobody legitimate will ever ask for your seed phrase."
+    },
+    {
+     "title": "Key hygiene",
+     "emoji": "🧼",
+     "body": [
+      "A few habits cut most of the risk."
+     ],
+     "facts": [
+      "Keep your phone updated and use a screen lock.",
+      "Use the wallet lock screen and a separate wallet for everyday amounts.",
+      "Keep large savings in locks or offline backups you rarely touch.",
+      "Slow down. Urgency is the scammer's main tool."
+     ],
+     "takeaway": "Slow down. Urgency is the scammer's main tool."
+    },
+    {
+     "title": "Post-quantum readiness",
+     "emoji": "🧬",
+     "body": [
+      "A big enough quantum computer could one day break some of today's encryption. \"Harvest now, decrypt later\" means data recorded today could be read then."
+     ],
+     "facts": [
+      "Readiness means adding newer methods like **ML-KEM-768** (NIST FIPS 203) alongside current ones.",
+      "The stellartimelock.com connection already uses hybrid **X25519MLKEM768**; the V2 app adds hybrid Key Manager pairing and random HTLC secrets.",
+      "On-chain signatures are set by each blockchain, so no wallet is quantum-proof today."
+     ],
+     "takeaway": "Post-quantum readiness is gradual; no wallet is quantum-proof today."
+    }
+   ],
+   "quiz": [
+    {
+     "page": 1,
+     "q": "A stranger promises to double any XLM you send. Real?",
+     "options": [
+      "Yes, if you start small",
+      "No. It is a scam every time",
+      "Yes, if the account looks verified"
+     ],
+     "answer": 1,
+     "why": "\"Send 100, get 200 back\" is always a scam."
+    },
+    {
+     "page": 2,
+     "q": "Which habit protects you best?",
+     "options": [
+      "Keep all savings in your everyday wallet",
+      "Act fast when a deal looks urgent",
+      "Everyday wallet for small amounts; savings locked or offline"
+     ],
+     "answer": 2,
+     "why": "Separate wallets and locked or offline savings limit what a mistake can cost."
+    },
+    {
+     "page": 3,
+     "q": "Is any wallet fully quantum-proof today?",
+     "options": [
+      "No. On-chain signatures are set by each blockchain",
+      "Yes, any with a seed phrase",
+      "Yes, all non-custodial wallets"
+     ],
+     "answer": 0,
+     "why": "Readiness is gradual; no wallet is quantum-proof today."
+    }
+   ],
+   "slug": "safety",
+   "url": "https://stellartimelock.com/learn/safety/",
+   "seo": {
+    "ogImage": "https://stellartimelock.com/assets/og/learn-safety.png",
+    "title": "Avoid Crypto Scams & Post-Quantum Basics",
+    "description": "Spot fake support, phishing and giveaway scams, build safer key habits, and learn what post-quantum readiness means. 3 short pages and a quick quiz.",
+    "primary": "how to avoid crypto scams",
+    "secondary": [
+     "crypto phishing examples",
+     "fake crypto support scam",
+     "what is post-quantum cryptography",
+     "harvest now decrypt later"
+    ]
+   }
+  }
+ ],
+ "seo": {
+  "hubTitle": "Learn Crypto for Beginners",
+  "hubDescription": "Six plain-English crypto lessons: blockchain basics, wallets, sending safely, time-lock vaults, stablecoins and scams. Quick pages, then a quiz.",
+  "hubPrimary": "learn crypto for beginners",
+  "hubSecondary": [
+   "crypto learning modules",
+   "plain-English crypto lessons",
+   "crypto for beginners quiz"
+  ]
+ }
+}

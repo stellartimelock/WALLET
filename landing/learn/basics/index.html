@@ -3,21 +3,85 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Crypto and blockchain basics (Module 1) | Stellar TimeLock</title>
-  <meta name="description" content="What a blockchain ledger is, XLM, XRP and SOL at a glance, and what network fees pay for." />
+  <title>Crypto &amp; Blockchain Basics for Beginners | StellarTimeLock</title>
+  <meta name="description" content="New to crypto? Learn what a blockchain ledger is, how XLM, XRP and SOL differ, and what network fees pay for, in 3 short pages and a quick quiz." />
   <meta name="author" content="StellarTimeLock, LLC" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#05070d" />
   <link rel="canonical" href="https://stellartimelock.com/learn/basics/" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Crypto and blockchain basics (Module 1)" />
-  <meta property="og:description" content="What a blockchain ledger is, XLM, XRP and SOL at a glance, and what network fees pay for." />
+  <meta property="og:site_name" content="StellarTimeLock" />
+  <meta property="og:title" content="Crypto &amp; Blockchain Basics for Beginners" />
+  <meta property="og:description" content="New to crypto? Learn what a blockchain ledger is, how XLM, XRP and SOL differ, and what network fees pay for, in 3 short pages and a quick quiz." />
   <meta property="og:url" content="https://stellartimelock.com/learn/basics/" />
+  <meta property="og:image" content="https://stellartimelock.com/assets/og/learn-basics.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="StellarTimeLock Learn, Module 1: Crypto and blockchain basics" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Crypto &amp; Blockchain Basics for Beginners" />
+  <meta name="twitter:description" content="New to crypto? Learn what a blockchain ledger is, how XLM, XRP and SOL differ, and what network fees pay for, in 3 short pages and a quick quiz." />
+  <meta name="twitter:image" content="https://stellartimelock.com/assets/og/learn-basics.png" />
   <link rel="icon" href="../../assets/logo.png" />
   <link rel="stylesheet" href="../../assets/style.css" />
-  <script>document.documentElement.classList.add("nav-js");</script>
+  <link rel="stylesheet" href="../../learn/learn.css" />
+  <script>document.documentElement.classList.add("nav-js","lrn-js");</script>
+  <noscript><style>body.learn .nav-links-bar{display:block !important}</style></noscript>
+  <script type="application/ld+json">
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "LearningResource",
+     "@id": "https://stellartimelock.com/learn/basics/#lesson",
+     "name": "Crypto and blockchain basics",
+     "description": "New to crypto? Learn what a blockchain ledger is, how XLM, XRP and SOL differ, and what network fees pay for, in 3 short pages and a quick quiz.",
+     "url": "https://stellartimelock.com/learn/basics/",
+     "inLanguage": "en",
+     "educationalLevel": "Beginner",
+     "timeRequired": "PT3M",
+     "learningResourceType": "Lesson with quiz",
+     "teaches": "crypto basics for beginners, what is a blockchain ledger, XLM vs XRP vs SOL, how Stellar XLM works, crypto network fees explained",
+     "isPartOf": {
+      "@type": "Course",
+      "name": "Crypto Learning Modules",
+      "url": "https://stellartimelock.com/learn/"
+     },
+     "provider": {
+      "@type": "Organization",
+      "name": "StellarTimeLock, LLC",
+      "url": "https://stellartimelock.com/"
+     },
+     "image": "https://stellartimelock.com/assets/og/learn-basics.png"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://stellartimelock.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Learn",
+       "item": "https://stellartimelock.com/learn/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Crypto and blockchain basics",
+       "item": "https://stellartimelock.com/learn/basics/"
+      }
+     ]
+    }
+   ]
+  }
+  </script>
 </head>
-<body>
+<body class="learn learn-readerview">
 <header class="site-header">
   <div class="nav-brand-bar">
     <a class="brand" href="../../" aria-label="Stellar TimeLock home">
@@ -31,7 +95,7 @@
       aria-controls="primary-nav"
       aria-label="Open menu"
     >
-      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="nav-toggle-icon" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
     </button>
   </div>
   <div class="nav-links-bar" id="primary-nav">
@@ -74,34 +138,38 @@
   </div>
 </header>
 
-<main class="legal" id="learn-basics">
-  <p class="version-line"><a href="../">Crypto Learning Modules</a> &middot; Module 1 of 6</p>
-  <h1>Crypto and blockchain basics</h1>
-  <p class="legal-lede">What a blockchain ledger is, XLM, XRP and SOL at a glance, and what network fees pay for.</p>
-  <section>
-    <h2>What a blockchain is</h2>
-    <p>A blockchain is a shared record book. Thousands of computers keep the same copy, and they agree on every new page before it is added. Nobody can quietly change an old page, because everyone else still has the original.</p><p>That record book is called a <strong>ledger</strong>. Each page (a ledger or block) lists who sent what to whom. Your "balance" is simply what the ledger says your address holds.</p>
-  </section>
-  <section>
-    <h2>XLM, XRP and SOL at a glance</h2>
-    <table><thead><tr><th scope="col">Coin</th><th scope="col">Network</th><th scope="col">Good to know</th></tr></thead><tbody><tr><td>XLM</td><td>Stellar</td><td>New ledger about every 5 seconds. Tiny fees. Has a built-in exchange (the Stellar DEX) and smart contracts (Soroban), which StellarTimeLock vaults run on.</td></tr><tr><td>XRP</td><td>XRP Ledger</td><td>Settles in a few seconds. Has built-in escrow, which StellarTimeLock uses for XRP time locks.</td></tr><tr><td>SOL</td><td>Solana</td><td>Very fast blocks. Has built-in stake lockups. In V2, StellarTimeLock offers Jito pool staking for SOL. 1-SOL native staking and the custom Solana timed-lock program are coming in a future update.</td></tr></tbody></table>
-  </section>
-  <section>
-    <h2>Network fees</h2>
-    <p>Every transaction pays a small fee to the network, not to the wallet. It stops spam. On Stellar the base fee is 100 stroops (0.00001 XLM). XRP and Solana fees are also fractions of a cent in normal conditions. A smart contract call, like creating a vault, costs more because it stores data on chain; the StellarTimeLock app shows the expected network fee before you confirm.</p>
-  </section>
-  <div class="learn-takeaways">
-    <h2>Key takeaways</h2>
-    <ul><li>A ledger is a shared record that many computers agree on.</li><li>Each network has its own coin: XLM on Stellar, XRP on the XRP Ledger, SOL on Solana.</li><li>Network fees are small and go to the network, not the wallet.</li></ul>
+<div class="lrn">
+<div class="reader" style="--accent:#14b8a6" data-slug="basics" data-num="1" data-title="Crypto and blockchain basics" data-icon="🔗" data-accent="#14b8a6" data-url="https://stellartimelock.com/learn/basics/" data-next-slug="wallets" data-next-title="Wallets, keys and self-custody" data-next-icon="🔑">
+  <aside class="rail" aria-label="All modules"><a class="btn block" href="../">&larr; All Modules</a><h3>Modules</h3>
+      <a class="rl cur" data-slug="basics" style="--accent:#14b8a6" href="../basics/" aria-current="page"><span class="e" aria-hidden="true">🔗</span><span>Crypto and blockchain basics</span><span class="st">1</span></a>
+      <a class="rl" data-slug="wallets" style="--accent:#d4af37" href="../wallets/"><span class="e" aria-hidden="true">🔑</span><span>Wallets, keys and self-custody</span><span class="st">2</span></a>
+      <a class="rl" data-slug="sending" style="--accent:#60a5fa" href="../sending/"><span class="e" aria-hidden="true">🚀</span><span>Sending safely</span><span class="st">3</span></a>
+      <a class="rl" data-slug="timelocks" style="--accent:#a78bfa" href="../timelocks/"><span class="e" aria-hidden="true">⏳</span><span>Timelocks and vaults</span><span class="st">4</span></a>
+      <a class="rl" data-slug="swaps" style="--accent:#34d399" href="../swaps/"><span class="e" aria-hidden="true">🔄</span><span>Swaps, stablecoins and reserves</span><span class="st">5</span></a>
+      <a class="rl" data-slug="safety" style="--accent:#fb7185" href="../safety/"><span class="e" aria-hidden="true">🛡️</span><span>Staying safe and post-quantum readiness</span><span class="st">6</span></a>
+  </aside>
+  <div class="stagewrap">
+    <div class="mbar" id="lrn-mbar" hidden></div>
+    <main class="stage" id="lrn-stage" tabindex="-1">
+      <header class="modhead"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> &rsaquo; <a href="../">Learn</a> &rsaquo; <span aria-current="page">Module 1</span></nav>
+        <p class="mnum-line">Module 1 of 6 &middot; 3 pages &middot; 3-Q quiz &middot; 3 min</p><h1>Crypto and blockchain basics</h1><p class="lrn-lede">What a blockchain ledger is, XLM, XRP and SOL at a glance, and what network fees pay for.</p></header>
+<section class="lpage" id="page-1" data-page="1" aria-labelledby="page-1-title"><div class="card-title"><span class="em" aria-hidden="true">📒</span><h2 id="page-1-title">What a blockchain is</h2></div><p class="lead">A blockchain is a shared record book. Thousands of computers keep the same copy, and they agree on every new page before it is added.</p><ul class="facts"><li><span>That record book is called a <b>ledger</b>. Each page lists who sent what to whom.</span></li><li><span>Nobody can quietly change an old page, because everyone else still has the original.</span></li><li><span>Your <b>balance</b> is simply what the ledger says your address holds.</span></li></ul><div class="take"><small>Key takeaway</small>A ledger is a shared record that many computers agree on.</div></section>
+<section class="lpage" id="page-2" data-page="2" aria-labelledby="page-2-title"><div class="card-title"><span class="em" aria-hidden="true">🪙</span><h2 id="page-2-title">XLM, XRP and SOL at a glance</h2></div><p class="lead">Each network has its own coin. Quick comparison:</p><table class="cmp"><thead><tr><th scope="col">Coin</th><th scope="col">Network</th><th scope="col">Good to know</th></tr></thead><tbody><tr><th scope="row">XLM</th><td>Stellar</td><td>New ledger about every 5 s, tiny fees</td></tr><tr><th scope="row">XRP</th><td>XRP Ledger</td><td>Settles in seconds, built-in escrow</td></tr><tr><th scope="row">SOL</th><td>Solana</td><td>Very fast blocks, tiny fees</td></tr></tbody></table><ul class="facts"><li><span>StellarTimeLock vaults on Stellar run on <b>Soroban</b> smart contracts.</span></li><li><span>XRP time locks use native escrow. On Solana, the V2 app offers <b>Jito pool staking</b>: you stake SOL into the Jito SPL Stake Pool and receive JitoSOL.</span></li><li><span><b>1-SOL native staking</b> and a <b>custom Solana timed-lock program</b> (already built, awaiting mainnet deployment) are coming in a future update.</span></li></ul><div class="take"><small>Key takeaway</small>Each network has its own coin: XLM on Stellar, XRP on the XRP Ledger, SOL on Solana.</div></section>
+<section class="lpage" id="page-3" data-page="3" aria-labelledby="page-3-title"><div class="card-title"><span class="em" aria-hidden="true">🧾</span><h2 id="page-3-title">Network fees</h2></div><p class="lead">Every transaction pays a small fee to the network, not to the wallet. It stops spam.</p><ul class="facts"><li><span>Stellar base fee: <b>100 stroops</b> (0.00001 XLM).</span></li><li><span>XRP and Solana fees are also fractions of a cent in normal conditions.</span></li><li><span>A smart contract call, like creating a vault, costs more because it stores data on chain. The app shows the expected fee before you confirm.</span></li></ul><div class="take"><small>Key takeaway</small>Network fees are small and go to the network, not the wallet.</div></section>
+      <section class="qsec" id="quiz" aria-labelledby="quiz-title"><h2 id="quiz-title" class="qsec-title">Quick quiz: one question per page</h2><div class="qlist">
+<article class="qitem" data-page="1" data-answer="0"><span class="chip gold">From Page 1</span><h3 class="qtext">Who keeps a copy of the ledger?</h3><ol class="qopts" type="A"><li>Many independent computers on the network</li><li>One company that runs the network</li><li>Only your wallet app</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer A: Many independent computers on the network.</b> <span class="qwhy-text">Many computers hold the same copy, so no single company can quietly rewrite it.</span></p></details></article>
+<article class="qitem" data-page="2" data-answer="1"><span class="chip gold">From Page 2</span><h3 class="qtext">Which coin lives on the XRP Ledger?</h3><ol class="qopts" type="A"><li>XLM</li><li>XRP</li><li>SOL</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer B: XRP.</b> <span class="qwhy-text">XRP is the XRP Ledger's coin. XLM is Stellar's and SOL is Solana's.</span></p></details></article>
+<article class="qitem" data-page="3" data-answer="2"><span class="chip gold">From Page 3</span><h3 class="qtext">Who receives a network fee?</h3><ol class="qopts" type="A"><li>The wallet company</li><li>The person you pay</li><li>The network</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer C: The network.</b> <span class="qwhy-text">Fees go to the network to stop spam, not to the wallet.</span></p></details></article>
+</div><div class="qbody" id="lrn-qbody" hidden></div></section>
+      <section class="donesec stage done" id="done" hidden></section>
+      <nav class="modnav" aria-label="Modules"><a class="btn" href="../">&larr; All modules</a><a class="btn teal" href="../wallets/">Module 2: Wallets, keys and self-custody &rarr;</a></nav>
+      <p class="disc">General education, not financial advice.</p>
+    </main>
+    <div class="pager" id="lrn-pager" hidden></div>
   </div>
-  <details class="learn-check">
-    <summary>Quick check: Who keeps a copy of the ledger?</summary>
-    <p>Many independent computers on the network, not one company.</p>
-  </details>
-  <nav class="learn-pager" aria-label="Modules"><a class="cta cta-ghost" href="../">&larr; All modules</a><a class="cta cta-primary" href="../wallets/">Module 2 &rarr;</a></nav>
-  <p class="pricing-muted">General education, not financial advice.</p>
-</main>
-
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</div>
 <footer class="footer">
   <div class="footer-inner">
     <nav class="footer-legal-links" aria-label="Site">
@@ -117,6 +185,8 @@
   </div>
 </footer>
 <script src="../../assets/nav.js" defer></script>
+<script src="../../learn/learn.js" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" crossorigin="anonymous" data-cf-beacon='{"token":"6adff42a8edf4c448d2fe3847d949074"}'></script>
+
 </body>
 </html>
