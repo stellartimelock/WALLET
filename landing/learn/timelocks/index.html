@@ -3,21 +3,85 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Timelocks and vaults (Module 4) | Stellar TimeLock</title>
-  <meta name="description" content="How on-chain time locks work, standard vaults, Flexible Vesting, Dead Man's Switch, Multi-Sig and HTLCs in plain English." />
+  <title>Crypto Time-Lock Vaults Explained | StellarTimeLock</title>
+  <meta name="description" content="How on-chain time locks work, plus standard vaults, vesting, Dead Man's Switch, Multi-Sig and HTLCs in plain English. 4 short pages and a quick quiz." />
   <meta name="author" content="StellarTimeLock, LLC" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#05070d" />
   <link rel="canonical" href="https://stellartimelock.com/learn/timelocks/" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Timelocks and vaults (Module 4)" />
-  <meta property="og:description" content="How on-chain time locks work, standard vaults, Flexible Vesting, Dead Man's Switch, Multi-Sig and HTLCs in plain English." />
+  <meta property="og:site_name" content="StellarTimeLock" />
+  <meta property="og:title" content="Crypto Time-Lock Vaults Explained" />
+  <meta property="og:description" content="How on-chain time locks work, plus standard vaults, vesting, Dead Man's Switch, Multi-Sig and HTLCs in plain English. 4 short pages and a quick quiz." />
   <meta property="og:url" content="https://stellartimelock.com/learn/timelocks/" />
+  <meta property="og:image" content="https://stellartimelock.com/assets/og/learn-timelocks.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="StellarTimeLock Learn, Module 4: Timelocks and vaults" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Crypto Time-Lock Vaults Explained" />
+  <meta name="twitter:description" content="How on-chain time locks work, plus standard vaults, vesting, Dead Man's Switch, Multi-Sig and HTLCs in plain English. 4 short pages and a quick quiz." />
+  <meta name="twitter:image" content="https://stellartimelock.com/assets/og/learn-timelocks.png" />
   <link rel="icon" href="../../assets/logo.png" />
   <link rel="stylesheet" href="../../assets/style.css" />
-  <script>document.documentElement.classList.add("nav-js");</script>
+  <link rel="stylesheet" href="../../learn/learn.css" />
+  <script>document.documentElement.classList.add("nav-js","lrn-js");</script>
+  <noscript><style>body.learn .nav-links-bar{display:block !important}</style></noscript>
+  <script type="application/ld+json">
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "LearningResource",
+     "@id": "https://stellartimelock.com/learn/timelocks/#lesson",
+     "name": "Timelocks and vaults",
+     "description": "How on-chain time locks work, plus standard vaults, vesting, Dead Man's Switch, Multi-Sig and HTLCs in plain English. 4 short pages and a quick quiz.",
+     "url": "https://stellartimelock.com/learn/timelocks/",
+     "inLanguage": "en",
+     "educationalLevel": "Beginner",
+     "timeRequired": "PT4M",
+     "learningResourceType": "Lesson with quiz",
+     "teaches": "crypto time-lock vaults, what is a timelock in crypto, crypto vesting explained, dead man's switch crypto, HTLC explained, multi-sig explained",
+     "isPartOf": {
+      "@type": "Course",
+      "name": "Crypto Learning Modules",
+      "url": "https://stellartimelock.com/learn/"
+     },
+     "provider": {
+      "@type": "Organization",
+      "name": "StellarTimeLock, LLC",
+      "url": "https://stellartimelock.com/"
+     },
+     "image": "https://stellartimelock.com/assets/og/learn-timelocks.png"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://stellartimelock.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Learn",
+       "item": "https://stellartimelock.com/learn/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Timelocks and vaults",
+       "item": "https://stellartimelock.com/learn/timelocks/"
+      }
+     ]
+    }
+   ]
+  }
+  </script>
 </head>
-<body>
+<body class="learn learn-readerview">
 <header class="site-header">
   <div class="nav-brand-bar">
     <a class="brand" href="../../" aria-label="Stellar TimeLock home">
@@ -31,7 +95,7 @@
       aria-controls="primary-nav"
       aria-label="Open menu"
     >
-      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="nav-toggle-icon" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
     </button>
   </div>
   <div class="nav-links-bar" id="primary-nav">
@@ -74,34 +138,40 @@
   </div>
 </header>
 
-<main class="legal" id="learn-timelocks">
-  <p class="version-line"><a href="../">Crypto Learning Modules</a> &middot; Module 4 of 6</p>
-  <h1>Timelocks and vaults</h1>
-  <p class="legal-lede">How on-chain time locks work, standard vaults, Flexible Vesting, Dead Man's Switch, Multi-Sig and HTLCs in plain English.</p>
-  <section>
-    <h2>How an on-chain time lock works</h2>
-    <p>A time lock puts coins where the network itself refuses to release them before a set time. It is not a promise from a company; the rule is enforced by the ledger. On Stellar, StellarTimeLock uses Soroban smart contracts. On XRP it uses native escrow. On Solana, V2 offers Jito pool staking. 1-SOL native staking and the custom Solana timed-lock program are coming in a future update.</p><p>Locks are useful for saving, cooling-off before big decisions, or paying someone over time. Remember that a lock really is locked: you cannot cut it short.</p>
-  </section>
-  <section>
-    <h2>Vault types in StellarTimeLock</h2>
-    <ul><li><strong>Standard vault:</strong> lock XLM until a date and time, then withdraw.</li><li><strong>Vesting:</strong> release a deposit bit by bit over a schedule.</li><li><strong>Flexible Vesting:</strong> daily vesting where you can skip today (that share moves to the end) or double today, at most twice a week. Still no early withdrawal.</li><li><strong>Dead Man's Switch:</strong> if the owner does not check in before a deadline, a chosen beneficiary can claim the funds.</li><li><strong>Multi-Sig:</strong> a withdrawal needs approval from two people.</li><li><strong>HTLC (hash time-locked contract):</strong> the recipient claims with a secret before a deadline; after it, the sender gets a refund.</li></ul>
-  </section>
-  <section>
-    <h2>What to know before you lock</h2>
-    <p>The HTLC and Flexible Vesting contract source is public on GitHub under GPL-3.0; the other contract source is not published yet, and the wallet app itself is not open source. The contracts have not had a third-party audit. See the <a href="../../contracts/">contracts page</a> for addresses you can check on a Stellar explorer. Start small, and only lock what you are sure you will not need before the unlock time.</p>
-  </section>
-  <div class="learn-takeaways">
-    <h2>Key takeaways</h2>
-    <ul><li>The network enforces the unlock time, not a company.</li><li>Pick the vault type that matches the goal: save, vest, inherit, share control, or swap with a secret.</li><li>Locked means locked. Start small.</li></ul>
+<div class="lrn">
+<div class="reader" style="--accent:#a78bfa" data-slug="timelocks" data-num="4" data-title="Timelocks and vaults" data-icon="⏳" data-accent="#a78bfa" data-url="https://stellartimelock.com/learn/timelocks/" data-next-slug="swaps" data-next-title="Swaps, stablecoins and reserves" data-next-icon="🔄">
+  <aside class="rail" aria-label="All modules"><a class="btn block" href="../">&larr; All Modules</a><h3>Modules</h3>
+      <a class="rl" data-slug="basics" style="--accent:#14b8a6" href="../basics/"><span class="e" aria-hidden="true">🔗</span><span>Crypto and blockchain basics</span><span class="st">1</span></a>
+      <a class="rl" data-slug="wallets" style="--accent:#d4af37" href="../wallets/"><span class="e" aria-hidden="true">🔑</span><span>Wallets, keys and self-custody</span><span class="st">2</span></a>
+      <a class="rl" data-slug="sending" style="--accent:#60a5fa" href="../sending/"><span class="e" aria-hidden="true">🚀</span><span>Sending safely</span><span class="st">3</span></a>
+      <a class="rl cur" data-slug="timelocks" style="--accent:#a78bfa" href="../timelocks/" aria-current="page"><span class="e" aria-hidden="true">⏳</span><span>Timelocks and vaults</span><span class="st">4</span></a>
+      <a class="rl" data-slug="swaps" style="--accent:#34d399" href="../swaps/"><span class="e" aria-hidden="true">🔄</span><span>Swaps, stablecoins and reserves</span><span class="st">5</span></a>
+      <a class="rl" data-slug="safety" style="--accent:#fb7185" href="../safety/"><span class="e" aria-hidden="true">🛡️</span><span>Staying safe and post-quantum readiness</span><span class="st">6</span></a>
+  </aside>
+  <div class="stagewrap">
+    <div class="mbar" id="lrn-mbar" hidden></div>
+    <main class="stage" id="lrn-stage" tabindex="-1">
+      <header class="modhead"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> &rsaquo; <a href="../">Learn</a> &rsaquo; <span aria-current="page">Module 4</span></nav>
+        <p class="mnum-line">Module 4 of 6 &middot; 4 pages &middot; 4-Q quiz &middot; 4 min</p><h1>Timelocks and vaults</h1><p class="lrn-lede">How on-chain time locks work, standard vaults, Flexible Vesting, Dead Man's Switch, Multi-Sig and HTLCs in plain English.</p></header>
+<section class="lpage" id="page-1" data-page="1" aria-labelledby="page-1-title"><div class="card-title"><span class="em" aria-hidden="true">⏳</span><h2 id="page-1-title">How an on-chain time lock works</h2></div><p class="lead">A time lock puts coins where the network itself refuses to release them before a set time. It is not a promise from a company; the ledger enforces the rule.</p><table class="cmp"><thead><tr><th scope="col">Chain</th><th scope="col">StellarTimeLock uses</th></tr></thead><tbody><tr><th scope="row">Stellar</th><td>Soroban smart contracts</td></tr><tr><th scope="row">XRP</th><td>Native escrow</td></tr><tr><th scope="row">Solana</th><td>Jito pool staking (V2)</td></tr></tbody></table><ul class="facts"><li><span>Useful for saving, cooling off before big decisions, or paying someone over time.</span></li><li><span>A time lock really is locked: you cannot cut it short.</span></li><li><span><b>Solana, Jito pool staking:</b> once you enter an epoch, you cannot unlock or withdraw mid-epoch, not after 15 minutes or any partial window. You withdraw with the next epoch; the app shows its date and time. Check timing yourself at <a href="https://solanaclock.com" target="_blank" rel="noopener noreferrer">solanaclock.com</a>.</span></li><li><span><b>1-SOL native staking</b> and the <b>custom Solana timed-lock program</b> (already built, awaiting mainnet deployment) are coming in a future update.</span></li></ul><div class="take"><small>Key takeaway</small>The network enforces the unlock time, not a company.</div></section>
+<section class="lpage" id="page-2" data-page="2" aria-labelledby="page-2-title"><div class="card-title"><span class="em" aria-hidden="true">🏦</span><h2 id="page-2-title">Vaults to save and vest</h2></div><p class="lead">Pick the vault that matches your goal. These three release funds on a schedule:</p><ul class="facts"><li><span><b>Standard vault:</b> lock XLM until a date and time, then withdraw.</span></li><li><span><b>Vesting:</b> release a deposit bit by bit over a schedule.</span></li><li><span><b>Flexible Vesting:</b> daily vesting where you can skip today (that share moves to the end) or double today, at most twice a week. Still no early withdrawal.</span></li></ul><div class="take"><small>Key takeaway</small>Standard locks until a date. Vesting releases a bit at a time.</div></section>
+<section class="lpage" id="page-3" data-page="3" aria-labelledby="page-3-title"><div class="card-title"><span class="em" aria-hidden="true">🛡️</span><h2 id="page-3-title">Vaults to protect and share</h2></div><p class="lead">These three handle inheritance, shared control, and swaps:</p><ul class="facts"><li><span><b>Dead Man's Switch:</b> if the owner does not check in before a deadline, a chosen beneficiary can claim the funds.</span></li><li><span><b>Multi-Sig:</b> a withdrawal needs approval from two people.</span></li><li><span><b>HTLC (hash time-locked contract):</b> the recipient claims with a secret before a deadline; after it, the sender gets a refund.</span></li></ul><div class="take"><small>Key takeaway</small>Match the vault to the goal: save, vest, inherit, share control, or swap with a secret.</div></section>
+<section class="lpage" id="page-4" data-page="4" aria-labelledby="page-4-title"><div class="card-title"><span class="em" aria-hidden="true">⚠️</span><h2 id="page-4-title">Before you lock</h2></div><p class="lead">Locked means locked. Start small, and only lock what you are sure you will not need before the unlock time.</p><ul class="facts"><li><span>A standard vault releases only at or after its unlock time. Nobody can cut it short.</span></li><li><span>HTLC and Flexible Vesting contract source is public on GitHub (GPL-3.0). Other contract source is not published yet.</span></li><li><span>The wallet app itself is not open source, and the contracts have not had a third-party audit.</span></li><li><span>See the Contracts page for addresses you can check on a Stellar explorer.</span></li></ul><div class="take"><small>Key takeaway</small>Locked means locked. Start small.</div></section>
+      <section class="qsec" id="quiz" aria-labelledby="quiz-title"><h2 id="quiz-title" class="qsec-title">Quick quiz: one question per page</h2><div class="qlist">
+<article class="qitem" data-page="1" data-answer="0"><span class="chip gold">From Page 1</span><h3 class="qtext">Who enforces a time lock's unlock time?</h3><ol class="qopts" type="A"><li>The network itself</li><li>The company</li><li>Customer support</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer A: The network itself.</b> <span class="qwhy-text">The ledger refuses to release coins early. It is a network rule, not a company promise.</span></p></details></article>
+<article class="qitem" data-page="2" data-answer="1"><span class="chip gold">From Page 2</span><h3 class="qtext">What does Flexible Vesting let you do?</h3><ol class="qopts" type="A"><li>Withdraw early any time</li><li>Skip or double today's share, at most twice a week</li><li>Change the unlock date daily</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer B: Skip or double today's share, at most twice a week.</b> <span class="qwhy-text">You can skip (share moves to the end) or double today, but there is still no early withdrawal.</span></p></details></article>
+<article class="qitem" data-page="3" data-answer="2"><span class="chip gold">From Page 3</span><h3 class="qtext">Which vault lets a chosen beneficiary claim if the owner stops checking in?</h3><ol class="qopts" type="A"><li>Multi-Sig</li><li>HTLC</li><li>Dead Man's Switch</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer C: Dead Man's Switch.</b> <span class="qwhy-text">A Dead Man's Switch releases to the beneficiary after a missed check-in deadline.</span></p></details></article>
+<article class="qitem" data-page="4" data-answer="0"><span class="chip gold">From Page 4</span><h3 class="qtext">Can you withdraw a standard vault early if you change your mind?</h3><ol class="qopts" type="A"><li>No. Only at or after the unlock time</li><li>Yes, with a fee</li><li>Yes, if support approves</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer A: No. Only at or after the unlock time.</b> <span class="qwhy-text">It releases only at or after the unlock time. Nobody can cut it short.</span></p></details></article>
+</div><div class="qbody" id="lrn-qbody" hidden></div></section>
+      <section class="donesec stage done" id="done" hidden></section>
+      <nav class="modnav" aria-label="Modules"><a class="btn" href="../sending/">&larr; Module 3: Sending safely</a><a class="btn teal" href="../swaps/">Module 5: Swaps, stablecoins and reserves &rarr;</a></nav>
+      <p class="disc">General education, not financial advice.</p>
+    </main>
+    <div class="pager" id="lrn-pager" hidden></div>
   </div>
-  <details class="learn-check">
-    <summary>Quick check: Can you withdraw a standard vault early if you change your mind?</summary>
-    <p>No. It releases only at or after the unlock time.</p>
-  </details>
-  <nav class="learn-pager" aria-label="Modules"><a class="cta cta-ghost" href="../sending/">&larr; Module 3</a><a class="cta cta-primary" href="../swaps/">Module 5 &rarr;</a></nav>
-  <p class="pricing-muted">General education, not financial advice.</p>
-</main>
-
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</div>
 <footer class="footer">
   <div class="footer-inner">
     <nav class="footer-legal-links" aria-label="Site">
@@ -117,6 +187,8 @@
   </div>
 </footer>
 <script src="../../assets/nav.js" defer></script>
+<script src="../../learn/learn.js" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" crossorigin="anonymous" data-cf-beacon='{"token":"6adff42a8edf4c448d2fe3847d949074"}'></script>
+
 </body>
 </html>

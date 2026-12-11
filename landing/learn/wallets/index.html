@@ -3,21 +3,85 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Wallets, keys and self-custody (Module 2) | Stellar TimeLock</title>
-  <meta name="description" content="Public address versus private key and seed phrase, why non-custodial matters, and how to back up safely." />
+  <title>Crypto Wallet Basics &amp; Seed Phrases Explained | StellarTimeLock</title>
+  <meta name="description" content="Public address vs private key, what a seed phrase does, why non-custodial matters, and how to back up your wallet safely. Plain English, with a quiz." />
   <meta name="author" content="StellarTimeLock, LLC" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#05070d" />
   <link rel="canonical" href="https://stellartimelock.com/learn/wallets/" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Wallets, keys and self-custody (Module 2)" />
-  <meta property="og:description" content="Public address versus private key and seed phrase, why non-custodial matters, and how to back up safely." />
+  <meta property="og:site_name" content="StellarTimeLock" />
+  <meta property="og:title" content="Crypto Wallet Basics &amp; Seed Phrases Explained" />
+  <meta property="og:description" content="Public address vs private key, what a seed phrase does, why non-custodial matters, and how to back up your wallet safely. Plain English, with a quiz." />
   <meta property="og:url" content="https://stellartimelock.com/learn/wallets/" />
+  <meta property="og:image" content="https://stellartimelock.com/assets/og/learn-wallets.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="StellarTimeLock Learn, Module 2: Wallets, keys and self-custody" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Crypto Wallet Basics &amp; Seed Phrases Explained" />
+  <meta name="twitter:description" content="Public address vs private key, what a seed phrase does, why non-custodial matters, and how to back up your wallet safely. Plain English, with a quiz." />
+  <meta name="twitter:image" content="https://stellartimelock.com/assets/og/learn-wallets.png" />
   <link rel="icon" href="../../assets/logo.png" />
   <link rel="stylesheet" href="../../assets/style.css" />
-  <script>document.documentElement.classList.add("nav-js");</script>
+  <link rel="stylesheet" href="../../learn/learn.css" />
+  <script>document.documentElement.classList.add("nav-js","lrn-js");</script>
+  <noscript><style>body.learn .nav-links-bar{display:block !important}</style></noscript>
+  <script type="application/ld+json">
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "LearningResource",
+     "@id": "https://stellartimelock.com/learn/wallets/#lesson",
+     "name": "Wallets, keys and self-custody",
+     "description": "Public address vs private key, what a seed phrase does, why non-custodial matters, and how to back up your wallet safely. Plain English, with a quiz.",
+     "url": "https://stellartimelock.com/learn/wallets/",
+     "inLanguage": "en",
+     "educationalLevel": "Beginner",
+     "timeRequired": "PT3M",
+     "learningResourceType": "Lesson with quiz",
+     "teaches": "crypto wallet basics, seed phrase explained, public address vs private key, what is a non-custodial wallet, how to back up a seed phrase",
+     "isPartOf": {
+      "@type": "Course",
+      "name": "Crypto Learning Modules",
+      "url": "https://stellartimelock.com/learn/"
+     },
+     "provider": {
+      "@type": "Organization",
+      "name": "StellarTimeLock, LLC",
+      "url": "https://stellartimelock.com/"
+     },
+     "image": "https://stellartimelock.com/assets/og/learn-wallets.png"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://stellartimelock.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Learn",
+       "item": "https://stellartimelock.com/learn/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Wallets, keys and self-custody",
+       "item": "https://stellartimelock.com/learn/wallets/"
+      }
+     ]
+    }
+   ]
+  }
+  </script>
 </head>
-<body>
+<body class="learn learn-readerview">
 <header class="site-header">
   <div class="nav-brand-bar">
     <a class="brand" href="../../" aria-label="Stellar TimeLock home">
@@ -31,7 +95,7 @@
       aria-controls="primary-nav"
       aria-label="Open menu"
     >
-      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="nav-toggle-icon" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
     </button>
   </div>
   <div class="nav-links-bar" id="primary-nav">
@@ -74,34 +138,38 @@
   </div>
 </header>
 
-<main class="legal" id="learn-wallets">
-  <p class="version-line"><a href="../">Crypto Learning Modules</a> &middot; Module 2 of 6</p>
-  <h1>Wallets, keys and self-custody</h1>
-  <p class="legal-lede">Public address versus private key and seed phrase, why non-custodial matters, and how to back up safely.</p>
-  <section>
-    <h2>Address and key</h2>
-    <p>Your <strong>public address</strong> is like an account number. Share it freely so people can pay you. On Stellar it starts with G, on XRP with r.</p><p>Your <strong>private key</strong> (or the <strong>seed phrase</strong>, a list of words it comes from) is what signs payments. Anyone who has it controls the coins. Never share it, type it into a website, or send it in a message.</p>
-  </section>
-  <section>
-    <h2>What non-custodial means</h2>
-    <p>In a custodial app, a company holds the keys and you hold a login. In a <strong>non-custodial</strong> wallet like StellarTimeLock, the keys stay on your device and payments are signed there. Nobody else can move your coins, freeze them, or recover them for you. That freedom comes with responsibility: if the key is lost and there is no backup, the coins are gone.</p>
-  </section>
-  <section>
-    <h2>Back it up safely</h2>
-    <ul><li>Write the seed phrase on paper (or metal) and keep it somewhere private and dry. Consider a second copy in a separate place.</li><li>Do not screenshot it, email it, or store it in a notes app that syncs to the cloud.</li><li>Use the wallet's encrypted backup if it offers one, and remember its password.</li><li>Test your backup by restoring it while the amounts are small.</li></ul>
-  </section>
-  <div class="learn-takeaways">
-    <h2>Key takeaways</h2>
-    <ul><li>The address is public; the key or seed phrase is secret.</li><li>Non-custodial means only you control the coins.</li><li>An offline, private backup is the only way to recover.</li></ul>
+<div class="lrn">
+<div class="reader" style="--accent:#d4af37" data-slug="wallets" data-num="2" data-title="Wallets, keys and self-custody" data-icon="🔑" data-accent="#d4af37" data-url="https://stellartimelock.com/learn/wallets/" data-next-slug="sending" data-next-title="Sending safely" data-next-icon="🚀">
+  <aside class="rail" aria-label="All modules"><a class="btn block" href="../">&larr; All Modules</a><h3>Modules</h3>
+      <a class="rl" data-slug="basics" style="--accent:#14b8a6" href="../basics/"><span class="e" aria-hidden="true">🔗</span><span>Crypto and blockchain basics</span><span class="st">1</span></a>
+      <a class="rl cur" data-slug="wallets" style="--accent:#d4af37" href="../wallets/" aria-current="page"><span class="e" aria-hidden="true">🔑</span><span>Wallets, keys and self-custody</span><span class="st">2</span></a>
+      <a class="rl" data-slug="sending" style="--accent:#60a5fa" href="../sending/"><span class="e" aria-hidden="true">🚀</span><span>Sending safely</span><span class="st">3</span></a>
+      <a class="rl" data-slug="timelocks" style="--accent:#a78bfa" href="../timelocks/"><span class="e" aria-hidden="true">⏳</span><span>Timelocks and vaults</span><span class="st">4</span></a>
+      <a class="rl" data-slug="swaps" style="--accent:#34d399" href="../swaps/"><span class="e" aria-hidden="true">🔄</span><span>Swaps, stablecoins and reserves</span><span class="st">5</span></a>
+      <a class="rl" data-slug="safety" style="--accent:#fb7185" href="../safety/"><span class="e" aria-hidden="true">🛡️</span><span>Staying safe and post-quantum readiness</span><span class="st">6</span></a>
+  </aside>
+  <div class="stagewrap">
+    <div class="mbar" id="lrn-mbar" hidden></div>
+    <main class="stage" id="lrn-stage" tabindex="-1">
+      <header class="modhead"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> &rsaquo; <a href="../">Learn</a> &rsaquo; <span aria-current="page">Module 2</span></nav>
+        <p class="mnum-line">Module 2 of 6 &middot; 3 pages &middot; 3-Q quiz &middot; 3 min</p><h1>Wallets, keys and self-custody</h1><p class="lrn-lede">Public address versus private key and seed phrase, why non-custodial matters, and how to back up safely.</p></header>
+<section class="lpage" id="page-1" data-page="1" aria-labelledby="page-1-title"><div class="card-title"><span class="em" aria-hidden="true">🔑</span><h2 id="page-1-title">Address vs. key</h2></div><p class="lead">Your <b>public address</b> is like an account number. Share it freely so people can pay you.</p><ul class="facts"><li><span>Stellar addresses start with <b>G</b>. XRP addresses start with <b>r</b>.</span></li><li><span>Your <b>private key</b>, or the <b>seed phrase</b> (the list of words it comes from), signs payments.</span></li><li><span>Anyone who has it controls the coins. Never share it, type it into a website, or send it in a message.</span></li><li><span>Real support never needs your seed phrase or key.</span></li></ul><div class="take"><small>Key takeaway</small>The address is public; the key or seed phrase is secret.</div></section>
+<section class="lpage" id="page-2" data-page="2" aria-labelledby="page-2-title"><div class="card-title"><span class="em" aria-hidden="true">🏠</span><h2 id="page-2-title">What non-custodial means</h2></div><p class="lead">With a <b>non-custodial</b> wallet like StellarTimeLock, the keys stay on your device and payments are signed there.</p><table class="cmp"><thead><tr><th scope="col"></th><th scope="col">Custodial app</th><th scope="col">Non-custodial</th></tr></thead><tbody><tr><th scope="row">Holds the keys</th><td>A company</td><td>You</td></tr><tr><th scope="row">You hold</th><td>A login</td><td>The key</td></tr><tr><th scope="row">Can be frozen or recovered for you</th><td>Yes</td><td>No</td></tr></tbody></table><ul class="facts"><li><span>Nobody else can move, freeze, or recover your coins.</span></li><li><span>Lose the key with no backup and the coins are gone.</span></li></ul><div class="take"><small>Key takeaway</small>Non-custodial means only you control the coins.</div></section>
+<section class="lpage" id="page-3" data-page="3" aria-labelledby="page-3-title"><div class="card-title"><span class="em" aria-hidden="true">📝</span><h2 id="page-3-title">Back it up safely</h2></div><p class="lead">A private, offline backup is the only way to recover.</p><ul class="facts"><li><span>Write the seed phrase on paper (or metal) and keep it private and dry. Consider a second copy elsewhere.</span></li><li><span>Do not screenshot it, email it, or keep it in a notes app that syncs to the cloud.</span></li><li><span>Use the wallet's encrypted backup if offered, and remember its password.</span></li><li><span>Test your backup by restoring it while amounts are small.</span></li></ul><div class="take"><small>Key takeaway</small>An offline, private backup is the only way to recover.</div></section>
+      <section class="qsec" id="quiz" aria-labelledby="quiz-title"><h2 id="quiz-title" class="qsec-title">Quick quiz: one question per page</h2><div class="qlist">
+<article class="qitem" data-page="1" data-answer="0"><span class="chip gold">From Page 1</span><h3 class="qtext">&quot;Support&quot; asks for your seed phrase to fix your account. What do you do?</h3><ol class="qopts" type="A"><li>Refuse. Real support never needs it</li><li>Send it, they are official</li><li>Send only half of it</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer A: Refuse. Real support never needs it.</b> <span class="qwhy-text">Real support never needs it, and anyone with the phrase can take everything.</span></p></details></article>
+<article class="qitem" data-page="2" data-answer="1"><span class="chip gold">From Page 2</span><h3 class="qtext">You lose your key and have no backup. Who can recover your coins?</h3><ol class="qopts" type="A"><li>Wallet support</li><li>Nobody</li><li>The blockchain network</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer B: Nobody.</b> <span class="qwhy-text">Non-custodial means only you hold the key, so with no backup the coins are gone.</span></p></details></article>
+<article class="qitem" data-page="3" data-answer="2"><span class="chip gold">From Page 3</span><h3 class="qtext">Which is a safe place for your seed phrase?</h3><ol class="qopts" type="A"><li>A screenshot in your photos</li><li>A cloud-synced notes app</li><li>Paper in a private, dry place</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer C: Paper in a private, dry place.</b> <span class="qwhy-text">Offline paper (or metal) in a private place can't be hacked remotely.</span></p></details></article>
+</div><div class="qbody" id="lrn-qbody" hidden></div></section>
+      <section class="donesec stage done" id="done" hidden></section>
+      <nav class="modnav" aria-label="Modules"><a class="btn" href="../basics/">&larr; Module 1: Crypto and blockchain basics</a><a class="btn teal" href="../sending/">Module 3: Sending safely &rarr;</a></nav>
+      <p class="disc">General education, not financial advice.</p>
+    </main>
+    <div class="pager" id="lrn-pager" hidden></div>
   </div>
-  <details class="learn-check">
-    <summary>Quick check: Someone from "support" asks for your seed phrase to fix your account. What do you do?</summary>
-    <p>Refuse. Real support never needs it. Anyone with the phrase can take everything.</p>
-  </details>
-  <nav class="learn-pager" aria-label="Modules"><a class="cta cta-ghost" href="../basics/">&larr; Module 1</a><a class="cta cta-primary" href="../sending/">Module 3 &rarr;</a></nav>
-  <p class="pricing-muted">General education, not financial advice.</p>
-</main>
-
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</div>
 <footer class="footer">
   <div class="footer-inner">
     <nav class="footer-legal-links" aria-label="Site">
@@ -117,6 +185,8 @@
   </div>
 </footer>
 <script src="../../assets/nav.js" defer></script>
+<script src="../../learn/learn.js" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" crossorigin="anonymous" data-cf-beacon='{"token":"6adff42a8edf4c448d2fe3847d949074"}'></script>
+
 </body>
 </html>
