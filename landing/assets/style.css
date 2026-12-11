@@ -1326,3 +1326,17 @@ a:hover { color: #4ecdc4; }
   color: var(--teal);
 }
 .contracts-cta { justify-content: center; margin-top: 24px; }
+
+.learn-modules { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: 0.9rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.learn-modules li { margin: 0; }
+.learn-card { display: block; height: 100%; padding: 1.1rem 1.2rem; border: 1px solid rgba(212, 175, 55, 0.25); border-radius: 12px; background: rgba(255, 255, 255, 0.03); color: var(--text); text-decoration: none; }
+.learn-card:hover { border-color: var(--gold); }
+.learn-card .learn-num { display: block; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.3rem; }
+.learn-card strong { display: block; font-size: 1.05rem; margin-bottom: 0.35rem; }
+.learn-card span.learn-desc { color: var(--text-secondary); font-size: 0.92rem; line-height: 1.45; }
+.legal .learn-takeaways { border-left: 3px solid var(--gold); padding: 0.6rem 1rem; margin: 1.5rem 0; background: rgba(212, 175, 55, 0.06); border-radius: 0 10px 10px 0; }
+.legal .learn-takeaways h2 { margin-top: 0.2rem; }
+.legal details.learn-check { border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 10px; padding: 0.7rem 1rem; margin: 1.2rem 0; }
+.legal details.learn-check summary { cursor: pointer; font-weight: 600; }
+.learn-pager { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin: 2rem 0 1rem; }
+.legal table { width: 100%; display: block; overflow-x: auto; }

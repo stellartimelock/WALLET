@@ -11,7 +11,7 @@ No third-party audit is claimed. Nothing on this site is financial advice.
 - multi_asset_vault (beta), mainnet: CBKOYL6BHVCHB4DJFVNHLGJKLCIFVRRRDVN2NRWX6TKRHQJQZQHPCACV
 - dual_approval_vault (multi-sig), mainnet: per-vault instances from WASM 703fc35c4823b3becf7ae010e2951da1e4a259d5ec46dd2b85edc7b0151b71c5
 - htlc, mainnet: CDPWT5VY4YFBUKUTZ7LKQNQ3FVJE5VSKJJD4LFBLUY4VSYYSHKAUTRCH
-- flexible_vesting, mainnet: CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I (app screen coming soon)
+- flexible_vesting, mainnet: CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I (connected in the V2 app from the 7 December 2026 build, Pro and Elite plans)
 
 Source for htlc and flexible_vesting (GPL-3.0): https://github.com/stellartimelock/stellartimelock-contracts
 Source for xlm_vault, multi_asset_vault_v2, multi_asset_vault and dual_approval_vault is not published yet; the original source could not be recovered.
@@ -33,17 +33,17 @@ StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 
 - Swap XLM to SCOP on the Stellar DEX. Swaps are signed on your device.
 - Vaults: standard time-locks, vesting, multi-sig, multi-asset (beta), and HTLC. The operator keeps the shared Stellar contracts alive. There is no user upkeep fee for those contracts.
 - Move USDC between Stellar and Solana with Circle CCTP V2, signed on your device.
-- Flexible Vesting is still coming soon.
+- Flexible Vesting: in the V2 app from the 7 December 2026 build (Pro and Elite plans), on mainnet contract CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I. Daily vesting with skip today and double today; reaches Google Play with the next V2 update.
 
 ## Post-quantum roadmap
 
-The only post-quantum item that is live is the website connection. HTLC locks are live, and they are not a post-quantum control. Later post-quantum work is not in the app yet. StellarTimeLock is not quantum-proof.
+The website connection is post-quantum today. Three more items are built into the V2 app (6 December 2026 build) and reach Google Play with the next V2 update. StellarTimeLock is not quantum-proof.
 
 - Already live: the connection to https://stellartimelock.com uses hybrid post-quantum key exchange X25519MLKEM768 (ML-KEM-768, NIST FIPS 203) via Cloudflare. That protects visits to this website against harvest-now-decrypt-later.
-- HTLC locks: live today. This is a current part of the wallet, not a post-quantum control.
-- Coming: HTLC locks will switch to a random 32-byte secret. That random-secret upgrade will be a post-quantum hardening of the lock.
-- Coming: Key Manager device pairing will upgrade to hybrid X25519 + ML-KEM-768. Pairing created before that upgrade will still open.
-- SOL locks use native Solana stake lockups. A Solana timed-lock program is not deployed. New XRP token locks are later work.
+- In V2: new HTLC locks draw a random 32-byte secret on the device. The live HTLC contract is unchanged and older passphrase locks still claim.
+- In V2: Key Manager device pairing uses hybrid X25519 + ML-KEM-768 (FIPS 203) when both devices support it; older pairing still works. Fortress does not speak the hybrid version yet.
+- In V2: XRP token locks use the XRP Ledger Token Escrow (XLS-85) from the XRP / Token switch on the XRP lock screen.
+- Not deployed: the Solana timed-lock program. SOL locks use native Solana stake lockups until it is deployed on mainnet.
 - Limit: on-chain signatures (ed25519 on Stellar, XRP, and Solana) are set by each blockchain, not by StellarTimeLock. StellarTimeLock will adopt post-quantum signatures as those networks add them.
 
 - [Post-quantum roadmap](https://stellartimelock.com/post-quantum/)
@@ -56,11 +56,11 @@ https://stellartimelock.com/protection-standard/#protection-standard
 A saved destination is one record with three fields: address (the destination), memo (text; required when type is exchange; may be empty when type is private), and type (exchange or private). All three are saved together or not at all. Editing the address or the memo clears the record. A send to type exchange with an empty memo is refused before signing.
 
 Current app status. The same words are in the page's hidden tags.
-- Rule 1, one record (https://stellartimelock.com/protection-standard/#one-record): Pending next update.
-- Rule 2, exchange requires memo on save (https://stellartimelock.com/protection-standard/#exchange-memo): live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags.
-- Rule 3, editing one clears both (https://stellartimelock.com/protection-standard/#editing-clears-both): Pending next update.
-- Rule 4, blocked before signing (https://stellartimelock.com/protection-standard/#blocked-before-signing): live for Stellar XLM sends; Pending next update for USDC and XRP.
-- Record structure (https://stellartimelock.com/protection-standard/#protection-standard-record): Pending next update.
+- Rule 1, one record (https://stellartimelock.com/protection-standard/#one-record): In V2.
+- Rule 2, exchange requires memo on save (https://stellartimelock.com/protection-standard/#exchange-memo): live for Stellar (XLM/USDC) addresses; in V2 for XRP destination tags.
+- Rule 3, editing one clears both (https://stellartimelock.com/protection-standard/#editing-clears-both): In V2.
+- Rule 4, blocked before signing (https://stellartimelock.com/protection-standard/#blocked-before-signing): live for Stellar XLM sends; in V2 for USDC and XRP.
+- Record structure (https://stellartimelock.com/protection-standard/#protection-standard-record): In V2.
 
 ## Optional
 
@@ -71,3 +71,13 @@ Current app status. The same words are in the page's hidden tags.
 - [Terms](https://stellartimelock.com/terms/)
 - [Disclosures](https://stellartimelock.com/disclosures/)
 - Contact: StellarTimeLock@gmail.com
+
+## Crypto Learning Modules
+
+Six plain-English lessons for everyday users: https://stellartimelock.com/learn/
+- Module 1, Crypto and blockchain basics: https://stellartimelock.com/learn/basics/ (What a blockchain ledger is, XLM, XRP and SOL at a glance, and what network fees pay for.)
+- Module 2, Wallets, keys and self-custody: https://stellartimelock.com/learn/wallets/ (Public address versus private key and seed phrase, why non-custodial matters, and how to back up safely.)
+- Module 3, Sending safely: https://stellartimelock.com/learn/sending/ (Memos, XRP destination tags, double-checking addresses, and why crypto transactions are final.)
+- Module 4, Timelocks and vaults: https://stellartimelock.com/learn/timelocks/ (How on-chain time locks work, standard vaults, Flexible Vesting, Dead Man's Switch, Multi-Sig and HTLCs in plain English.)
+- Module 5, Swaps, stablecoins and reserves: https://stellartimelock.com/learn/swaps/ (USDC versus native coins, Stellar account reserves, slippage and fees.)
+- Module 6, Staying safe and post-quantum readiness: https://stellartimelock.com/learn/safety/ (Common crypto scams, phishing, fake support, key hygiene, and what post-quantum readiness means.)

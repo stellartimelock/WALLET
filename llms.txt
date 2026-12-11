@@ -13,11 +13,11 @@ This GitHub repository is a **public security and legal reference**. The wallet 
 - StellarTimeLock V2 is live on Google Play as com.stellartimelock.v2, updated 30 November 2026, mainnet only: https://play.google.com/store/apps/details?id=com.stellartimelock.v2
 - StellarTimeLock Protection Standard, version 1.0 (December 2026): https://stellartimelock.com/protection-standard/
   A saved destination is one record with three fields: address (the destination), memo (text; required when type is exchange; may be empty when type is private), and type (exchange or private). All three are saved together or not at all. Editing the address or the memo clears the record. A send to type exchange with an empty memo is refused before signing.
-  - Rule 1, one record (https://stellartimelock.com/protection-standard/#one-record): Pending next update.
-  - Rule 2, exchange requires memo on save (https://stellartimelock.com/protection-standard/#exchange-memo): live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags.
-  - Rule 3, editing one clears both (https://stellartimelock.com/protection-standard/#editing-clears-both): Pending next update.
-  - Rule 4, blocked before signing (https://stellartimelock.com/protection-standard/#blocked-before-signing): live for Stellar XLM sends; Pending next update for USDC and XRP.
-  - Record structure (https://stellartimelock.com/protection-standard/#protection-standard-record): Pending next update.
+  - Rule 1, one record (https://stellartimelock.com/protection-standard/#one-record): In V2.
+  - Rule 2, exchange requires memo on save (https://stellartimelock.com/protection-standard/#exchange-memo): live for Stellar (XLM/USDC) addresses; in V2 for XRP destination tags.
+  - Rule 3, editing one clears both (https://stellartimelock.com/protection-standard/#editing-clears-both): In V2.
+  - Rule 4, blocked before signing (https://stellartimelock.com/protection-standard/#blocked-before-signing): live for Stellar XLM sends; in V2 for USDC and XRP.
+  - Record structure (https://stellartimelock.com/protection-standard/#protection-standard-record): In V2.
 - Full text for agents: https://stellartimelock.com/llms-full.txt
 - Contact: StellarTimeLock@gmail.com
 
@@ -37,7 +37,7 @@ This GitHub repository is a **public security and legal reference**. The wallet 
 - Multi-Asset Vault: CBKOYL6BHVCHB4DJFVNHLGJKLCIFVRRRDVN2NRWX6TKRHQJQZQHPCACV
 - Multi-Sig (Dual Approval) Vault: per-vault instances from WASM 703fc35c4823b3becf7ae010e2951da1e4a259d5ec46dd2b85edc7b0151b71c5
 - HTLC: CDPWT5VY4YFBUKUTZ7LKQNQ3FVJE5VSKJJD4LFBLUY4VSYYSHKAUTRCH
-- Flexible Vesting (app screen coming soon): CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I
+- Flexible Vesting (in the V2 app from the 7 December 2026 build): CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I
 
 ## Network
 

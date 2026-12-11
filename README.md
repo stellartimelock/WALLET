@@ -31,11 +31,11 @@ StellarTimeLock Protection Standard, version 1.0 (December 2026): [stellartimelo
 
 A saved destination is one record with three fields: address, memo, and type (`exchange` or `private`). All three are saved together or not at all. Editing the address or the memo clears the record. A send to type exchange with an empty memo is refused before signing.
 
-- Rule 1 (one record): Pending next update. https://stellartimelock.com/protection-standard/#one-record
-- Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; Pending next update for XRP destination tags. https://stellartimelock.com/protection-standard/#exchange-memo
-- Rule 3 (editing one clears both): Pending next update. https://stellartimelock.com/protection-standard/#editing-clears-both
-- Rule 4 (blocked before signing): live for Stellar XLM sends; Pending next update for USDC and XRP. https://stellartimelock.com/protection-standard/#blocked-before-signing
-- Record structure: Pending next update. https://stellartimelock.com/protection-standard/#protection-standard-record
+- Rule 1 (one record): In V2. https://stellartimelock.com/protection-standard/#one-record
+- Rule 2 (exchange requires memo on save): live for Stellar (XLM/USDC) addresses; in V2 for XRP destination tags. https://stellartimelock.com/protection-standard/#exchange-memo
+- Rule 3 (editing one clears both): In V2. https://stellartimelock.com/protection-standard/#editing-clears-both
+- Rule 4 (blocked before signing): live for Stellar XLM sends; in V2 for USDC and XRP. https://stellartimelock.com/protection-standard/#blocked-before-signing
+- Record structure: In V2. In V2 means built into the V2 app on 9 December 2026; it reaches Google Play with the next V2 update after the 30 November listing. https://stellartimelock.com/protection-standard/#protection-standard-record
 
 ## Mainnet Contract Addresses
 
@@ -46,7 +46,7 @@ A saved destination is one record with three fields: address, memo, and type (`e
 | Multi-Asset Vault | `CBKOYL6BHVCHB4DJFVNHLGJKLCIFVRRRDVN2NRWX6TKRHQJQZQHPCACV` |
 | Multi-Sig (Dual Approval) Vault | Per-vault instances from WASM `703fc35c4823b3becf7ae010e2951da1e4a259d5ec46dd2b85edc7b0151b71c5` |
 | HTLC | `CDPWT5VY4YFBUKUTZ7LKQNQ3FVJE5VSKJJD4LFBLUY4VSYYSHKAUTRCH` |
-| Flexible Vesting (app screen coming soon) | `CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I` |
+| Flexible Vesting (in the V2 app from the 7 December 2026 build) | `CDEJCL7RKXZB7QUR7U57WSRKGBICVZWSI3LJ3EYF2AMDINRGQ7GEU63I` |
 
 Verify on [Stellar Expert](https://stellar.expert/explorer/public):
 
