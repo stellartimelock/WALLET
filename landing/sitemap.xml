@@ -85,6 +85,12 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://stellartimelock.com/write/terms/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://stellartimelock.com/learn/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
