@@ -118,9 +118,9 @@
 
   <h2>XRP and SOL</h2>
   <p>
-    XRP and SOL time locks in StellarTimeLock V2 use native protocol features,
-    with no custom smart contracts. XRP locks use XRP Ledger escrows.
-    SOL locks use Solana's built-in stake lockups.
+    XRP time locks in StellarTimeLock V2 use native protocol features,
+    with no custom smart contracts: XRP locks use XRP Ledger escrows.
+    In V2, the available Solana option is Jito pool staking: stake SOL into the Jito SPL Stake Pool and receive JitoSOL. Once you enter an epoch, you cannot unlock or withdraw mid-epoch, not after 15 minutes or any other partial window. Withdrawals happen with the next Solana epoch; the app shows it as “withdraw with the next epoch” with the next epoch’s date and time. You can check Solana epoch timing yourself at <a href="https://solanaclock.com" rel="noopener">solanaclock.com</a>. 1-SOL native Solana staking is coming in a future update. The custom Solana timed-lock program is already built and awaiting mainnet deployment, and it is coming in a future update.
   </p>
 
   <h2>StellarTimeLock V2</h2>
@@ -131,10 +131,9 @@
     See <a href="../#v2">StellarTimeLock V2</a>.
   </p>
 
-  <h2>Not deployed yet</h2>
+  <h2>Coming in a future update</h2>
   <p>
-    The Solana timed-lock program (plain SOL and pool tokens) is built but not
-    deployed on mainnet. Until it is, SOL locks use native Solana stake lockups.
+    1-SOL native Solana staking is coming in a future update. The custom Solana timed-lock program is already built and awaiting mainnet deployment, and it is coming in a future update.
   </p>
 
   <h2>Security</h2>
