@@ -2,7 +2,7 @@
    Without JavaScript every page stays a readable long page. With it: stepper, quiz, score, share, progress saved on this device only. */
 (function () {
   "use strict";
-  var KEY = "stl-learn-v1";
+  var KEY = "stl-learn-v2";
   var doc = document;
 
   function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
@@ -50,7 +50,7 @@
     var D = {
       slug: root.getAttribute("data-slug"), num: parseInt(root.getAttribute("data-num"), 10), title: root.getAttribute("data-title"),
       icon: root.getAttribute("data-icon"), accent: root.getAttribute("data-accent"), url: root.getAttribute("data-url"),
-      nextSlug: root.getAttribute("data-next-slug"), nextTitle: root.getAttribute("data-next-title"), nextIcon: root.getAttribute("data-next-icon")
+      nextSlug: root.getAttribute("data-next-slug"), nextTitle: root.getAttribute("data-next-title"), nextIcon: root.getAttribute("data-next-icon"), total: parseInt(root.getAttribute("data-total"), 10) || 10
     };
     doc.documentElement.classList.add("lrn-js");
     var pages = [].slice.call(root.querySelectorAll(".lpage")), n = pages.length;
@@ -201,7 +201,8 @@
       if (D.nextSlug) {
         var ns = get(D.nextSlug);
         h += "<a class=\"btn teal lg block\" href=\"../" + D.nextSlug + "/" + (ns.done || answeredCount(ns) > 0 || (ns.page || 1) > 1 ? resumeHash(ns) : "") + "\">Next Module " + D.nextIcon + " \u2192</a><div class=\"sub nextnote\">Up next: " + esc(D.nextTitle) + "</div>";
-      } else h += "<a class=\"btn gold lg block\" href=\"../\">\ud83c\udf93 All " + 6 + " done \u00b7 Back to All Modules</a>";
+      } else h += "<a class=\"btn gold lg block\" href=\"../\">\ud83c\udf93 All " + D.total + " done \u00b7 Back to All Modules</a>";
+      h += "<p class=\"cta-line\">Ready to try it? <a href=\"https://play.google.com/store/apps/details?id=com.stellartimelock.v2\" target=\"_blank\" rel=\"noopener\">Get StellarTimeLock on Google Play</a></p>";
       h += "<div class=\"sec-row\"><a class=\"btn\" href=\"#quiz-1\" id=\"retake\">\u21bb Retake quiz</a>" + (D.nextSlug ? "<a class=\"btn\" href=\"../\">All Modules</a>" : "") + "</div>";
       donesec.innerHTML = h;
       doc.getElementById("retake").addEventListener("click", function () { var s0 = get(D.slug); put(D.slug, { page: s0.page, answers: [], done: false }); });

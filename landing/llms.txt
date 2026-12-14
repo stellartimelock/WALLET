@@ -74,10 +74,14 @@ Current app status. The same words are in the page's hidden tags.
 
 ## Crypto Learning Modules
 
-Six plain-English lessons for everyday users: https://stellartimelock.com/learn/
-- Module 1, Crypto and blockchain basics: https://stellartimelock.com/learn/basics/ (What a blockchain ledger is, XLM, XRP and SOL at a glance, and what network fees pay for.)
-- Module 2, Wallets, keys and self-custody: https://stellartimelock.com/learn/wallets/ (Public address versus private key and seed phrase, why non-custodial matters, and how to back up safely.)
-- Module 3, Sending safely: https://stellartimelock.com/learn/sending/ (Memos, XRP destination tags, double-checking addresses, and why crypto transactions are final.)
-- Module 4, Timelocks and vaults: https://stellartimelock.com/learn/timelocks/ (How on-chain time locks work, standard vaults, Flexible Vesting, Dead Man's Switch, Multi-Sig and HTLCs in plain English.)
-- Module 5, Swaps, stablecoins and reserves: https://stellartimelock.com/learn/swaps/ (USDC versus native coins, Stellar account reserves, slippage and fees.)
-- Module 6, Staying safe and post-quantum readiness: https://stellartimelock.com/learn/safety/ (Common crypto scams, phishing, fake support, key hygiene, and what post-quantum readiness means.)
+Ten plain-English courses for everyday users, 74 short lessons, each module ending in a quiz: https://stellartimelock.com/learn/
+- Module 1, Money and digital money: https://stellartimelock.com/learn/money/ (What money is for, how bank money is already digital, and what is different about crypto.)
+- Module 2, Coins, tokens and stablecoins: https://stellartimelock.com/learn/coins/ (What a coin is, how Bitcoin, XLM and XRP differ, and how tokens, stablecoins and meme coins fit in.)
+- Module 3, Wallets, keys and self-custody: https://stellartimelock.com/learn/wallets/ (What a wallet is, public address versus private key and seed phrase, why you never share the seed, and how to back up.)
+- Module 4, Exchanges, swaps and fees: https://stellartimelock.com/learn/exchanges/ (What an exchange is, what a swap is, and what transaction fees pay for.)
+- Module 5, Blockchain basics: https://stellartimelock.com/learn/basics/ (What a blockchain ledger is, how blocks and validators work, XLM, XRP and SOL at a glance, and what network fees pay for.)
+- Module 6, The Stellar network: https://stellartimelock.com/learn/stellar/ (What Stellar is, why it is fast and cheap, what XLM does, and how accounts, tokens and smart contracts work.)
+- Module 7, Timelocks and vaults: https://stellartimelock.com/learn/timelocks/ (How on-chain time locks work, how StellarTimeLock uses them, and standard vaults, Flexible Vesting, Dead Man's Switch, Multi-Sig and HTLCs in plain English.)
+- Module 8, Sending safely: https://stellartimelock.com/learn/sending/ (Memos, XRP destination tags, double-checking addresses and networks, and why crypto transactions are final.)
+- Module 9, Swaps, stablecoins and reserves: https://stellartimelock.com/learn/swaps/ (USDC versus native coins, how swap quotes and slippage work, and Stellar account reserves.)
+- Module 10, Staying safe and post-quantum readiness: https://stellartimelock.com/learn/safety/ (Common crypto scams, phishing, fake support, key habits, and what post-quantum readiness means.)

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>What Is Stellar (XLM)? Network, Accounts &amp; Soroban Basics | StellarTimeLock</title>
+  <meta name="description" content="A plain-English guide to the Stellar network: what XLM does, why fees are tiny, how accounts, trustlines and memos work, and what Soroban smart contracts are." />
+  <meta name="author" content="StellarTimeLock, LLC" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#05070d" />
+  <link rel="canonical" href="https://stellartimelock.com/learn/stellar/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="StellarTimeLock" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="What Is Stellar (XLM)? Network, Accounts &amp; Soroban Basics" />
+  <meta property="og:description" content="A plain-English guide to the Stellar network: what XLM does, why fees are tiny, how accounts, trustlines and memos work, and what Soroban smart contracts are." />
+  <meta property="og:url" content="https://stellartimelock.com/learn/stellar/" />
+  <meta property="og:image" content="https://stellartimelock.com/assets/og/learn-stellar.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="StellarTimeLock Learn, Module 6: The Stellar network" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="What Is Stellar (XLM)? Network, Accounts &amp; Soroban Basics" />
+  <meta name="twitter:description" content="A plain-English guide to the Stellar network: what XLM does, why fees are tiny, how accounts, trustlines and memos work, and what Soroban smart contracts are." />
+  <meta name="twitter:image" content="https://stellartimelock.com/assets/og/learn-stellar.png" />
+  <link rel="icon" href="../../assets/logo.png" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  <link rel="stylesheet" href="../../learn/learn.css" />
+  <script>document.documentElement.classList.add("nav-js","lrn-js");</script>
+  <noscript><style>body.learn .nav-links-bar{display:block !important}</style></noscript>
+  <script type="application/ld+json">
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "LearningResource",
+     "@id": "https://stellartimelock.com/learn/stellar/#lesson",
+     "name": "The Stellar network",
+     "description": "A plain-English guide to the Stellar network: what XLM does, why fees are tiny, how accounts, trustlines and memos work, and what Soroban smart contracts are.",
+     "url": "https://stellartimelock.com/learn/stellar/",
+     "inLanguage": "en",
+     "educationalLevel": "Beginner",
+     "timeRequired": "PT5M",
+     "learningResourceType": "Lesson with quiz",
+     "teaches": "what is stellar xlm, how does stellar work, what is XLM used for, stellar trustline explained, what is soroban, stellar account minimum balance",
+     "dateModified": "2026-12-14",
+     "isPartOf": {
+      "@type": "Course",
+      "name": "Crypto Learning Modules",
+      "url": "https://stellartimelock.com/learn/"
+     },
+     "provider": {
+      "@type": "Organization",
+      "name": "StellarTimeLock, LLC",
+      "url": "https://stellartimelock.com/"
+     },
+     "image": "https://stellartimelock.com/assets/og/learn-stellar.png",
+     "hasPart": [
+      {
+       "@type": "LearningResource",
+       "name": "What Is Stellar? The XLM Network Explained",
+       "url": "https://stellartimelock.com/learn/what-is-stellar/"
+      },
+      {
+       "@type": "LearningResource",
+       "name": "How Fast and Cheap Is Stellar?",
+       "url": "https://stellartimelock.com/learn/how-fast-is-stellar-xlm/"
+      },
+      {
+       "@type": "LearningResource",
+       "name": "What Is XLM Used For?",
+       "url": "https://stellartimelock.com/learn/what-is-xlm-used-for/"
+      },
+      {
+       "@type": "LearningResource",
+       "name": "How Stellar Accounts Work",
+       "url": "https://stellartimelock.com/learn/how-stellar-accounts-work/"
+      },
+      {
+       "@type": "LearningResource",
+       "name": "What Is a Stellar Trustline?",
+       "url": "https://stellartimelock.com/learn/what-is-a-stellar-trustline/"
+      },
+      {
+       "@type": "LearningResource",
+       "name": "What Is a Stellar Memo?",
+       "url": "https://stellartimelock.com/learn/what-is-a-stellar-memo/"
+      },
+      {
+       "@type": "LearningResource",
+       "name": "What Is Soroban? Stellar Smart Contracts",
+       "url": "https://stellartimelock.com/learn/what-is-soroban/"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "What is XLM?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stellar's native coin. XLM is the native coin of the Stellar network."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "About how often does Stellar close a ledger?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every 5 seconds. Stellar settles roughly every 5 seconds."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What does XLM pay for on every transaction?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The network fee. XLM pays the small network fee."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What letter does a Stellar public address start with?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "G. Public addresses start with G. Secret keys start with S."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What is a trustline?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An opt-in to hold an asset from an issuer. A trustline lets your account hold a specific issuer's asset."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "What is Soroban?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stellar's smart contract platform. Soroban runs smart contracts on Stellar."
+       }
+      }
+     ]
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://stellartimelock.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Learn",
+       "item": "https://stellartimelock.com/learn/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "The Stellar network",
+       "item": "https://stellartimelock.com/learn/stellar/"
+      }
+     ]
+    }
+   ]
+  }
+  </script>
+</head>
+<body class="learn learn-readerview">
+<header class="site-header">
+  <div class="nav-brand-bar">
+    <a class="brand" href="../../" aria-label="Stellar TimeLock home">
+      <img src="../../assets/logo.png" alt="" class="brand-logo" />
+      <span class="brand-name">Stellar TimeLock</span>
+    </a>
+    <button
+      type="button"
+      class="nav-toggle"
+      aria-expanded="false"
+      aria-controls="primary-nav"
+      aria-label="Open menu"
+    >
+      <span class="nav-toggle-icon" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
+    </button>
+  </div>
+  <div class="nav-links-bar" id="primary-nav">
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../../#features">Features</a>
+      <a href="../../#security">Security</a>
+      <a href="../../post-quantum/">Post-quantum</a>
+      <a href="../../protection-standard/">Protection Standard</a>
+      <a href="../../#faq">FAQ</a>
+      <a href="../../learn/" aria-current="page">Learn</a>
+      <a href="../../contracts/">Contracts</a>
+      <a
+        href="https://github.com/stellartimelock/WALLET"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-link-github"
+      >
+        <svg
+          class="nav-link-github-icon"
+          viewBox="0 0 24 24"
+          width="14"
+          height="14"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path
+            fill="currentColor"
+            d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.7.08-.7 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.72 1.27 3.38.97.11-.75.41-1.27.75-1.56-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"
+          />
+        </svg>
+        GitHub
+      </a>
+    </nav>
+  </div>
+</header>
+
+<div class="lrn">
+<div class="reader" style="--accent:#8b5cf6" data-slug="stellar" data-num="6" data-total="10" data-title="The Stellar network" data-icon="🌟" data-accent="#8b5cf6" data-url="https://stellartimelock.com/learn/stellar/" data-next-slug="timelocks" data-next-title="Timelocks and vaults" data-next-icon="⏳">
+  <aside class="rail" aria-label="All modules"><a class="btn block" href="../">&larr; All Modules</a><h3>Modules</h3>
+      <a class="rl" data-slug="money" style="--accent:#22c55e" href="../money/"><span class="e" aria-hidden="true">💵</span><span>Money and digital money</span><span class="st">1</span></a>
+      <a class="rl" data-slug="coins" style="--accent:#f59e0b" href="../coins/"><span class="e" aria-hidden="true">🪙</span><span>Coins, tokens and stablecoins</span><span class="st">2</span></a>
+      <a class="rl" data-slug="wallets" style="--accent:#3b82f6" href="../wallets/"><span class="e" aria-hidden="true">🔑</span><span>Wallets, keys and self-custody</span><span class="st">3</span></a>
+      <a class="rl" data-slug="exchanges" style="--accent:#06b6d4" href="../exchanges/"><span class="e" aria-hidden="true">🔄</span><span>Exchanges, swaps and fees</span><span class="st">4</span></a>
+      <a class="rl" data-slug="basics" style="--accent:#14b8a6" href="../basics/"><span class="e" aria-hidden="true">📒</span><span>Blockchain basics</span><span class="st">5</span></a>
+      <a class="rl cur" data-slug="stellar" style="--accent:#8b5cf6" href="../stellar/" aria-current="page"><span class="e" aria-hidden="true">🌟</span><span>The Stellar network</span><span class="st">6</span></a>
+      <a class="rl" data-slug="timelocks" style="--accent:#d4af37" href="../timelocks/"><span class="e" aria-hidden="true">⏳</span><span>Timelocks and vaults</span><span class="st">7</span></a>
+      <a class="rl" data-slug="sending" style="--accent:#ec4899" href="../sending/"><span class="e" aria-hidden="true">✉️</span><span>Sending safely</span><span class="st">8</span></a>
+      <a class="rl" data-slug="swaps" style="--accent:#f97316" href="../swaps/"><span class="e" aria-hidden="true">💱</span><span>Swaps, stablecoins and reserves</span><span class="st">9</span></a>
+      <a class="rl" data-slug="safety" style="--accent:#ef4444" href="../safety/"><span class="e" aria-hidden="true">🛡️</span><span>Staying safe and post-quantum readiness</span><span class="st">10</span></a>
+  </aside>
+  <div class="stagewrap">
+    <div class="mbar" id="lrn-mbar" hidden></div>
+    <main class="stage" id="lrn-stage" tabindex="-1">
+      <header class="modhead"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> &rsaquo; <a href="../">Learn</a> &rsaquo; <span aria-current="page">Module 6</span></nav>
+        <p class="mnum-line">Module 6 of 10 &middot; 7 pages &middot; 6-Q quiz &middot; 5 min</p><h1>The Stellar network</h1><p class="lrn-lede">What Stellar is, why it is fast and cheap, what XLM does, and how accounts, tokens and smart contracts work.</p></header>
+<section class="lpage" id="page-1" data-page="1" aria-labelledby="page-1-title"><div class="card-title"><span class="em" aria-hidden="true">🌟</span><h2 id="page-1-title">What Stellar is</h2></div><p class="lead">Stellar is a public blockchain network launched in 2014. It was built for fast, low-cost payments and for moving value between assets.</p><ul class="facts"><li><span>It is run by many independent validators.</span></li><li><span>A nonprofit, the Stellar Development Foundation, supports its growth.</span></li><li><span>Its native coin is <b>XLM</b>.</span></li></ul><div class="take"><small>Key takeaway</small>Stellar is a public network built for quick, low-cost payments.</div></section>
+<section class="lpage" id="page-2" data-page="2" aria-labelledby="page-2-title"><div class="card-title"><span class="em" aria-hidden="true">⚡</span><h2 id="page-2-title">Fast and cheap</h2></div><p class="lead">Stellar closes a new ledger about every 5 seconds.</p><ul class="facts"><li><span>The base fee is <b>100 stroops</b>, which is 0.00001 XLM.</span></li><li><span>That is a tiny fraction of a cent at normal prices.</span></li><li><span>Fees can rise when the network is very busy.</span></li></ul><div class="take"><small>Key takeaway</small>Stellar payments settle in seconds for tiny fees.</div></section>
+<section class="lpage" id="page-3" data-page="3" aria-labelledby="page-3-title"><div class="card-title"><span class="em" aria-hidden="true">💫</span><h2 id="page-3-title">What XLM is for</h2></div><p class="lead">XLM is Stellar's native coin. It does a few jobs.</p><ul class="facts"><li><span>It pays the network fee on every transaction.</span></li><li><span>A small amount must stay in every account as a <b>reserve</b>.</span></li><li><span>It can be traded or held like any other coin.</span></li></ul><div class="take"><small>Key takeaway</small>XLM pays fees and keeps accounts open on Stellar.</div></section>
+<section class="lpage" id="page-4" data-page="4" aria-labelledby="page-4-title"><div class="card-title"><span class="em" aria-hidden="true">🆔</span><h2 id="page-4-title">Accounts and addresses</h2></div><p class="lead">A Stellar account is identified by a public address that starts with <b>G</b>. Its secret key starts with <b>S</b>.</p><ul class="facts"><li><span>A new account must first receive a small starting amount of XLM, at least 1 XLM.</span></li><li><span>Sending less than that to a brand-new address will fail.</span></li><li><span>Keep the secret key private.</span></li></ul><div class="take"><small>Key takeaway</small>A Stellar account needs a small amount of XLM to exist.</div></section>
+<section class="lpage" id="page-5" data-page="5" aria-labelledby="page-5-title"><div class="card-title"><span class="em" aria-hidden="true">🏷️</span><h2 id="page-5-title">Assets and trustlines</h2></div><p class="lead">Anyone can issue an asset on Stellar, such as a stablecoin like USDC.</p><ul class="facts"><li><span>To hold one, your account adds a <b>trustline</b>, a small opt-in for that asset from that issuer.</span></li><li><span>Each trustline adds a small reserve.</span></li><li><span>Always check who the issuer is.</span></li></ul><div class="take"><small>Key takeaway</small>Holding a token on Stellar needs a trustline, so check the issuer.</div></section>
+<section class="lpage" id="page-6" data-page="6" aria-labelledby="page-6-title"><div class="card-title"><span class="em" aria-hidden="true">🏷️</span><h2 id="page-6-title">Memos</h2></div><p class="lead">A <b>memo</b> is a short note attached to a payment.</p><ul class="facts"><li><span>Exchanges use memos to know which customer a deposit belongs to.</span></li><li><span>A private wallet does not need one.</span></li><li><span>Leaving out a required memo can lose the deposit.</span></li></ul><div class="take"><small>Key takeaway</small>A memo tells an exchange who a payment is for.</div></section>
+<section class="lpage" id="page-7" data-page="7" aria-labelledby="page-7-title"><div class="card-title"><span class="em" aria-hidden="true">🧩</span><h2 id="page-7-title">Smart contracts with Soroban</h2></div><p class="lead"><b>Soroban</b> is Stellar's smart contract platform. Contracts are small programs stored on the network.</p><ul class="facts"><li><span>The network, not a company, enforces their rules.</span></li><li><span>StellarTimeLock vaults run on Soroban contracts.</span></li><li><span>Contract addresses are public. Our contracts page lists them so you can check on an explorer.</span></li></ul><div class="take"><small>Key takeaway</small>Soroban lets Stellar run programs, and StellarTimeLock vaults use them.</div></section>
+      <section class="qsec" id="quiz" aria-labelledby="quiz-title"><h2 id="quiz-title" class="qsec-title">Module quiz: 6 questions</h2><div class="qlist">
+<article class="qitem" data-page="1" data-answer="0"><span class="chip gold">From Page 1</span><h3 class="qtext">What is XLM?</h3><ol class="qopts" type="A"><li>Stellar's native coin</li><li>A bank in Europe</li><li>A kind of seed phrase</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer A: Stellar's native coin.</b> <span class="qwhy-text">XLM is the native coin of the Stellar network.</span></p></details></article>
+<article class="qitem" data-page="2" data-answer="0"><span class="chip gold">From Page 2</span><h3 class="qtext">About how often does Stellar close a ledger?</h3><ol class="qopts" type="A"><li>Every 5 seconds</li><li>Every 10 minutes</li><li>Once a day</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer A: Every 5 seconds.</b> <span class="qwhy-text">Stellar settles roughly every 5 seconds.</span></p></details></article>
+<article class="qitem" data-page="3" data-answer="0"><span class="chip gold">From Page 3</span><h3 class="qtext">What does XLM pay for on every transaction?</h3><ol class="qopts" type="A"><li>The network fee</li><li>A subscription</li><li>The wallet's logo</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer A: The network fee.</b> <span class="qwhy-text">XLM pays the small network fee.</span></p></details></article>
+<article class="qitem" data-page="4" data-answer="1"><span class="chip gold">From Page 4</span><h3 class="qtext">What letter does a Stellar public address start with?</h3><ol class="qopts" type="A"><li>S</li><li>G</li><li>r</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer B: G.</b> <span class="qwhy-text">Public addresses start with G. Secret keys start with S.</span></p></details></article>
+<article class="qitem" data-page="5" data-answer="0"><span class="chip gold">From Page 5</span><h3 class="qtext">What is a trustline?</h3><ol class="qopts" type="A"><li>An opt-in to hold an asset from an issuer</li><li>A loan from the network</li><li>A type of fee</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer A: An opt-in to hold an asset from an issuer.</b> <span class="qwhy-text">A trustline lets your account hold a specific issuer's asset.</span></p></details></article>
+<article class="qitem" data-page="7" data-answer="0"><span class="chip gold">From Page 7</span><h3 class="qtext">What is Soroban?</h3><ol class="qopts" type="A"><li>Stellar's smart contract platform</li><li>A wallet brand</li><li>An exchange</li></ol><details class="qans"><summary>Show answer</summary><p class="qwhy"><b>Answer A: Stellar's smart contract platform.</b> <span class="qwhy-text">Soroban runs smart contracts on Stellar.</span></p></details></article>
+</div><div class="qbody" id="lrn-qbody" hidden></div></section>
+      <section class="donesec stage done" id="done" hidden></section>
+      <section class="modlinks" aria-labelledby="modlinks-title"><h2 id="modlinks-title" class="qsec-title">Lessons in this module</h2><ol><li><a href="../what-is-stellar/">What Is Stellar? The XLM Network Explained</a></li><li><a href="../how-fast-is-stellar-xlm/">How Fast and Cheap Is Stellar?</a></li><li><a href="../what-is-xlm-used-for/">What Is XLM Used For?</a></li><li><a href="../how-stellar-accounts-work/">How Stellar Accounts Work</a></li><li><a href="../what-is-a-stellar-trustline/">What Is a Stellar Trustline?</a></li><li><a href="../what-is-a-stellar-memo/">What Is a Stellar Memo?</a></li><li><a href="../what-is-soroban/">What Is Soroban? Stellar Smart Contracts</a></li></ol></section>
+      <aside class="cta-play" aria-label="Get the app"><p><b>Put it into practice.</b> StellarTimeLock is a non-custodial Android wallet for locking XLM and other Stellar assets until a date you choose.</p><a class="btn gold" href="https://play.google.com/store/apps/details?id=com.stellartimelock.v2" target="_blank" rel="noopener">Get it on Google Play</a></aside>
+      <nav class="modnav" aria-label="Modules"><a class="btn" href="../basics/">&larr; Module 5: Blockchain basics</a><a class="btn teal" href="../timelocks/">Module 7: Timelocks and vaults &rarr;</a></nav>
+      <p class="disc">General education, not financial advice.</p>
+    </main>
+    <div class="pager" id="lrn-pager" hidden></div>
+  </div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</div>
+<footer class="footer">
+  <div class="footer-inner">
+    <nav class="footer-legal-links" aria-label="Site">
+      <a class="footer-link-btn" href="../../">Home</a>
+      <a class="footer-link-btn" href="../../privacy/">Privacy Policy</a>
+      <a class="footer-link-btn" href="../../terms/">Terms of Use</a>
+      <a class="footer-link-btn" href="../../disclosures/">Disclosures</a>
+      <a class="footer-link-btn" href="../../post-quantum/">Post-quantum</a>
+      <a class="footer-link-btn" href="../../protection-standard/">Protection Standard</a>
+      <a class="footer-link-btn" href="../../learn/">Learn</a>
+    </nav>
+    <p class="footer-copyright">&copy; 2026 StellarTimeLock, LLC.</p>
+  </div>
+</footer>
+<script src="../../assets/nav.js" defer></script>
+<script src="../../learn/learn.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" crossorigin="anonymous" data-cf-beacon='{"token":"6adff42a8edf4c448d2fe3847d949074"}'></script>
+
+</body>
+</html>

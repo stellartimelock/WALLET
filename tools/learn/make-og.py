@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generates the 1200x630 Open Graph cards for /learn/ (hub + six modules) into landing/assets/og/.
+"""Generates the 1200x630 Open Graph cards for /learn/ (hub + ten modules) into landing/assets/og/.
 Run from the repo root: python3 tools/learn/make-og.py   (needs Pillow and DejaVu Sans)."""
 import json, os
 from PIL import Image, ImageDraw, ImageFont
@@ -50,7 +50,7 @@ def card(name, kicker, title, sub, accent):
     d.text((70, H - 84), "stellartimelock.com/learn/", font=ImageFont.truetype(BOLD, 30), fill=(212, 175, 55))
     img.save(os.path.join(OUT, name), optimize=True)
 
-card("learn-hub.png", "Crypto Learning Modules", data["seo"]["hubTitle"], "Six plain-English lessons. Quick pages, then a quiz.", "#14b8a6")
+card("learn-hub.png", "Crypto Learning Modules", data["seo"]["hubTitle"], "Ten plain-English courses. Short lessons, then a quiz.", "#14b8a6")
 for m in data["modules"]:
     card("learn-%s.png" % m["id"], "Module %d of %d" % (m["num"], len(data["modules"])), m["seo"]["title"], "%d short pages and a %d-question quiz" % (len(m["pages"]), len(m["quiz"])), m["accent"])
 print("wrote", len(os.listdir(OUT)), "cards to", OUT)
