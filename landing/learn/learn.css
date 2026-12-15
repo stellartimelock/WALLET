@@ -312,3 +312,5 @@ body.learn-readerview .lrn .stage{padding:14px 16px 24px}
 @media (max-width:560px){.lrn .ads{grid-template-columns:1fr}}
 .lrn .adcard .adicon{flex:none;width:28px;height:28px;border-radius:6px;object-fit:contain}
 .lrn .adcard .adbody{display:flex;flex-direction:column;gap:3px;min-width:0}
+.lrn .locklink{margin:10px 0 0;font-size:15px;line-height:1.4}
+.lrn .locklink a{text-decoration:underline;text-underline-offset:3px}
