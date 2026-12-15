@@ -200,8 +200,9 @@
         "<button type=\"button\" class=\"sbtn\" id=\"shCard\"><span class=\"gl\" aria-hidden=\"true\">\ud83d\uddbc\ufe0f</span>Save score card</button></div></section>";
       /* small referral ads, results screen only */
       h += "<aside class=\"ads\" aria-label=\"Sponsored links\">" +
-        "<a class=\"adcard\" href=\"https://coinbase.com/join/DZUCNMU?src=android-link\" target=\"_blank\" rel=\"sponsored noopener noreferrer\"><span class=\"adtag\">Ad &middot; Referral link</span><span class=\"adtxt\">Ready to buy your first crypto? <u>Join Coinbase</u></span></a>" +
-        "<a class=\"adcard\" href=\"https://scopuly.com\" target=\"_blank\" rel=\"sponsored noopener noreferrer\"><span class=\"adtag\">Ad</span><span class=\"adtxt\">Prefer a Stellar wallet? <u>Try Scopuly</u></span></a>" +
+        "<a class=\"adcard\" href=\"https://coinbase.com/join/DZUCNMU?src=android-link\" target=\"_blank\" rel=\"sponsored noopener noreferrer\"><img class=\"adicon\" src=\"../ads/coinbase.png\" alt=\"Coinbase\" width=\"28\" height=\"28\" loading=\"lazy\" decoding=\"async\"><span class=\"adbody\"><span class=\"adtag\">Ad &middot; Referral link</span><span class=\"adtxt\">Ready to buy your first crypto? <u>Join Coinbase</u></span></span></a>" +
+        "<a class=\"adcard\" href=\"https://crypto.com/app/7mr9dzsxkh\" target=\"_blank\" rel=\"sponsored noopener noreferrer\"><img class=\"adicon\" src=\"../ads/crypto-com.svg\" alt=\"Crypto.com\" width=\"28\" height=\"28\" loading=\"lazy\" decoding=\"async\"><span class=\"adbody\"><span class=\"adtag\">Ad &middot; Referral link</span><span class=\"adtxt\">Trading crypto? <u>Join Crypto.com</u></span></span></a>" +
+        "<a class=\"adcard\" href=\"https://scopuly.com\" target=\"_blank\" rel=\"sponsored noopener noreferrer\"><img class=\"adicon\" src=\"../ads/scopuly.png\" alt=\"Scopuly\" width=\"28\" height=\"28\" loading=\"lazy\" decoding=\"async\"><span class=\"adbody\"><span class=\"adtag\">Ad</span><span class=\"adtxt\">Prefer a Stellar wallet? <u>Try Scopuly</u></span></span></a>" +
         "</aside>";
       if (D.nextSlug) {
         var ns = get(D.nextSlug);

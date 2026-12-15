@@ -274,7 +274,7 @@ function lessonPage(entry, gi) {
 
 /* ---------- write pages ---------- */
 fs.writeFileSync(path.join(out, "index.html"), hubPage());
-const keep = new Set(["index.html", "learn.css", "learn.js"]);
+const keep = new Set(["index.html", "learn.css", "learn.js", "ads"]); // ads: local brand icons for the results-screen referral cards
 fs.readdirSync(out).forEach(function (n) { if (!keep.has(n) && fs.statSync(path.join(out, n)).isDirectory()) fs.rmSync(path.join(out, n), { recursive: true, force: true }); });
 data.modules.forEach(function (m, i) {
   fs.mkdirSync(path.join(out, m.id), { recursive: true });
