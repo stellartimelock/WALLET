@@ -303,9 +303,12 @@ body.learn-readerview .lrn .stage{padding:14px 16px 24px}
 .lrn-js .lrn .modlinks,.lrn-js .lrn .cta-play{display:none}
 
 /* ---- Small referral ads on the quiz results screen only (added by learn.js in showDone) ---- */
-.lrn .ads{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 10px;text-align:left}
-.lrn .adcard{display:flex;flex-direction:column;gap:3px;padding:8px 10px;border:1px solid var(--border);border-radius:12px;background:transparent;color:var(--text2);text-decoration:none;font-size:14px;line-height:1.35}
+.lrn .ads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 10px;text-align:left}
+.lrn .adcard{display:flex;flex-direction:row;align-items:center;gap:8px;padding:8px 10px;border:1px solid var(--border);border-radius:12px;background:transparent;color:var(--text2);text-decoration:none;font-size:14px;line-height:1.35}
 .lrn .adcard:hover{border-color:rgba(255,255,255,.22);color:var(--text)}
 .lrn .adcard .adtag{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text2);opacity:.8}
 .lrn .adcard .adtxt u{color:var(--text);text-underline-offset:2px}
+@media (max-width:860px) and (min-width:561px){.lrn .ads{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.lrn .ads{grid-template-columns:1fr}}
+.lrn .adcard .adicon{flex:none;width:28px;height:28px;border-radius:6px;object-fit:contain}
+.lrn .adcard .adbody{display:flex;flex-direction:column;gap:3px;min-width:0}
