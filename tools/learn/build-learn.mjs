@@ -101,6 +101,8 @@ function head(o, up, ldBlock, lesson) {
 }
 function pill(m) { return m.pages.length + " pages &middot; " + m.quiz.length + "-Q quiz &middot; " + m.minutes + " min"; }
 const ORBIT = '<svg class="orbit" viewBox="0 0 150 96" aria-hidden="true"><ellipse cx="75" cy="48" rx="68" ry="24" fill="none" stroke="#d4af37" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="3 5" transform="rotate(-18 75 48)"/><ellipse cx="75" cy="48" rx="44" ry="15" fill="none" stroke="#14b8a6" stroke-opacity=".5" stroke-width="1.2" transform="rotate(-18 75 48)"/><circle cx="75" cy="48" r="7" fill="#0d1525" stroke="#14b8a6" stroke-width="1.5"/><circle cx="128" cy="34" r="3.4" fill="#d4af37"/><circle cx="30" cy="58" r="2.4" fill="#e7ebf3"/></svg>';
+// Optional per-module (or per-page) "lockLink": true in modules.json adds a small link to the site's lock features section.
+const LOCKLINK = '<p class="locklink"><a href="../../#features">See how locks work in Stellar TimeLock &rarr;</a></p>';
 const CTA = '<aside class="cta-play" aria-label="Get the app"><p><b>Put it into practice.</b> StellarTimeLock is a non-custodial Android wallet for locking XLM and other Stellar assets until a date you choose.</p><a class="btn gold" href="' + PLAY + '" target="_blank" rel="noopener">Get it on Google Play</a></aside>';
 const org = { "@type": "Organization", name: "StellarTimeLock, LLC", url: SITE + "/" };
 const lessonUrl = function (p) { return SITE + "/learn/" + p.slug + "/"; };
@@ -167,7 +169,9 @@ function pageHtml(p, i, m, lesson) {
     h += '</tbody></table>';
   }
   if (p.facts && p.facts.length) h += '<ul class="facts">' + p.facts.map(function (f) { return '<li><span>' + fmt(f) + '</span></li>'; }).join("") + '</ul>';
-  h += '<div class="take"><small>Key takeaway</small>' + fmt(p.takeaway) + '</div></section>';
+  h += '<div class="take"><small>Key takeaway</small>' + fmt(p.takeaway) + '</div>';
+  if (p.lockLink || m.lockLink) h += LOCKLINK;
+  h += '</section>';
   return h;
 }
 function quizHtml(m) {

@@ -1086,7 +1086,8 @@
      "takeaway": "Each network has its own coin: XLM on Stellar, XRP on the XRP Ledger, SOL on Solana.",
      "slug": "xlm-vs-xrp-vs-sol",
      "seoTitle": "XLM vs XRP vs SOL: Three Networks at a Glance",
-     "seoDescription": "Each network has its own coin. Quick comparison: StellarTimeLock vaults on Stellar run on Soroban smart contracts."
+     "seoDescription": "Each network has its own coin. Quick comparison: StellarTimeLock vaults on Stellar run on Soroban smart contracts.",
+     "lockLink": true
     },
     {
      "title": "Network fees",
@@ -1323,7 +1324,8 @@
      "takeaway": "Soroban lets Stellar run programs, and StellarTimeLock vaults use them.",
      "slug": "what-is-soroban",
      "seoTitle": "What Is Soroban? Stellar Smart Contracts",
-     "seoDescription": "Soroban is Stellar's smart contract platform. Contracts are small programs stored on the network. The network, not a company, enforces their rules."
+     "seoDescription": "Soroban is Stellar's smart contract platform. Contracts are small programs stored on the network. The network, not a company, enforces their rules.",
+     "lockLink": true
     }
    ],
    "quiz": [
@@ -1663,7 +1665,8 @@
      "HTLC explained",
      "multi-sig explained"
     ]
-   }
+   },
+   "lockLink": true
   },
   {
    "id": "sending",
@@ -2189,7 +2192,8 @@
      "takeaway": "Separate everyday money from savings.",
      "slug": "crypto-key-hygiene",
      "seoTitle": "Crypto Key Hygiene: Habits That Cut Risk",
-     "seoDescription": "A few habits cut most of the risk. Keep your phone updated and use a screen lock. A short, plain-English lesson from StellarTimeLock Learn."
+     "seoDescription": "A few habits cut most of the risk. Keep your phone updated and use a screen lock. A short, plain-English lesson from StellarTimeLock Learn.",
+     "lockLink": true
     },
     {
      "title": "A quick safety check",
