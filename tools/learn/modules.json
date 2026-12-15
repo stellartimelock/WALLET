@@ -8,21 +8,21 @@
    "icon": "💵",
    "accent": "#22c55e",
    "title": "Money and digital money",
-   "blurb": "What money is for, how bank money is already digital, and what is different about crypto.",
+   "blurb": "Why money works, how bank money is already digital, and what is different about crypto.",
    "minutes": 4,
    "pages": [
     {
-     "title": "What money does",
+     "title": "Why money works",
      "emoji": "💵",
      "body": [
-      "Money is something people agree to accept in exchange for things."
+      "Money only has value because everyone agrees to accept it."
      ],
      "facts": [
-      "It is a way to **pay** for what you need.",
-      "It is a way to **compare prices**: this costs 5 dollars, that costs 10.",
-      "It is a way to **save** value for later."
+      "**Payment**: it settles trades without bartering.",
+      "**Pricing**: it gives everything a common yardstick, like rent, wages and a gallon of gas.",
+      "**Savings**: it stores value for later, though inflation slowly eats away at it."
      ],
-     "takeaway": "Money is a shared agreement that lets us pay, price things and save.",
+     "takeaway": "Money is a shared agreement. Its value depends on trust, and that's exactly where crypto makes a different bet.",
      "slug": "what-is-money",
      "seoTitle": "What Is Money? Why We Use It",
      "seoDescription": "Money is something people agree to accept in exchange for things. It is a way to pay for what you need. A short, plain-English lesson from StellarTimeLock…"
@@ -31,12 +31,12 @@
      "title": "Cash and bank balances",
      "emoji": "🏦",
      "body": [
-      "Cash is physical. You hand it over and the other person has it."
+      "Cash is physical: hand it over, and the other person holds it."
      ],
      "facts": [
-      "Most money today is not cash. It is a number in a bank's computer.",
-      "When you pay by card, the bank changes two numbers: yours goes down, the shop's goes up.",
-      "The bank keeps the record. You trust it to keep it right."
+      "Most money today is not cash. It is a balance recorded in a bank's database.",
+      "Pay by card, and the bank adjusts two balances: yours goes down, the merchant's goes up.",
+      "The bank keeps the record, and you rely on it to keep that record accurate."
      ],
      "takeaway": "Most everyday money is already digital, and a bank keeps the record.",
      "slug": "cash-vs-bank-money",
@@ -51,8 +51,8 @@
      ],
      "facts": [
       "Its value rests on trust in the government and the economy behind it.",
-      "Governments and central banks decide how much of it exists.",
-      "Banks and payment companies move it around for you."
+      "Governments and central banks control how much of it is issued.",
+      "Banks and payment companies handle the transfers for you."
      ],
      "takeaway": "Fiat is government-issued money, such as dollars or euros.",
      "slug": "what-is-fiat-money",
@@ -63,12 +63,12 @@
      "title": "What crypto changes",
      "emoji": "🌐",
      "body": [
-      "Crypto is digital money kept on a shared network instead of one bank's computer."
+      "Crypto is digital money recorded on a shared network rather than in one bank's database."
      ],
      "facts": [
       "You do not need a bank account. You need a **wallet**.",
-      "The rules are written in software, and the network follows them every hour of every day.",
-      "Anyone can check the public record of payments."
+      "The rules are written in software, and the network applies them around the clock.",
+      "Anyone can inspect the public record of payments."
      ],
      "takeaway": "Crypto is digital money recorded by a shared network, not by one company.",
      "slug": "how-crypto-differs-from-bank-money",
@@ -79,7 +79,7 @@
      "title": "The trade-offs",
      "emoji": "⚖️",
      "body": [
-      "Crypto is not magic. It comes with trade-offs worth knowing before you start."
+      "Crypto is not a free upgrade over bank money. It comes with trade-offs worth understanding first."
      ],
      "compare": {
       "cols": [
@@ -106,9 +106,9 @@
       ]
      },
      "facts": [
-      "Prices can swing a lot in a short time.",
-      "There is usually no bank to call if you send to the wrong place.",
-      "Scammers target newcomers, so go slowly."
+      "Prices can move sharply in a short time.",
+      "There is usually no bank to call if you send funds to the wrong address.",
+      "Scammers often target newcomers, so take your time and verify before you act."
      ],
      "takeaway": "Crypto gives you control, and it also puts the responsibility on you.",
      "slug": "crypto-trade-offs",
@@ -119,15 +119,15 @@
      "title": "Words you will see",
      "emoji": "📖",
      "body": [
-      "A few words come up again and again. Each one gets its own page later."
+      "A few terms come up again and again. Each one gets its own page later."
      ],
      "facts": [
-      "**Coin:** a digital currency that lives on its own network.",
+      "**Coin:** a digital currency that runs on its own network.",
       "**Wallet:** the app you use to hold keys and send coins.",
-      "**Blockchain:** the shared record book a network keeps.",
-      "**Fee:** a small payment for each transaction."
+      "**Blockchain:** the shared ledger a network maintains.",
+      "**Fee:** a small charge paid on each transaction."
      ],
-     "takeaway": "You will meet each of these words again, one step at a time.",
+     "takeaway": "You will see each of these terms again, covered in more depth.",
      "slug": "crypto-words-for-beginners",
      "seoTitle": "Crypto Words for Beginners: Coin, Wallet, Blockchain, Fee",
      "seoDescription": "A few words come up again and again. Each one gets its own page later. Coin: a digital currency that lives on its own network."
@@ -136,25 +136,25 @@
    "quiz": [
     {
      "page": 1,
-     "q": "Which is NOT one of the jobs of money?",
+     "q": "Which of these is NOT a function of money?",
      "options": [
-      "A way to pay for things",
-      "A way to compare prices",
-      "A way to guarantee prices never change"
+      "Settling payments for goods and services",
+      "Providing a common measure of prices",
+      "Guaranteeing that prices never change"
      ],
      "answer": 2,
-     "why": "Money helps us pay, price and save. It does not stop prices from changing."
+     "why": "Money serves as a means of payment, a measure of prices and a store of value. It does not keep prices fixed."
     },
     {
      "page": 2,
-     "q": "When you pay with a bank card, what really happens?",
+     "q": "When you pay with a bank card, what actually happens?",
      "options": [
       "Physical cash moves between banks",
-      "The bank updates numbers in its records",
+      "The bank updates balances in its records",
       "Nothing is recorded"
      ],
      "answer": 1,
-     "why": "Most money is already a number in a bank's database."
+     "why": "Most money is already a balance in a bank's database."
     },
     {
      "page": 3,
@@ -165,7 +165,7 @@
       "Money only used online"
      ],
      "answer": 0,
-     "why": "Dollars and euros are fiat: issued by governments."
+     "why": "Dollars and euros are fiat money: issued by governments."
     },
     {
      "page": 4,
@@ -180,14 +180,14 @@
     },
     {
      "page": 5,
-     "q": "You send crypto to the wrong place. What is usually true?",
+     "q": "You send crypto to the wrong address. What is usually true?",
      "options": [
       "The payment is usually final",
       "The bank reverses it automatically",
       "It returns in 24 hours"
      ],
      "answer": 0,
-     "why": "There is usually no bank to call. That is why checking first matters."
+     "why": "There is usually no bank to call. That is why checking the address first matters."
     },
     {
      "page": 6,
@@ -206,7 +206,7 @@
    "seo": {
     "ogImage": "https://stellartimelock.com/assets/og/learn-money.png",
     "title": "What Is Money? Digital Money & Crypto for Beginners",
-    "description": "Start here: what money does, how cash and bank balances work, what makes crypto different, and the trade-offs. Short pages and a quick quiz.",
+    "description": "Start here: why money works, how cash and bank balances work, what makes crypto different, and the trade-offs. Short pages and a quick quiz.",
     "primary": "what is digital money",
     "secondary": [
      "what is crypto for beginners",

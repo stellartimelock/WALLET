@@ -134,7 +134,7 @@ https://stellartimelock.com/post-quantum/
 ## Crypto Learning Modules
 
 Ten plain-English courses for everyday users, 74 short lessons, each module ending in a quiz: https://stellartimelock.com/learn/
-- Module 1, Money and digital money: https://stellartimelock.com/learn/money/ (What money is for, how bank money is already digital, and what is different about crypto.)
+- Module 1, Money and digital money: https://stellartimelock.com/learn/money/ (Why money works, how bank money is already digital, and what is different about crypto.)
   - What Is Money? Why We Use It: https://stellartimelock.com/learn/what-is-money/
   - Cash vs Bank Money: How Digital Money Already Works: https://stellartimelock.com/learn/cash-vs-bank-money/
   - What Is Fiat Money? Dollars and Euros Explained: https://stellartimelock.com/learn/what-is-fiat-money/
