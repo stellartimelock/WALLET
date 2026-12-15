@@ -198,6 +198,11 @@
         (canShare ? "<button type=\"button\" class=\"sbtn\" id=\"shNative\"><span class=\"gl\" aria-hidden=\"true\">\u2197</span>Share\u2026</button>"
                   : "<a class=\"sbtn\" href=\"mailto:?subject=" + encodeURIComponent("My StellarTimeLock Learn score") + "&body=" + encodeURIComponent(txt) + "\"><span class=\"gl\" aria-hidden=\"true\">\u2709\ufe0f</span>Email</a>") +
         "<button type=\"button\" class=\"sbtn\" id=\"shCard\"><span class=\"gl\" aria-hidden=\"true\">\ud83d\uddbc\ufe0f</span>Save score card</button></div></section>";
+      /* small referral ads, results screen only */
+      h += "<aside class=\"ads\" aria-label=\"Sponsored links\">" +
+        "<a class=\"adcard\" href=\"https://coinbase.com/join/DZUCNMU?src=android-link\" target=\"_blank\" rel=\"sponsored noopener noreferrer\"><span class=\"adtag\">Ad &middot; Referral link</span><span class=\"adtxt\">Ready to buy your first crypto? <u>Join Coinbase</u></span></a>" +
+        "<a class=\"adcard\" href=\"https://scopuly.com\" target=\"_blank\" rel=\"sponsored noopener noreferrer\"><span class=\"adtag\">Ad</span><span class=\"adtxt\">Prefer a Stellar wallet? <u>Try Scopuly</u></span></a>" +
+        "</aside>";
       if (D.nextSlug) {
         var ns = get(D.nextSlug);
         h += "<a class=\"btn teal lg block\" href=\"../" + D.nextSlug + "/" + (ns.done || answeredCount(ns) > 0 || (ns.page || 1) > 1 ? resumeHash(ns) : "") + "\">Next Module " + D.nextIcon + " \u2192</a><div class=\"sub nextnote\">Up next: " + esc(D.nextTitle) + "</div>";
