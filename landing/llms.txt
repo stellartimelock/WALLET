@@ -75,7 +75,7 @@ Current app status. The same words are in the page's hidden tags.
 ## Crypto Learning Modules
 
 Ten plain-English courses for everyday users, 74 short lessons, each module ending in a quiz: https://stellartimelock.com/learn/
-- Module 1, Money and digital money: https://stellartimelock.com/learn/money/ (What money is for, how bank money is already digital, and what is different about crypto.)
+- Module 1, Money and digital money: https://stellartimelock.com/learn/money/ (Why money works, how bank money is already digital, and what is different about crypto.)
 - Module 2, Coins, tokens and stablecoins: https://stellartimelock.com/learn/coins/ (What a coin is, how Bitcoin, XLM and XRP differ, and how tokens, stablecoins and meme coins fit in.)
 - Module 3, Wallets, keys and self-custody: https://stellartimelock.com/learn/wallets/ (What a wallet is, public address versus private key and seed phrase, why you never share the seed, and how to back up.)
 - Module 4, Exchanges, swaps and fees: https://stellartimelock.com/learn/exchanges/ (What an exchange is, what a swap is, and what transaction fees pay for.)
