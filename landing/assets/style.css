@@ -1340,3 +1340,158 @@ a:hover { color: #4ecdc4; }
 .legal details.learn-check summary { cursor: pointer; font-weight: 600; }
 .learn-pager { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin: 2rem 0 1rem; }
 .legal table { width: 100%; display: block; overflow-x: auto; }
+
+/* ---------------- Homepage hero (vault artwork) ---------------- */
+.hero.hero-vault {
+  --hv-bg: #05070d;
+  position: relative;
+  max-width: none;
+  margin: 0;
+  padding: 0 20px 64px;
+  text-align: center;
+  overflow: hidden;
+  background: var(--hv-bg);
+}
+.hero-vault .hv-art {
+  position: relative;
+  width: min(100vw, 760px);
+  margin: 0 calc(50% - min(50vw, 380px)) -6px;
+  aspect-ratio: 864 / 444;
+  background: var(--hv-bg);
+}
+.hero-vault .hv-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0%, #000 9%, #000 91%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 12%, #000 86%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent 0%, #000 9%, #000 91%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 12%, #000 86%, transparent 100%);
+  mask-composite: intersect;
+}
+.hero-vault .hv-eyebrow {
+  margin: 6px 0 14px;
+  color: #4fd1d9;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2.6px;
+  text-transform: uppercase;
+}
+.hero-vault .hv-title {
+  margin: 0 0 26px;
+  color: #ffffff;
+  font-size: clamp(27px, 8.3vw, 60px);
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  line-height: 1.08;
+}
+.hero-vault .hv-title span { white-space: nowrap; }
+.hero-vault .hv-sub {
+  margin: 0 0 16px;
+  color: #4fd1d9;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+.hero-vault .hv-sub-2 {
+  margin: 22px 0 22px;
+  font-size: clamp(9.5px, 2.8vw, 14px);
+  letter-spacing: 0.6px;
+  white-space: nowrap;
+}
+.hero-vault .hv-chains {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+.hero-vault .hv-chain {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 8px 18px 8px 14px;
+  border-radius: 12px;
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(#0a0f1c, #0a0f1c) padding-box,
+    var(--hv-border) border-box;
+  color: #f4f7fb;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  box-shadow: var(--hv-glow);
+}
+.hero-vault .hv-chain svg { display: block; flex: none; }
+.hero-vault .hv-chain-xlm {
+  color: #eaf6ff;
+  --hv-border: linear-gradient(135deg, #5fd3ff, #3b82f6);
+  --hv-glow: 0 0 14px rgba(56, 170, 255, 0.35), inset 0 0 12px rgba(56, 170, 255, 0.12);
+}
+.hero-vault .hv-chain-xlm svg { color: #cfefff; }
+.hero-vault .hv-chain-xrp {
+  --hv-border: linear-gradient(135deg, #cbd5e1, #7c8aa5);
+  --hv-glow: 0 0 14px rgba(170, 190, 220, 0.25), inset 0 0 12px rgba(170, 190, 220, 0.08);
+}
+.hero-vault .hv-chain-xrp svg { color: #f1f5f9; }
+.hero-vault .hv-chain-sol {
+  --hv-border: linear-gradient(135deg, #2dd4bf, #8b5cf6 70%, #a855f7);
+  --hv-glow: 0 0 16px rgba(139, 92, 246, 0.38), inset 0 0 12px rgba(45, 212, 191, 0.08);
+}
+.hero-vault .hv-body {
+  max-width: 560px;
+  margin: 0 auto 28px;
+  color: #c3cbd9;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.55;
+}
+.hero-vault .hv-cta {
+  gap: 10px;
+  min-height: 52px;
+  padding: 12px 30px;
+  border-radius: 14px;
+  border: 1px solid rgba(125, 235, 230, 0.55);
+  background: linear-gradient(100deg, #1f9fae 0%, #3b6fd8 55%, #7c4fd6 100%);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  box-shadow: 0 0 22px rgba(56, 160, 220, 0.45), 0 0 40px rgba(124, 79, 214, 0.25);
+}
+.hero-vault .hv-cta:hover {
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 0 28px rgba(56, 160, 220, 0.6), 0 0 48px rgba(124, 79, 214, 0.35);
+}
+.hero-vault .hv-play-icon { display: block; flex: none; }
+.hero-vault .hv-trust {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0 0;
+  color: #8b95a8;
+  font-size: 13px;
+  font-weight: 500;
+}
+@media (min-width: 720px) {
+  .hero.hero-vault { padding-bottom: 80px; }
+  .hero-vault .hv-art { width: min(92vw, 820px); margin: 8px calc(50% - min(46vw, 410px)) 0; }
+  .hero-vault .hv-eyebrow { font-size: 15px; margin-top: 10px; }
+  .hero-vault .hv-sub { font-size: 15px; }
+  .hero-vault .hv-sub-2 { font-size: 14px; }
+  .hero-vault .hv-body { font-size: 17px; }
+}
+@media (max-width: 360px) {
+  .hero-vault .hv-chain { padding: 7px 14px 7px 11px; font-size: 15px; }
+  .hero-vault .hv-chains { gap: 8px; }
+}
