@@ -45,6 +45,7 @@ a:hover { color: #4ecdc4; }
 }
 
 .nav-brand-bar {
+  position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -181,6 +182,41 @@ a:hover { color: #4ecdc4; }
 }
 .nav-link-github-icon {
   color: var(--text);
+}
+
+/* Small Events tab, top right of the brand bar, links to events.stellartimelock.com */
+.nav-events-tab {
+  position: absolute;
+  right: 32px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: border-color 160ms ease, background 160ms ease;
+}
+.nav-events-tab:hover {
+  color: var(--text);
+  border-color: var(--teal);
+  background: rgba(20, 184, 166, 0.08);
+}
+.nav-events-tab:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+.nav-events-tab-icon {
+  flex: none;
+  color: var(--teal);
 }
 
 /* ---------------- Hero ---------------- */
@@ -556,6 +592,12 @@ a:hover { color: #4ecdc4; }
   }
   .nav-js .nav-toggle {
     display: inline-flex;
+  }
+  .nav-js .nav-events-tab {
+    position: static;
+    transform: none;
+    flex: none;
+    padding: 6px 10px;
   }
   .nav-js .nav-links-bar {
     display: none;
