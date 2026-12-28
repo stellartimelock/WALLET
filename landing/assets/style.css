@@ -184,7 +184,9 @@ a:hover { color: #4ecdc4; }
   color: var(--text);
 }
 
-/* Small Events tab, top right of the brand bar, links to events.stellartimelock.com */
+/* Small Events tab, top right of the brand bar, links to events.stellartimelock.com.
+   Black Events look with the real Events icon (assets/app-icons/events.svg, the same
+   black calendar icon as events.stellartimelock.com/favicon.svg). */
 .nav-events-tab {
   position: absolute;
   right: 32px;
@@ -192,31 +194,35 @@ a:hover { color: #4ecdc4; }
   transform: translateY(-50%);
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 5px 12px;
-  border: 1px solid var(--border);
+  gap: 7px;
+  padding: 4px 13px 4px 5px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: 999px;
-  background: var(--surface);
-  color: var(--text);
+  background: #000;
+  color: #fff;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.3px;
   line-height: 1.2;
   white-space: nowrap;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
   transition: border-color 160ms ease, background 160ms ease;
 }
 .nav-events-tab:hover {
-  color: var(--text);
-  border-color: var(--teal);
-  background: rgba(20, 184, 166, 0.08);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.5);
+  background: #000;
 }
 .nav-events-tab:focus-visible {
-  outline: 2px solid var(--teal);
+  outline: 2px solid #fff;
   outline-offset: 2px;
 }
 .nav-events-tab-icon {
   flex: none;
-  color: var(--teal);
+  display: block;
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
 }
 
 /* ---------------- Hero ---------------- */
@@ -597,7 +603,8 @@ a:hover { color: #4ecdc4; }
     position: static;
     transform: none;
     flex: none;
-    padding: 6px 10px;
+    min-height: 36px;
+    padding: 4px 12px 4px 5px;
   }
   .nav-js .nav-links-bar {
     display: none;
